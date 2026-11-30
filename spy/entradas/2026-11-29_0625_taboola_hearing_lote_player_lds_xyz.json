@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-11-29",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "lds.xyz",
+  "status": "escalando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Gratis forsøg med usynlige høreapparater til personer født før 1977"
+  ],
+  "max_gravity": 505,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 505,
+      "ad_id": "4657509526",
+      "last_seen": "2026-11-28"
+    }
+  },
+  "first_seen": "2026-03-30",
+  "last_seen": "2026-11-28",
+  "movimentos": {
+    "escalando": [
+      "4657509526"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://lds.xyz/ devolveu HTTP 204 sem corpo no acesso direto (curl, 29/11). A lander real não é legível fora do clique do anúncio. Headline «Gratis forsøg med usynlige høreapparater til personer født før 1977» (Taboola DK) tem formato de lead-gen de aparelho auditivo. Produto e preço em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "4657509526",
+      "network": "Taboola",
+      "gravity": 505,
+      "headline": "Gratis forsøg med usynlige høreapparater til personer født før 1977",
+      "first_seen": "2026-03-30",
+      "last_seen": "2026-11-28",
+      "movimento": "escalando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_ensonhaber_com_2026_03_30_d1f06642.png"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-11-29."
+}
