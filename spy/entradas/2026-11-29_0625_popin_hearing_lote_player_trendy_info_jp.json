@@ -1,0 +1,176 @@
+{
+  "data_coleta": "2026-11-29",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "trendy-info.jp",
+  "status": "escalando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Popin"
+  ],
+  "n_anuncios": 11,
+  "n_headlines": 4,
+  "headlines": [
+    "楽天1位がず〜っと半額！耳鳴りがスーッとラクに",
+    "50代から始める1日5秒習慣の耳鳴り対策",
+    "耳鳴りに1日たった5秒の「裏技」が話題！",
+    "健康管理士「耳鳴りの原因は実はアレ!?」"
+  ],
+  "max_gravity": 1029,
+  "gravity_por_rede": {
+    "popin": {
+      "network": "Popin",
+      "gravity": 1029,
+      "ad_id": "5394096379",
+      "last_seen": "2026-11-28"
+    }
+  },
+  "first_seen": "2026-09-17",
+  "last_seen": "2026-11-28",
+  "movimentos": {
+    "escalando": [
+      "5394096379",
+      "5393743213",
+      "5394088383"
+    ],
+    "volumando": [
+      "5393747310"
+    ],
+    "parado": [
+      "5393733942",
+      "5393743255",
+      "5622035185",
+      "5622028137",
+      "5394746352",
+      "5622729007",
+      "5622030809"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {},
+  "anuncios": [
+    {
+      "ad_id": "5394096379",
+      "network": "Popin",
+      "gravity": 1029,
+      "headline": "楽天1位がず〜っと半額！耳鳴りがスーッとラクに",
+      "first_seen": "2026-09-17",
+      "last_seen": "2026-11-28",
+      "movimento": "escalando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/popin_labaq_com_2026_09_17_93e2ed6f.jpg"
+    },
+    {
+      "ad_id": "5393743213",
+      "network": "Popin",
+      "gravity": 447,
+      "headline": "50代から始める1日5秒習慣の耳鳴り対策",
+      "first_seen": "2026-09-17",
+      "last_seen": "2026-11-28",
+      "movimento": "escalando",
+      "angle_id": "HEAR-A11",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/popin_nikkan-gendai_com_2026_09_17_fa260751.jpg"
+    },
+    {
+      "ad_id": "5394088383",
+      "network": "Popin",
+      "gravity": 351,
+      "headline": "耳鳴りに1日たった5秒の「裏技」が話題！",
+      "first_seen": "2026-09-17",
+      "last_seen": "2026-11-28",
+      "movimento": "escalando",
+      "angle_id": "HEAR-A11",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/popin_biteki_com_2026_09_17_6f6487b5.jpg"
+    },
+    {
+      "ad_id": "5393747310",
+      "network": "Popin",
+      "gravity": 230,
+      "headline": "健康管理士「耳鳴りの原因は実はアレ!?」",
+      "first_seen": "2026-09-17",
+      "last_seen": "2026-11-28",
+      "movimento": "volumando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/popin_biteki_com_2026_09_17_d585b41d.jpg"
+    },
+    {
+      "ad_id": "5622030809",
+      "network": "Popin",
+      "gravity": 144,
+      "headline": "楽天1位がず〜っと半額！耳鳴りがスーッとラクに",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-23",
+      "movimento": "parado",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/popin_nikkan-gendai_com_2026_11_10_87eed37e.jpg"
+    },
+    {
+      "ad_id": "5622035185",
+      "network": "Popin",
+      "gravity": 130,
+      "headline": "50代から始める1日5秒習慣の耳鳴り対策",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-24",
+      "movimento": "parado",
+      "angle_id": "HEAR-A11",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/popin_biteki_com_2026_11_10_2d402db0.jpg"
+    },
+    {
+      "ad_id": "5622729007",
+      "network": "Popin",
+      "gravity": 120,
+      "headline": "耳鳴りに1日たった5秒の「裏技」が話題！",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-24",
+      "movimento": "parado",
+      "angle_id": "HEAR-A11",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/popin_nikkan-gendai_com_2026_11_10_cf57a7ed.jpg"
+    },
+    {
+      "ad_id": "5622028137",
+      "network": "Popin",
+      "gravity": 90,
+      "headline": "健康管理士「耳鳴りの原因は実はアレ!?」",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-24",
+      "movimento": "parado",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/popin_nikkan-gendai_com_2026_11_10_9cceeb2f.jpg"
+    },
+    {
+      "ad_id": "5393733942",
+      "network": "Popin",
+      "gravity": 1,
+      "headline": "耳鳴りに1日たった5秒の「裏技」が話題！",
+      "first_seen": "2026-09-17",
+      "last_seen": "2026-11-10",
+      "movimento": "parado",
+      "angle_id": "HEAR-A11",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/popin_mynavi_jp_2026_09_17_f2c7acc6.jpg"
+    },
+    {
+      "ad_id": "5393743255",
+      "network": "Popin",
+      "gravity": 1,
+      "headline": "健康管理士「耳鳴りの原因は実はアレ!?」",
+      "first_seen": "2026-09-17",
+      "last_seen": "2026-11-10",
+      "movimento": "parado",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/popin_nikkan-gendai_com_2026_09_17_ef4ec928.jpg"
+    },
+    {
+      "ad_id": "5394746352",
+      "network": "Popin",
+      "gravity": 1,
+      "headline": "50代から始める1日5秒習慣の耳鳴り対策",
+      "first_seen": "2026-09-17",
+      "last_seen": "2026-11-10",
+      "movimento": "parado",
+      "angle_id": "HEAR-A11",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/popin_mynavi_jp_2026_09_17_58c46dec.jpg"
+    }
+  ],
+  "diff_desde_ontem": "classe volumando→escalando; máx. gravidade 144→1029; n anúncios agora 11."
+}
