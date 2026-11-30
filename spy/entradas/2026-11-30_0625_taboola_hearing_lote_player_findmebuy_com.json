@@ -1,0 +1,54 @@
+{
+  "data_coleta": "2026-11-30",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "findmebuy.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Testsieger 2026: Die besten wiederaufladbaren Hörgeräte im Überblick"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5700920602",
+      "last_seen": "2026-11-29"
+    }
+  },
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "movimentos": {
+    "lancando": [
+      "5700920602"
+    ]
+  },
+  "dominios_ligados": [
+    "resultssuggestions.com"
+  ],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://findmebuy.com/ redirecionou para http://www.findmebuy.com/ e devolveu HTTP 500 sem corpo. Anúncio Taboola DE «Testsieger 2026: Die besten wiederaufladbaren Hörgeräte im Überblick» (comparador). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5700920602",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Testsieger 2026: Die besten wiederaufladbaren Hörgeräte im Überblick",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_courier-journal_com_2026_11_29_0e577cc2.png"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-11-30."
+}
