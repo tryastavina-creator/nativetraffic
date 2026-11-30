@@ -1,0 +1,158 @@
+{
+  "data_coleta": "2026-11-29",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "getcloudone.de",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 9,
+  "n_headlines": 8,
+  "headlines": [
+    "Taubheitsgefühle: Warum Ihre Nerven Sauerstoff brauchen und ohne absterben",
+    "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+    "Kribbeln und Brennen im Fuß? Das Alter ist selten die Ursache",
+    "Brennen und Taubheit: Warum Ihre Nerven Sauerstoff brauchen und ohne ersticken",
+    "Neuropathie-Alarm: Das fatale Missverständnis zwischen Schmerz und Taubheit",
+    "Brennen und Taubheit: Was Sauerstoffmangel mit den Nerven in den Beinen macht",
+    "Warum weniger Gehen bei Kribbeln und Taubheit Nerven schneller absterben lässt",
+    "Die Schonungs-Falle: Warum Sitzen bei Polyneuropathie das Nervensterben beschleunigt*"
+  ],
+  "max_gravity": 115,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 115,
+      "ad_id": "5571678644",
+      "last_seen": "2026-11-23"
+    }
+  },
+  "first_seen": "2026-10-08",
+  "last_seen": "2026-11-28",
+  "movimentos": {
+    "testando": [
+      "5664928108",
+      "5667041948",
+      "5492067067",
+      "5667432568"
+    ],
+    "lancando": [
+      "5693874091",
+      "5694387137",
+      "5695447757"
+    ],
+    "parado": [
+      "5667041635",
+      "5571678644"
+    ]
+  },
+  "dominios_ligados": [
+    "vitalpfad.shop"
+  ],
+  "funil": {},
+  "anuncios": [
+    {
+      "ad_id": "5571678644",
+      "network": "Taboola",
+      "gravity": 115,
+      "headline": "Die Schonungs-Falle: Warum Sitzen bei Polyneuropathie das Nervensterben beschleunigt*",
+      "first_seen": "2026-10-28",
+      "last_seen": "2026-11-23",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_vorschauxxl_de_2026_10_28_3c06b0d0.jpg"
+    },
+    {
+      "ad_id": "5664928108",
+      "network": "Taboola",
+      "gravity": 68,
+      "headline": "Taubheitsgefühle: Warum Ihre Nerven Sauerstoff brauchen und ohne absterben",
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-11-28",
+      "movimento": "testando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_stangl_eu_2026_11_20_8dd3f0ca.jpg"
+    },
+    {
+      "ad_id": "5667041948",
+      "network": "Taboola",
+      "gravity": 60,
+      "headline": "Brennen und Taubheit: Warum Ihre Nerven Sauerstoff brauchen und ohne ersticken",
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-11-27",
+      "movimento": "testando",
+      "angle_id": "NEURO-A1",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_vorschauxxl_de_2026_11_21_d7a272b4.jpg"
+    },
+    {
+      "ad_id": "5492067067",
+      "network": "Taboola",
+      "gravity": 24,
+      "headline": "Neuropathie-Alarm: Das fatale Missverständnis zwischen Schmerz und Taubheit",
+      "first_seen": "2026-10-08",
+      "last_seen": "2026-11-27",
+      "movimento": "testando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_milliyet_com_tr_2026_10_08_c7bbac9e.jpg"
+    },
+    {
+      "ad_id": "5667432568",
+      "network": "Taboola",
+      "gravity": 24,
+      "headline": "Warum weniger Gehen bei Kribbeln und Taubheit Nerven schneller absterben lässt",
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-11-26",
+      "movimento": "testando",
+      "angle_id": "NEURO-A6",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_vorschauxxl_de_2026_11_21_f014942b.jpg"
+    },
+    {
+      "ad_id": "5667041635",
+      "network": "Taboola",
+      "gravity": 4,
+      "headline": "Brennen und Taubheit: Was Sauerstoffmangel mit den Nerven in den Beinen macht",
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-11-23",
+      "movimento": "parado",
+      "angle_id": "NEURO-A1",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_vorschauxxl_de_2026_11_21_43ebfce3.jpg"
+    },
+    {
+      "ad_id": "5693874091",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_tippsundtricks_co_2026_11_28_750e7332.jpg"
+    },
+    {
+      "ad_id": "5694387137",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_tag24_de_2026_11_28_5ea1b157.jpg"
+    },
+    {
+      "ad_id": "5695447757",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Kribbeln und Brennen im Fuß? Das Alter ist selten die Ursache",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "movimento": "lancando",
+      "angle_id": "NEURO-A6",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_stangl_eu_2026_11_28_ca17d81e.jpg"
+    }
+  ],
+  "diff_desde_ontem": "n anúncios agora 9."
+}
