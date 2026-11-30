@@ -1,0 +1,54 @@
+{
+  "data_coleta": "2026-11-30",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "healthcareeu.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "האם אפשר לשפר את השמיעה בלי ניתוח? השיטה שמפתיעה בני 50 ומעלה"
+  ],
+  "max_gravity": 210,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 210,
+      "ad_id": "5690249544",
+      "last_seen": "2026-11-27"
+    }
+  },
+  "first_seen": "2026-11-27",
+  "last_seen": "2026-11-27",
+  "movimentos": {
+    "lancando": [
+      "5690249544"
+    ]
+  },
+  "dominios_ligados": [
+    "trendy-info.jp"
+  ],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://healthcareeu.com/ devolveu HTTP 200 com corpo vazio no acesso direto (curl, 30/11). Oferta não legível; anúncio Outbrain IL em hebraico «האם אפשר לשפר את השמיעה בלי ניתוח?…». Produto e preço em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5690249544",
+      "network": "Outbrain",
+      "gravity": 210,
+      "headline": "האם אפשר לשפר את השמיעה בלי ניתוח? השיטה שמפתיעה בני 50 ומעלה",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-27",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_nenaghlive_ie_2026_11_27_10563d40.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-11-30."
+}
