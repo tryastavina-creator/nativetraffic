@@ -1,0 +1,150 @@
+{
+  "data_coleta": "2026-11-30",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "vidacomritmo.site",
+  "status": "escalando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Mgid"
+  ],
+  "n_anuncios": 9,
+  "n_headlines": 1,
+  "headlines": [
+    "ALIVIO DA NEUROPATIA"
+  ],
+  "max_gravity": 438,
+  "gravity_por_rede": {
+    "mgid": {
+      "network": "Mgid",
+      "gravity": 438,
+      "ad_id": "5685043187",
+      "last_seen": "2026-11-29"
+    }
+  },
+  "first_seen": "2026-11-25",
+  "last_seen": "2026-11-29",
+  "movimentos": {
+    "lancando": [
+      "5685043187",
+      "5685043605",
+      "5691828632",
+      "5691828672",
+      "5696314574",
+      "5692440185",
+      "5689076295",
+      "5691359213"
+    ],
+    "parado": [
+      "5685046360"
+    ]
+  },
+  "dominios_ligados": [
+    "adskeeper.co.uk",
+    "recuperabem.site"
+  ],
+  "funil": {},
+  "anuncios": [
+    {
+      "ad_id": "5685043187",
+      "network": "Mgid",
+      "gravity": 438,
+      "headline": "ALIVIO DA NEUROPATIA",
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-11-29",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_readthefullstory_com_2026_11_25_c7feead1.webp"
+    },
+    {
+      "ad_id": "5685043605",
+      "network": "Mgid",
+      "gravity": 272,
+      "headline": "ALIVIO DA NEUROPATIA",
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-11-29",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_readthefullstory_com_2026_11_25_206f1ee5.webp"
+    },
+    {
+      "ad_id": "5691828632",
+      "network": "Mgid",
+      "gravity": 165,
+      "headline": "ALIVIO DA NEUROPATIA",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_games-answers_net_2026_11_27_487503d7.webp"
+    },
+    {
+      "ad_id": "5691828672",
+      "network": "Mgid",
+      "gravity": 67,
+      "headline": "ALIVIO DA NEUROPATIA",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_games-answers_net_2026_11_27_78b1ee05.webp"
+    },
+    {
+      "ad_id": "5696314574",
+      "network": "Mgid",
+      "gravity": 65,
+      "headline": "ALIVIO DA NEUROPATIA",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_indovideotube_com_2026_11_28_a12d697c.webp"
+    },
+    {
+      "ad_id": "5689076295",
+      "network": "Mgid",
+      "gravity": 25,
+      "headline": "ALIVIO DA NEUROPATIA",
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-11-27",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_nepaljapan_com_2026_11_26_1bcfe256.webp"
+    },
+    {
+      "ad_id": "5692440185",
+      "network": "Mgid",
+      "gravity": 15,
+      "headline": "ALIVIO DA NEUROPATIA",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_mydailybells_com_ng_2026_11_27_df83291e.webp"
+    },
+    {
+      "ad_id": "5691359213",
+      "network": "Mgid",
+      "gravity": 0,
+      "headline": "ALIVIO DA NEUROPATIA",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-27",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_laodong_vn_2026_11_27_d648c109.webp"
+    },
+    {
+      "ad_id": "5685046360",
+      "network": "Mgid",
+      "gravity": 0,
+      "headline": "ALIVIO DA NEUROPATIA",
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-11-25",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_rightwingnewshour_com_2026_11_25_4143d4ba.webp"
+    }
+  ],
+  "diff_desde_ontem": "classe lancando→escalando; máx. gravidade 225→438; n anúncios agora 9."
+}
