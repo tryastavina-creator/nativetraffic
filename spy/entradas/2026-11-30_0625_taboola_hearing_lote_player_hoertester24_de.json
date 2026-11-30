@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-11-30",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "hoertester24.de",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Ist es wirklich möglich, ein Hörgerät für 10 Euro zu bekommen?"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5701091611",
+      "last_seen": "2026-11-29"
+    }
+  },
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "movimentos": {
+    "lancando": [
+      "5701091611"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "parcial",
+    "resumo": "https://hoertester24.de/ devolveu HTTP 200 com o título «250 Tester gesucht — Hörtester24.de»; o conteúdo é carregado por script e não aparece no HTML. Anúncio Taboola DE «Ist es wirklich möglich, ein Hörgerät für 10 Euro zu bekommen?». Produto e preço em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5701091611",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Ist es wirklich möglich, ein Hörgerät für 10 Euro zu bekommen?",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_jsonline_com_2026_11_29_8079036f.jpg"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-11-30."
+}
