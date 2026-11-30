@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-11-29",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "tghealth.blog",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Mgid"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Neuropathie kommt nicht vom Alter. Lernen Sie den wahren Feind Ihrer Nerven kennen"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "mgid": {
+      "network": "Mgid",
+      "gravity": 0,
+      "ad_id": "5695870117",
+      "last_seen": "2026-11-28"
+    }
+  },
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "movimentos": {
+    "lancando": [
+      "5695870117"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://tghealth.blog/ não respondeu (conexão falhou, curl 29/11). Headline «Neuropathie kommt nicht vom Alter. Lernen Sie den wahren Feind Ihrer Nerven kennen» (Mgid DE), mesmo ângulo «o verdadeiro inimigo dos nervos» do agewelljournal.com. Produto e preço em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5695870117",
+      "network": "Mgid",
+      "gravity": 0,
+      "headline": "Neuropathie kommt nicht vom Alter. Lernen Sie den wahren Feind Ihrer Nerven kennen",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_tek_id_2026_11_28_259f9d32.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-11-29."
+}
