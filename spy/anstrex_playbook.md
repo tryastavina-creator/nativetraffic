@@ -237,3 +237,14 @@
 - Entrega de 29/11 estava incompleta no spy-inbox (só relatório hearing, playbook e hearing_minha_loja); as 44 entradas e o relatório neuropathy de 29/11 foram enviados junto com a entrega de 30/11; mapa/players foram substituídos pelos de 30/11.
 - Funis novos (só leitura): healthcareeu.com (vazio), findmebuy.com (500), hoertester24.de («250 Tester gesucht», conteúdo por script), mulsh-blogs-ghee.shop (520), nativiacare.com (sem texto). Nada foi enviado.
 - Snapshots master_2026-11-29 e players_2026-11-29 copiados antes da mescla.
+
+## Coleta (2026-12-01)
+- Date Range: **2026-11-01 a 2026-11-30** em todas as visões. Classes: parado = última vista ≤ 27/11; lançando = first_seen ≥ 24/11. Diff contra 30/11. Rodada feita manualmente (a sessão da rotina expirou).
+- Contagem conferida com o status do coletor: hearing 203 linhas (E|tinnitus 8, máx. 478; demais 15); neuropathy 203 linhas + 3 comentários «0 ads» (o relato dizia 202). D/E|nerve 0 (máx. 98), E|numbness 0 (máx. 129), D|numbness 2, C|numbness 7, D|tingling 12, E|tingling 2. C=F em hearing/tinnitus (topo com first_seen 30/11), válidas. 50 landers lidos, nenhum em branco.
+- **Filtro de neuropatia ampliado:** «drętwienie», «utrata czucia», «mrowienie» (PL). Sem isso, «Pieczenie, drętwienie kończyn…» era excluído.
+- Off-niche mantidos: superdin.co.il, buzzday.info («10 lire»), onemove-shop.com, endokrino.com, tz.de, sobiologia.com.br, lucido.jp, medizinmonitor.de; novo: thisiscm.com (notícia vietnamita). naturmedizin-news.de (Mgid 602, headline «Gesundheit & Medizin») excluído por falta de termo; conferir.
+- **Primeiras leituras de 30/11:** confirmados science-actualite 599→512 e vidacomritmo 438→349 (strength subindo). testeauditivo24 1031, lote healthmatters24 589/495/504, dailylifeinsider 405 e recuperabem AdsKeeper 532 não voltaram ao pull; naturegrove24 737→473 não confirmou; dailycarepro 398→199 (metade, strength igual): artefato.
+- **Ausentes que voltaram:** seravia 814→415 (+1474), drugie-ucho 1537→1257 (+1772, confirmado), geers 684→1285 (+4478, nova alta), pgsrc 597→150 (strength igual, não conta). Philips IT, Kalmeda 225 e o cluster «duas plantas» (1346/777/712) seguem ausentes.
+- Artefatos de 30/11 (healthmatters24 1215, hearclear 236, dailycarepro «zniknie» 50) não voltaram ao pull.
+- Nenhum player novo; nenhum funil novo para ler.
+- Snapshots master_2026-11-30 e players_2026-11-30 copiados antes da mescla.
