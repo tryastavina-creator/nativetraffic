@@ -1,0 +1,65 @@
+{
+  "data_coleta": "2026-12-02",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "audibene.ch",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 2,
+  "n_headlines": 2,
+  "headlines": [
+    "50 Tester gesucht: Schweizer Firma verschickt neue Mini-Hörgeräte zum Testen",
+    "Riesen-Ansturm auf KI-Hörgerät: Dieses Mini-Hörgerät verkauft sonst keiner"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5707271998",
+      "last_seen": "2026-12-01"
+    }
+  },
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "movimentos": {
+    "lancando": [
+      "5707271998",
+      "5707274180"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "parcial",
+    "resumo": "https://audibene.ch/ redirecionou para https://www.audibene.ch/ (HTTP 200, curl em 02/12): home institucional «audibene | So tönt Glück! Hörgeräte von Europas Nr. 1» (WS Audiology), não a página do anúncio. Anúncios Taboola CH «50 Tester gesucht: Schweizer Firma verschickt neue Mini-Hörgeräte zum Testen» e «Riesen-Ansturm auf KI-Hörgerät…». Produto e preço em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5707271998",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "50 Tester gesucht: Schweizer Firma verschickt neue Mini-Hörgeräte zum Testen",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A16",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_tag24_de_2026_12_01_30f0fa04.jpg"
+    },
+    {
+      "ad_id": "5707274180",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Riesen-Ansturm auf KI-Hörgerät: Dieses Mini-Hörgerät verkauft sonst keiner",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_tag24_de_2026_12_01_ca02573c.jpg"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-02."
+}
