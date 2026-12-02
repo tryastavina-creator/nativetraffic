@@ -248,3 +248,14 @@
 - Artefatos de 30/11 (healthmatters24 1215, hearclear 236, dailycarepro «zniknie» 50) não voltaram ao pull.
 - Nenhum player novo; nenhum funil novo para ler.
 - Snapshots master_2026-11-30 e players_2026-11-30 copiados antes da mescla.
+
+## Coleta (2026-12-02)
+- Date Range: **2026-11-02 a 2026-12-01** em todas as visões. Classes: parado = última vista ≤ 28/11; lançando = first_seen ≥ 25/11. Diff contra 01/12. Rodada feita manualmente (a sessão da rotina expirou).
+- Contagem conferida com o status do coletor: hearing 201 linhas (E|tinnitus 6, máx. 620); neuropathy 202 linhas + 2 comentários «0 ads» (o relato dizia 203). E|neuropathy 10 (máx. 752), D|nerve 4, E|nerve 0 (máx. 121), C|numbness 8, D|numbness 1, E|numbness 0 (máx. 190), D|tingling 12, E|tingling 2. 51 landers lidos, nenhum em branco; pgsrc.com, lphst.com e adskeeper.co.uk são hosts de rastreio/redirect no painel.
+- **Regra nova da visão F:** o filtro de gravidade 0–60 pode falhar em silêncio (o slider fica no máximo). Em toda coleta, conferir que **todos** os cartões de F têm gravidade ≤ 60; se algum passar de 60, refazer F antes de entregar. Auditoria de 20/11 a 02/12 nos raw: só **01/12 neuropathy F** teve cartão acima de 60 (wellnesshome.blog 5698215762, 112; 1 de 15) — F daquele dia ficou sem filtro. hearing/tinnitus F e os demais dias ficaram ≤ 60. Histórico não reescrito.
+- **Outlier:** buyhears.com Revcontent 5187552178 com 15995 e strength 3.039.063 (painel conferido). Já esteve no master com 40371 (14/11) e 25181 (28/11). Leitura única: fora do top 3, rever amanhã.
+- Off-niche novos: leinsterexpress.ie (tribunal, «hearing» judicial) e infoseek.co.jp (notícia). Mantidos: buzzday.info, endokrino.com, onemove-shop.com, medizinmonitor.de; naturmedizin-news.de (headline genérica) segue excluído, a conferir.
+- Confirmados hoje: bonne-audition 1376 e 1286, geers.pl 1285→1060, seniorwellnessdigest 575→752. Não confirmaram: audionovaitalia 1089→645, testeauditivo24 1302 (ausente)/850→500. Artefatos: science-actualite 642→321, naturegrove24 Outbrain CZ 500→250 (metade, strength igual).
+- Ausentes: Philips IT, Kalmeda 225, artstampsea 1346. Voltaram: green-ri 777→509 e washbosswhale 712→507 (strength subindo).
+- Funis novos (só leitura): audibene.ch (home institucional), naturacomfort.com (403). Nada foi enviado.
+- Snapshots master_2026-12-01 e players_2026-12-01 copiados antes da mescla.
