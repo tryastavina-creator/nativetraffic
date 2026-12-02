@@ -1,0 +1,82 @@
+{
+  "data_coleta": "2026-12-02",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "naturacomfort.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "AdsKeeper"
+  ],
+  "n_anuncios": 3,
+  "n_headlines": 2,
+  "headlines": [
+    "Neuropatia zniknie w ciągu 2 dni! Dostępne w każdej aptece, a nazywa się...",
+    "1/2 szklanki każdego ranka szybko eliminuje neuropatię!"
+  ],
+  "max_gravity": 40,
+  "gravity_por_rede": {
+    "adskeeper": {
+      "network": "AdsKeeper",
+      "gravity": 40,
+      "ad_id": "5703063786",
+      "last_seen": "2026-12-01"
+    }
+  },
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
+  "movimentos": {
+    "lancando": [
+      "5703063786",
+      "5705447455",
+      "5704567415"
+    ]
+  },
+  "dominios_ligados": [
+    "adskeeper.co.uk",
+    "candy.ai",
+    "dailycarepro.com",
+    "solveclocktext.space"
+  ],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://naturacomfort.com/ devolveu HTTP 403 (nginx) no acesso direto (curl, 02/12). Oferta não legível. Anúncios AdsKeeper PL «Neuropatia zniknie w ciągu 2 dni!…» e «1/2 szklanki każdego ranka szybko eliminuje neuropatię!». Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5703063786",
+      "network": "AdsKeeper",
+      "gravity": 40,
+      "headline": "Neuropatia zniknie w ciągu 2 dni! Dostępne w każdej aptece, a nazywa się...",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_newsyou_info_2026_11_30_60074f3e.webp"
+    },
+    {
+      "ad_id": "5705447455",
+      "network": "AdsKeeper",
+      "gravity": 22,
+      "headline": "Neuropatia zniknie w ciągu 2 dni! Dostępne w każdej aptece, a nazywa się...",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_fastpic_org_2026_12_01_0abaf5fa.webp"
+    },
+    {
+      "ad_id": "5704567415",
+      "network": "AdsKeeper",
+      "gravity": 21,
+      "headline": "1/2 szklanki każdego ranka szybko eliminuje neuropatię!",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_fastpic_org_2026_12_01_b1d7ec1f.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-02."
+}
