@@ -259,3 +259,15 @@
 - Ausentes: Philips IT, Kalmeda 225, artstampsea 1346. Voltaram: green-ri 777→509 e washbosswhale 712→507 (strength subindo).
 - Funis novos (só leitura): audibene.ch (home institucional), naturacomfort.com (403). Nada foi enviado.
 - Snapshots master_2026-12-01 e players_2026-12-01 copiados antes da mescla.
+
+## Coleta (2026-12-03)
+- Date Range: **2026-11-03 a 2026-12-02** em todas as visões. Classes: parado = última vista ≤ 29/11; lançando = first_seen ≥ 26/11. Diff contra 02/12. Rodada feita manualmente (a sessão da rotina expirou).
+- **Sliders passam de uma visão para a outra:** os filtros (gravidade, datas) ficam salvos ao trocar de visão. Clicar **Reset All antes de cada visão** e só então aplicar os filtros daquela visão.
+- Contagem conferida com o status do coletor: hearing 198 linhas (E|tinnitus 3, máx. 550; máx. em hearing 1432); neuropathy 206 linhas + 1 comentário «E|nerve: 0 ads» (máx. 202). E|neuropathy 11 (máx. 1036), D|nerve 3, C|numbness 7, D|numbness 2, E|numbness 1, D|tingling 15, E|tingling 2 (máx. 629). 61 landers lidos, nenhum em branco.
+- Visão F: hearing/tinnitus F máx. 0 e F|neuropathy máx. 40, dentro do filtro. Auditoria de 20/11 a 03/12 segue com só 01/12 neuropathy F sem filtro.
+- Filtro de nicho: acrescentados os termos chineses 助聽器/助听器/補聴器/聽力 (best-sound.net TW tinha sido excluído por engano).
+- **Outlier buyhears.com 5187552178:** 2.ª leitura 15338 / 3.067.488 (ontem 15995 / 3.039.063). Repetiu com strength subindo: confirmado como patamar real. Não aparece nas listas (só no painel), fica fora do top 3 e do master.
+- Confirmados: testeauditivo24 1302→1432, lds.xyz 780→1207, hearclear 484→542, washbosswhale CZ 589→639. Não confirmaram: bonne-audition 1110→592, washbosswhale AdsKeeper BG 692→573 (ativo, patamar menor). Artefatos novos: geers.pl 1060→530 e seniorwellnessdigest 752→376 (metade, strength igual).
+- Rever amanhã: artstampsea HR 1036, naturacomfort SK 629, science-actualite 510, testeauditivo24 1430/780, hearclear 626.
+- Funis novos (só leitura): best-sound.net (anti-bot), suavidahoje.com (406). Nada foi enviado.
+- Snapshots master_2026-12-02 e players_2026-12-02 copiados antes da mescla.
