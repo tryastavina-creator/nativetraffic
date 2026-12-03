@@ -1,0 +1,105 @@
+{
+  "data_coleta": "2026-12-03",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "medi-komfort.de",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 5,
+  "n_headlines": 2,
+  "headlines": [
+    "Neuropathie im Winter: Ein Schuh überrascht alle Experten!",
+    "Ständig taube Füße? Nervenschädigung bei Diabetes gezielt lindern!"
+  ],
+  "max_gravity": 90,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 90,
+      "ad_id": "5649694696",
+      "last_seen": "2026-11-16"
+    }
+  },
+  "first_seen": "2026-11-16",
+  "last_seen": "2026-12-02",
+  "movimentos": {
+    "lancando": [
+      "5708106234",
+      "5708106306",
+      "5708106373"
+    ],
+    "parado": [
+      "5685599085",
+      "5649694696"
+    ]
+  },
+  "dominios_ligados": [
+    "gadgetswatcher.com",
+    "liyng.com",
+    "oekomarkt.co",
+    "wexiy.com"
+  ],
+  "funil": {},
+  "anuncios": [
+    {
+      "ad_id": "5649694696",
+      "network": "Outbrain",
+      "gravity": 90,
+      "headline": "Ständig taube Füße? Nervenschädigung bei Diabetes gezielt lindern!",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-11-16",
+      "movimento": "parado",
+      "angle_id": "NEURO-A5",
+      "thumbnail_url": ""
+    },
+    {
+      "ad_id": "5685599085",
+      "network": "Outbrain",
+      "gravity": 4,
+      "headline": "Ständig taube Füße? Nervenschädigung bei Diabetes gezielt lindern!",
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-11-25",
+      "movimento": "parado",
+      "angle_id": "NEURO-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_glasgowtimes_co_uk_2026_11_25_87bb6cab.webp"
+    },
+    {
+      "ad_id": "5708106234",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Neuropathie im Winter: Ein Schuh überrascht alle Experten!",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_dailyecho_co_uk_2026_12_02_3d75417e.webp"
+    },
+    {
+      "ad_id": "5708106306",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Neuropathie im Winter: Ein Schuh überrascht alle Experten!",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_dailyecho_co_uk_2026_12_02_b1fa36ce.webp"
+    },
+    {
+      "ad_id": "5708106373",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Neuropathie im Winter: Ein Schuh überrascht alle Experten!",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_dailyecho_co_uk_2026_12_02_a3642247.webp"
+    }
+  ],
+  "diff_desde_ontem": "classe parado→lancando; n anúncios agora 5."
+}

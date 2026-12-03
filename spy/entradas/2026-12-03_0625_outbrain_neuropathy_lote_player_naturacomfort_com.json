@@ -1,0 +1,130 @@
+{
+  "data_coleta": "2026-12-03",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "naturacomfort.com",
+  "status": "escalando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain",
+    "AdsKeeper"
+  ],
+  "n_anuncios": 6,
+  "n_headlines": 3,
+  "headlines": [
+    "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+    "Neuropatia zniknie w ciągu 2 dni! Dostępne w każdej aptece, a nazywa się...",
+    "1/2 szklanki każdego ranka szybko eliminuje neuropatię!"
+  ],
+  "max_gravity": 629,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 629,
+      "ad_id": "5230097006",
+      "last_seen": "2026-12-02"
+    },
+    "adskeeper": {
+      "network": "AdsKeeper",
+      "gravity": 40,
+      "ad_id": "5703063786",
+      "last_seen": "2026-12-01"
+    }
+  },
+  "first_seen": "2026-08-14",
+  "last_seen": "2026-12-02",
+  "movimentos": {
+    "escalando": [
+      "5230097006"
+    ],
+    "testando": [
+      "5230079794",
+      "5232171201"
+    ],
+    "lancando": [
+      "5703063786",
+      "5705447455",
+      "5704567415"
+    ]
+  },
+  "dominios_ligados": [
+    "adskeeper.co.uk",
+    "candy.ai",
+    "dailycarepro.com",
+    "solveclocktext.space"
+  ],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://naturacomfort.com/ devolveu HTTP 403 (nginx) no acesso direto (curl, 02/12). Oferta não legível. Anúncios AdsKeeper PL «Neuropatia zniknie w ciągu 2 dni!…» e «1/2 szklanki każdego ranka szybko eliminuje neuropatię!». Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5230097006",
+      "network": "Outbrain",
+      "gravity": 629,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-02",
+      "movimento": "escalando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_08_14_091e3df9.webp"
+    },
+    {
+      "ad_id": "5703063786",
+      "network": "AdsKeeper",
+      "gravity": 40,
+      "headline": "Neuropatia zniknie w ciągu 2 dni! Dostępne w każdej aptece, a nazywa się...",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_newsyou_info_2026_11_30_60074f3e.webp"
+    },
+    {
+      "ad_id": "5705447455",
+      "network": "AdsKeeper",
+      "gravity": 22,
+      "headline": "Neuropatia zniknie w ciągu 2 dni! Dostępne w każdej aptece, a nazywa się...",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_fastpic_org_2026_12_01_0abaf5fa.webp"
+    },
+    {
+      "ad_id": "5704567415",
+      "network": "AdsKeeper",
+      "gravity": 21,
+      "headline": "1/2 szklanki każdego ranka szybko eliminuje neuropatię!",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_fastpic_org_2026_12_01_b1d7ec1f.webp"
+    },
+    {
+      "ad_id": "5230079794",
+      "network": "Outbrain",
+      "gravity": 13,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-02",
+      "movimento": "testando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_08_14_9c871aff.webp"
+    },
+    {
+      "ad_id": "5232171201",
+      "network": "Outbrain",
+      "gravity": 13,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-08-15",
+      "last_seen": "2026-12-01",
+      "movimento": "testando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_08_15_ae018b4d.webp"
+    }
+  ],
+  "diff_desde_ontem": "classe lancando→escalando; máx. gravidade 40→629; n anúncios agora 6."
+}
