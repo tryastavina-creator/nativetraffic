@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-03",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "best-sound.net",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "BenQ佳世達集團旗下聽力通路【虹韻助聽器】"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5710605081",
+      "last_seen": "2026-12-02"
+    }
+  },
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "movimentos": {
+    "lancando": [
+      "5710605081"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://best-sound.net/ devolveu HTTP 200 com página de verificação anti-bot («One moment, please... Please wait while your request is being verified», curl em 03/12). Oferta não legível. Anúncio Outbrain/Taboola TW «BenQ佳世達集團旗下聽力通路【虹韻助聽器】» (rede de aparelhos auditivos). Produto e preço em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5710605081",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "BenQ佳世達集團旗下聽力通路【虹韻助聽器】",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_milb_com_2026_12_02_6def45f7.jpg"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-03."
+}
