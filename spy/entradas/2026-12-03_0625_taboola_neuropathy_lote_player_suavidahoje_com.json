@@ -1,0 +1,54 @@
+{
+  "data_coleta": "2026-12-03",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "suavidahoje.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "1 einfacher Trick lindert jahrelange Nervenschmerzen und brennende Füße"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5710887237",
+      "last_seen": "2026-12-02"
+    }
+  },
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "movimentos": {
+    "lancando": [
+      "5710887237"
+    ]
+  },
+  "dominios_ligados": [
+    "healthtribunenews.com"
+  ],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://suavidahoje.com/ devolveu HTTP 406 Not Acceptable no acesso direto (curl, 03/12). Oferta não legível. Anúncio Taboola (geo DK) com headline alemã «1 einfacher Trick lindert jahrelange Nervenschmerzen…». Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5710887237",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "1 einfacher Trick lindert jahrelange Nervenschmerzen und brennende Füße",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "movimento": "lancando",
+      "angle_id": "NEURO-A1",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_ad-hoc-news_de_2026_12_02_725dbc9f.jpg"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-03."
+}
