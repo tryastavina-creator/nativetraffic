@@ -1,0 +1,284 @@
+{
+  "data_coleta": "2026-12-04",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "yournaturalharmony.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain",
+    "Taboola"
+  ],
+  "n_anuncios": 19,
+  "n_headlines": 5,
+  "headlines": [
+    "Brnění, necitlivost v nohou a rukou? Používejte to každý den",
+    "Brnenie, necitlivosť v nohách a rukách? Používajte to každý deň",
+    "Večerní rituál na brnění a pálení nohou, který nestojí skoro nic",
+    "Tento zvláštní lék dobývá Evropu. Neuropatie ustupuje. Za 49 Kč",
+    "Stačí minuta každý večer a nepříjemné mravenčení nohou zmizí. Pouze za 49 Kč"
+  ],
+  "max_gravity": 265,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 0,
+      "ad_id": "5713465565",
+      "last_seen": "2026-12-03"
+    },
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 265,
+      "ad_id": "5660224177",
+      "last_seen": "2026-11-20"
+    }
+  },
+  "first_seen": "2026-11-18",
+  "last_seen": "2026-12-03",
+  "movimentos": {
+    "lancando": [
+      "5713465565",
+      "5713732138",
+      "5713732798",
+      "5713947825",
+      "5713948188",
+      "5713996162",
+      "5714186090",
+      "5714450459",
+      "5714501356",
+      "5714502544",
+      "5714697242",
+      "5714744031"
+    ],
+    "parado": [
+      "5658139095",
+      "5657958720",
+      "5658498003",
+      "5657955404",
+      "5660224177",
+      "5658321406",
+      "5657982378"
+    ]
+  },
+  "dominios_ligados": [
+    "naturacomfort.com",
+    "serenatura24.com"
+  ],
+  "funil": {
+    "status": "legivel",
+    "resumo": "https://yournaturalharmony.com/ (HTTP 200) é um «calm buyer’s guide» em inglês sobre produtos com extratos de plantas para 40+ (perguntas antes de comprar), sem oferta nem preço na home (curl, 04/12). Os 12 cartões Outbrain SK/CZ de 03/12 usam a headline do naturacomfort.com «Brnenie, necitlivosť v nohách a rukách? Používajte to každý deň» (100 pares phash 0): a home parece página neutra; o lander real do anúncio não foi lido. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5660224177",
+      "network": "Taboola",
+      "gravity": 265,
+      "headline": "Tento zvláštní lék dobývá Evropu. Neuropatie ustupuje. Za 49 Kč",
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-11-20",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_onlyu_cz_2026_11_19_8519e2e1.jpg"
+    },
+    {
+      "ad_id": "5658139095",
+      "network": "Taboola",
+      "gravity": 189,
+      "headline": "Večerní rituál na brnění a pálení nohou, který nestojí skoro nic",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-23",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_jimeto_cz_2026_11_18_2efddf6e.jpg"
+    },
+    {
+      "ad_id": "5658321406",
+      "network": "Taboola",
+      "gravity": 175,
+      "headline": "Tento zvláštní lék dobývá Evropu. Neuropatie ustupuje. Za 49 Kč",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-19",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_onlyu_cz_2026_11_18_c44207f1.jpg"
+    },
+    {
+      "ad_id": "5658498003",
+      "network": "Taboola",
+      "gravity": 131,
+      "headline": "Večerní rituál na brnění a pálení nohou, který nestojí skoro nic",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-22",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_11_18_7f852a31.jpg"
+    },
+    {
+      "ad_id": "5657958720",
+      "network": "Taboola",
+      "gravity": 117,
+      "headline": "Večerní rituál na brnění a pálení nohou, který nestojí skoro nic",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-23",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_jimeto_cz_2026_11_18_c633a143.jpg"
+    },
+    {
+      "ad_id": "5657955404",
+      "network": "Taboola",
+      "gravity": 106,
+      "headline": "Večerní rituál na brnění a pálení nohou, který nestojí skoro nic",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-21",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_11_18_9a88abe1.jpg"
+    },
+    {
+      "ad_id": "5657982378",
+      "network": "Taboola",
+      "gravity": 72,
+      "headline": "Stačí minuta každý večer a nepříjemné mravenčení nohou zmizí. Pouze za 49 Kč",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-20",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_11_18_e7465bbd.jpg"
+    },
+    {
+      "ad_id": "5713465565",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Brnění, necitlivost v nohou a rukou? Používejte to každý den",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_dailyecho_co_uk_2026_12_03_36f1e5cf.webp"
+    },
+    {
+      "ad_id": "5713732138",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to každý deň",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_12_03_653e19c9.webp"
+    },
+    {
+      "ad_id": "5713732798",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to každý deň",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_12_03_fad2ce23.webp"
+    },
+    {
+      "ad_id": "5713947825",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to každý deň",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_12_03_324bf854.webp"
+    },
+    {
+      "ad_id": "5713948188",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to každý deň",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_12_03_c757293b.webp"
+    },
+    {
+      "ad_id": "5713996162",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to každý deň",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_12_03_bd188377.webp"
+    },
+    {
+      "ad_id": "5714186090",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to každý deň",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_12_03_0c56adbe.webp"
+    },
+    {
+      "ad_id": "5714450459",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to každý deň",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_12_03_12ff1612.webp"
+    },
+    {
+      "ad_id": "5714501356",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to každý deň",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_12_03_7894ac4a.webp"
+    },
+    {
+      "ad_id": "5714502544",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to každý deň",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_12_03_5ad43b79.webp"
+    },
+    {
+      "ad_id": "5714697242",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to každý deň",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_12_03_fa556ca4.webp"
+    },
+    {
+      "ad_id": "5714744031",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to každý deň",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_12_03_00e892e4.webp"
+    }
+  ],
+  "diff_desde_ontem": "classe parado→lancando; n anúncios agora 19."
+}
