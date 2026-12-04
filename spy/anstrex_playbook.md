@@ -271,3 +271,16 @@
 - Rever amanhã: artstampsea HR 1036, naturacomfort SK 629, science-actualite 510, testeauditivo24 1430/780, hearclear 626.
 - Funis novos (só leitura): best-sound.net (anti-bot), suavidahoje.com (406). Nada foi enviado.
 - Snapshots master_2026-12-02 e players_2026-12-02 copiados antes da mescla.
+
+## Coleta (2026-12-04)
+- Date Range: **2026-11-04 a 2026-12-03** em todas as visões. Classes: parado = última vista ≤ 30/11; lançando = first_seen ≥ 27/11. Diff contra 03/12.
+- Contagem conferida com o status do coletor: hearing 205 linhas (E|tinnitus 10, máx. 1601; máx. em hearing 2417; C=F nos dois termos e hearing A=E, válidas); neuropathy 217 linhas + 1 comentário «E|nerve: 0 ads» (máx. 181). E|neuropathy 10 (máx. 800), D|nerve 2, D|numbness 1, E|numbness 3, E|tingling 6 (máx. 629). 74 landers pedidos, 73 lidos, 1 em branco (445550: painel não carregou, API 422).
+- **Id suspeito:** 445550 (A|tinnitus) tem thumbnail, headline, gravidade, strength e datas idênticos a 3889376335 (wellnessgaze.com, D|tinnitus). Provável id lido errado do DOM; ficou no master como coletado (sem domínio). Ao ver id curto (< 10 dígitos), conferir no painel antes de pedir lander.
+- Visão F: hearing/tinnitus F máx. 0 e F|neuropathy máx. 51, dentro do filtro.
+- Notas do coletor: A|neuropathy reconstruída da 1.ª leitura limpa (uma releitura trocou 4288990865 por 5535537119; 4288990865 também está em E). Typo de thumbnail em C|tingling 5713621426 (o convert ficou com a URL certa de C|numbness).
+- Excluídos: superdin.co.il e infoseek.co.jp (Nvidia) em hearing; nenhum em neuropathy.
+- Rever de 03/12: artstampsea HR 1036, testeauditivo24 1430/780 e hearclear 626 **ausentes** (não confirmados); naturacomfort SK 629 repetiu idêntico (strength 54599 igual, não confirma); science-actualite 510→355 (não confirmou). buyhears não apareceu.
+- Confirmados: lds.xyz 1207→2223, testeauditivo24 1432→1569, beauty-ri 541→800, washbosswhale AdsKeeper CZ 397→558. Artefatos novos (metade, strength igual): bonne-audition 813→407 e 592→296, kalmeda 4×250→125, green-ri 379→190, washbosswhale 388→194 e 234→117.
+- Rever amanhã: geers.pl 5703047802 2417, healthmatters24 1601/1570, seravia 897, science-actualite 552/513, naturacomfort 5230043727 494.
+- Funis novos/alterados (só leitura): hiddenhearing.co.uk (→ audika.co.uk), bacanomart.com (verificação de navegador, 403), portalsaudenews.com (advertorial BR → spray Neutrazon), yournaturalharmony.com (buyer’s guide neutro). Nada foi enviado.
+- Snapshots master_2026-12-03 e players_2026-12-03 copiados antes da mescla.
