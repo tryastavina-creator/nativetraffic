@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-04",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "hiddenhearing.co.uk",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "London clinic is giving away free hearing tests (See if you qualify)"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5714486203",
+      "last_seen": "2026-12-03"
+    }
+  },
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03",
+  "movimentos": {
+    "lancando": [
+      "5714486203"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "legivel",
+    "resumo": "https://hiddenhearing.co.uk/ redireciona (HTTP 200) para https://www.audika.co.uk/ — «Audika | Free hearing tests & hearing aids»: rede de clínicas auditivas no Reino Unido, agendamento de teste auditivo grátis, preços e financiamento de aparelhos (curl, 04/12). Anúncio Taboola GB «London clinic is giving away free hearing tests (See if you qualify)», 0. Produto/preço específicos em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5714486203",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "London clinic is giving away free hearing tests (See if you qualify)",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_ydr_com_2026_12_03_946c3e5d.jpg"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-04."
+}
