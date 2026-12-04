@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-04",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "bacanomart.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Mgid"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Especialista revela la forma más rápida de aliviar la neuropatía del pie"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "mgid": {
+      "network": "Mgid",
+      "gravity": 0,
+      "ad_id": "5714545693",
+      "last_seen": "2026-12-03"
+    }
+  },
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03",
+  "movimentos": {
+    "lancando": [
+      "5714545693"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://bacanomart.com/ devolveu HTTP 403 com página «Verifying your connection...» (verificação de navegador; curl, 04/12). Oferta não legível; não foi feita nenhuma tentativa de contornar. Anúncio Mgid CO «Especialista revela la forma más rápida de aliviar la neuropatía del pie», 0. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5714545693",
+      "network": "Mgid",
+      "gravity": 0,
+      "headline": "Especialista revela la forma más rápida de aliviar la neuropatía del pie",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_pravda-tv_com_2026_12_03_ef4910fc.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-04."
+}
