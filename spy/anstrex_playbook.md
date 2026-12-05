@@ -284,3 +284,16 @@
 - Rever amanhã: geers.pl 5703047802 2417, healthmatters24 1601/1570, seravia 897, science-actualite 552/513, naturacomfort 5230043727 494.
 - Funis novos/alterados (só leitura): hiddenhearing.co.uk (→ audika.co.uk), bacanomart.com (verificação de navegador, 403), portalsaudenews.com (advertorial BR → spray Neutrazon), yournaturalharmony.com (buyer’s guide neutro). Nada foi enviado.
 - Snapshots master_2026-12-03 e players_2026-12-03 copiados antes da mescla.
+- Entrega: o create_or_update_file do conector GitHub desescapa entidades HTML (&quot;, &amp;) no conteúdo; push_files preserva os bytes. Arquivos com entidades (movimentos.html, playbook) vão por push_files; push_files aceita no máx. 4 arquivos via $file por chamada.
+
+## Coleta (2026-12-05)
+- Date Range: **2026-11-05 a 2026-12-04** em todas as visões, Reset All antes de cada visão. Classes: parado = última vista ≤ 01/12; lançando = first_seen ≥ 28/11. Diff contra 04/12 (a rodada de 04/12 foi feita pela própria rotina; esta, à mão sobre os scripts `_04`).
+- Contagem conferida com o status do coletor: hearing 200 linhas (E|tinnitus 5; E|hearing = A|hearing e F|hearing = C|hearing, mesmos ids, válidas); neuropathy 242 linhas, nenhuma visão com 0 anúncios (D|nerve 4, E|nerve 1 com máx. do slider 315, D|numbness 11, E|numbness 7, E|tingling 9: curtos, não é limite de slider). 82 landers lidos, nenhum em branco.
+- Visão F: gravidade ≤ 60 verificada (tinnitus máx. 10, hearing 0, neuropathy 42). Auditoria de 20/11 a 05/12 segue com só 01/12 neuropathy F sem filtro.
+- **Outlier buyhears.com 5187552178 (painel):** 02/12 15995 / 3.039.063; 03/12 15338 / 3.067.488; 05/12 29920 / 3.126.220. Repetiu com strength subindo: confirmado como patamar; o salto da gravidade (~1,95×) é leitura única, rever. A leitura do painel não entra no master (o player aparece como parado, última vista 01/12). Fora do top 3.
+- Confirmados: healthmatters24 Taboola SK 1601→1334 e 1570→1261, science-actualite 552→567 e 513→781, artstampsea HR 1036→741 (atividade, patamar menor), solveclocktext 461→740. Não confirmados: geers.pl 2417, seravia 897, lds.xyz 2223 e testeauditivo24 1569 (ausentes hoje); naturacomfort 494→280. Pulsos de 1.º dia (strength 2×): healthmatters24 Outbrain 2125 e 2075, yournaturalharmony, bacanomart, kalmeda.
+- Id 445550 (sem domínio; mesmos dados de 3889376335 wellnessgaze): não reapareceu em 05/12; mantido no master como coletado, sem mesclar, aguardando resposta do usuário.
+- Excluídos novos: adskeeper.co.uk G «brucia 7 kg» (emagrecimento); superdin.co.il segue excluído.
+- Funis novos (só leitura): suavidaesaude.com (406), cuidadosdocorpo.com (403). Nada foi enviado.
+- Entrega: create_or_update_file do conector desescapa entidades HTML; arquivos com entidades (movimentos.html, playbook) vão por push_files.
+- Snapshots master_2026-12-04 e players_2026-12-04 copiados antes da mescla.
