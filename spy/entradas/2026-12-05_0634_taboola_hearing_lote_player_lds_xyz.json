@@ -1,0 +1,64 @@
+{
+  "data_coleta": "2026-12-05",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "lds.xyz",
+  "status": "escalando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 2,
+  "n_headlines": 2,
+  "headlines": [
+    "Gratis forsøg med usynlige høreapparater til personer født før 1977",
+    "København: Oplev denne nye høreapparat uden at betale en krone"
+  ],
+  "max_gravity": 2223,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 2223,
+      "ad_id": "4657509526",
+      "last_seen": "2026-12-03"
+    }
+  },
+  "first_seen": "2026-03-30",
+  "last_seen": "2026-12-03",
+  "movimentos": {
+    "escalando": [
+      "4657509526"
+    ],
+    "parado": [
+      "4708052382"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {},
+  "anuncios": [
+    {
+      "ad_id": "4657509526",
+      "network": "Taboola",
+      "gravity": 2223,
+      "headline": "Gratis forsøg med usynlige høreapparater til personer født før 1977",
+      "first_seen": "2026-03-30",
+      "last_seen": "2026-12-03",
+      "movimento": "escalando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_ensonhaber_com_2026_03_30_d1f06642.png"
+    },
+    {
+      "ad_id": "4708052382",
+      "network": "Taboola",
+      "gravity": 286,
+      "headline": "København: Oplev denne nye høreapparat uden at betale en krone",
+      "first_seen": "2026-04-08",
+      "last_seen": "2026-11-29",
+      "movimento": "parado",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_chroniclelive_co_uk_2026_04_08_b15d60db.jpg"
+    }
+  ],
+  "diff_desde_ontem": "n anúncios agora 2."
+}
