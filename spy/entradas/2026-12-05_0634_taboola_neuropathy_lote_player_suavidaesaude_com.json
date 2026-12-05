@@ -1,0 +1,55 @@
+{
+  "data_coleta": "2026-12-05",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "suavidaesaude.com",
+  "status": "escalando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Idosos estão usando isso para aliviar a neuropatia nos pés"
+  ],
+  "max_gravity": 353,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 353,
+      "ad_id": "3859595664",
+      "last_seen": "2026-12-04"
+    }
+  },
+  "first_seen": "2025-09-17",
+  "last_seen": "2026-12-04",
+  "movimentos": {
+    "escalando": [
+      "3859595664"
+    ]
+  },
+  "dominios_ligados": [
+    "healthtribunenews.com",
+    "suavidahoje.com"
+  ],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://suavidaesaude.com/ devolveu HTTP 406 Not Acceptable no acesso direto (curl, 05/12). Oferta não legível. Anúncio Taboola 3859595664 «Idosos estão usando isso para aliviar a neuropatia nos pés» (first_seen 17/09/2025, geos FR/JP/IT/MX no painel). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "3859595664",
+      "network": "Taboola",
+      "gravity": 353,
+      "headline": "Idosos estão usando isso para aliviar a neuropatia nos pés",
+      "first_seen": "2025-09-17",
+      "last_seen": "2026-12-04",
+      "movimento": "escalando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_com_ig_com_br_2025_09_17_cedd7b52.jpg"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-05."
+}

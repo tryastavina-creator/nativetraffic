@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-05",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "cuidadosdocorpo.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Dormência ou queimação nos pés (neuropatia) após os 50 pode ter uma única causa."
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5717567687",
+      "last_seen": "2026-12-04"
+    }
+  },
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04",
+  "movimentos": {
+    "lancando": [
+      "5717567687"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://cuidadosdocorpo.com/ devolveu HTTP 403 (nginx) no acesso direto (curl, 05/12). Oferta não legível. Anúncio Taboola BR 5717567687 «Dormência ou queimação nos pés (neuropatia) após os 50 pode ter uma única causa.» a 0. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5717567687",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Dormência ou queimação nos pés (neuropatia) após os 50 pode ter uma única causa.",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_correiobraziliense_com_br_2026_12_04_b4e9e23b.png"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-05."
+}
