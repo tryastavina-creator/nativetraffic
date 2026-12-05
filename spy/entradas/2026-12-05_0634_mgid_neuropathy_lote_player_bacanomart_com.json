@@ -1,0 +1,112 @@
+{
+  "data_coleta": "2026-12-05",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "bacanomart.com",
+  "status": "escalando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Mgid",
+    "AdsKeeper"
+  ],
+  "n_anuncios": 5,
+  "n_headlines": 2,
+  "headlines": [
+    "Especialista revela la forma más rápida de aliviar la neuropatía del pie",
+    "Neuropatía: no es falta de vitamina B. Conozca al verdadero enemigo (deje de hacer esto)"
+  ],
+  "max_gravity": 320,
+  "gravity_por_rede": {
+    "mgid": {
+      "network": "Mgid",
+      "gravity": 320,
+      "ad_id": "5714545693",
+      "last_seen": "2026-12-04"
+    },
+    "adskeeper": {
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "ad_id": "5717658352",
+      "last_seen": "2026-12-04"
+    }
+  },
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
+  "movimentos": {
+    "lancando": [
+      "5714545693",
+      "5715051530",
+      "5717306736",
+      "5717312022",
+      "5717658352"
+    ]
+  },
+  "dominios_ligados": [
+    "agewelljournal.com",
+    "dailywellpress.com",
+    "thejornalwest.com"
+  ],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://bacanomart.com/ devolveu HTTP 403 com página «Verifying your connection...» (verificação de navegador; curl, 04/12). Oferta não legível; não foi feita nenhuma tentativa de contornar. Anúncio Mgid CO «Especialista revela la forma más rápida de aliviar la neuropatía del pie», 0. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5714545693",
+      "network": "Mgid",
+      "gravity": 320,
+      "headline": "Especialista revela la forma más rápida de aliviar la neuropatía del pie",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_pravda-tv_com_2026_12_03_ef4910fc.webp"
+    },
+    {
+      "ad_id": "5715051530",
+      "network": "Mgid",
+      "gravity": 0,
+      "headline": "Especialista revela la forma más rápida de aliviar la neuropatía del pie",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_vikna_if_ua_2026_12_04_28631487.webp"
+    },
+    {
+      "ad_id": "5717306736",
+      "network": "Mgid",
+      "gravity": 0,
+      "headline": "Neuropatía: no es falta de vitamina B. Conozca al verdadero enemigo (deje de hacer esto)",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "movimento": "lancando",
+      "angle_id": "NEURO-A10",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_formaxmanroe_com_2026_12_04_4732c491.webp"
+    },
+    {
+      "ad_id": "5717312022",
+      "network": "Mgid",
+      "gravity": 0,
+      "headline": "Neuropatía: no es falta de vitamina B. Conozca al verdadero enemigo (deje de hacer esto)",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "movimento": "lancando",
+      "angle_id": "NEURO-A10",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_topikini_com_2026_12_04_70008b31.webp"
+    },
+    {
+      "ad_id": "5717658352",
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "headline": "Neuropatía: no es falta de vitamina B. Conozca al verdadero enemigo (deje de hacer esto)",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "movimento": "lancando",
+      "angle_id": "NEURO-A10",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_onlinefmradio_in_2026_12_04_1d11ccba.webp"
+    }
+  ],
+  "diff_desde_ontem": "classe lancando→escalando; máx. gravidade 0→320; n anúncios agora 5."
+}
