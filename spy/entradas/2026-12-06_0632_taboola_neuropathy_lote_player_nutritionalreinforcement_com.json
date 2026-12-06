@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-06",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "nutritionalreinforcement.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Tingling Nerves Screaming? This Can Help Neuropathy"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5718331910",
+      "last_seen": "2026-12-05"
+    }
+  },
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "movimentos": {
+    "lancando": [
+      "5718331910"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "parcial",
+    "resumo": "https://nutritionalreinforcement.com/ (HTTP 200, curl, 06/12) é um site «Nutritional Reinforcement Dietary Supplement» com posts genéricos de bem-estar (sol e saúde mental, exercício) e menus Review/Blog/Contact; sem oferta nem preço na home. Anúncio Taboola US 5718331910 «Tingling Nerves Screaming? This Can Help Neuropathy» a 0. Produto e preço em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5718331910",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Tingling Nerves Screaming? This Can Help Neuropathy",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_usatoday_com_2026_12_05_e02b94d8.png"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-06."
+}
