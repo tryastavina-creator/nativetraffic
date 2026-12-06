@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-06",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "sablestuffslate.live",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Mgid"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Égő, bizsergő lábak? Nem mindig a fáradtság áll a háttérben."
+  ],
+  "max_gravity": 60,
+  "gravity_por_rede": {
+    "mgid": {
+      "network": "Mgid",
+      "gravity": 60,
+      "ad_id": "5716869678",
+      "last_seen": "2026-12-04"
+    }
+  },
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04",
+  "movimentos": {
+    "lancando": [
+      "5716869678"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://sablestuffslate.live/ devolveu HTTP 200 com corpo vazio (content-length 0, Cloudflare; curl, 06/12). Oferta não legível. Anúncio Mgid HU 5716869678 «Égő, bizsergő lábak? Nem mindig a fáradtság áll a háttérben.» (60, strength 120). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5716869678",
+      "network": "Mgid",
+      "gravity": 60,
+      "headline": "Égő, bizsergő lábak? Nem mindig a fáradtság áll a háttérben.",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_infokita_click_2026_12_04_b58b3da2.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-06."
+}
