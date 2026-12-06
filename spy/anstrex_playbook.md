@@ -297,3 +297,15 @@
 - Funis novos (só leitura): suavidaesaude.com (406), cuidadosdocorpo.com (403). Nada foi enviado.
 - Entrega: create_or_update_file do conector desescapa entidades HTML; arquivos com entidades (movimentos.html, playbook) vão por push_files.
 - Snapshots master_2026-12-04 e players_2026-12-04 copiados antes da mescla.
+
+## Coleta (2026-12-06)
+- Date Range: **2026-11-06 a 2026-12-05** em todas as visões, Reset All antes de cada visão. Classes: parado = última vista ≤ 02/12; lançando = first_seen ≥ 29/11. Diff contra 05/12 (scripts `_06`, base `_05`).
+- Contagem conferida com o status do coletor: hearing 204 linhas (E|tinnitus 9, máx. do slider 1102); neuropathy 259 linhas, nenhuma visão com 0 anúncios (D|nerve 5, E|nerve 1 refeita depois de uma travada, E|numbness 13; máx. dos sliders: neuropathy 1284, nerve 637, numbness 950, tingling 950). 73 landers lidos, nenhum em branco.
+- Visão F: hearing todos com gravidade 0 (filtro 0-60 confirmado) e neuropathy máx. 50. Auditoria de 20/11 a 06/12 segue com só 01/12 neuropathy F sem filtro.
+- **Outlier buyhears.com 5187552178 (painel):** 02/12 15995 / 3.039.063; 03/12 15338 / 3.067.488; 05/12 29920 / 3.126.220; 06/12 29262 / 3.154.825. Confirmado no novo patamar (repetiu, strength subindo). A leitura do painel continua fora do master (o player aparece como parado, última vista 01/12), aguardando decisão do usuário. Fora do top 3.
+- Confirmados: testeauditivo24 1569→1909, healthmatters24 Taboola SK 1334→1102 e 1261→1021, seravia (voltou, 715), science-actualite 781→803 e 567→558, beauty-ri 800→741, solveclocktext 740→610. Repetiram idênticos (strength congelado, não confirmam): washbosswhale SI 952 e green-ri AdsKeeper SI 782. Ausentes: geers.pl 2417 e lds.xyz 2223 (última vista 03/12). Artefatos (metade, strength igual): healthmatters24 Outbrain 2075→1038 e naturacomfort 280→140. Pulsos de 1.º dia (strength 2×): healthmatters24 Outbrain 2075, audibene.de, yournaturalharmony (cluster).
+- Id 445550 (sem domínio; mesmos dados de 3889376335 wellnessgaze): não reapareceu em 06/12; mantido no master como coletado, sem mesclar, aguardando resposta do usuário.
+- Filtro de nicho: acrescentados os termos húngaros bizsergő/zsibbad (sablestuffslate.live tinha sido excluído por engano). Excluídos novos: pgsrc.com G «Sumea näkö…» (visão), consumer-times.com (urinário), snook-nitres-sars.space (anúncio de zumbido num view de neuropatia, nicho hearing); adskeeper.co.uk G e superdin.co.il seguem excluídos.
+- Funis novos (só leitura): sablestuffslate.live (HTTP 200 com corpo vazio), nutritionalreinforcement.com (blog de suplemento, sem oferta). Nada foi enviado.
+- Entrega: create_or_update_file do conector desescapa entidades HTML; arquivos com entidades (movimentos.html, playbook) vão por push_files; tudo foi por push_files e conferido por SHA de blob.
+- Snapshots master_2026-12-05 e players_2026-12-05 copiados antes da mescla.
