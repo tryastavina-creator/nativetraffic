@@ -1,0 +1,54 @@
+{
+  "data_coleta": "2026-12-07",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "natureoffersforsale.top",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Mgid"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "¿Tiene neuropatía en los pies? Lea antes de que desaparezca"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "mgid": {
+      "network": "Mgid",
+      "gravity": 0,
+      "ad_id": "5722960412",
+      "last_seen": "2026-12-06"
+    }
+  },
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "movimentos": {
+    "lancando": [
+      "5722960412"
+    ]
+  },
+  "dominios_ligados": [
+    "artstampsea.beauty"
+  ],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://natureoffersforsale.top/ devolveu HTTP 404 (nginx; curl, 07/12). Anúncio Mgid CO 5722960412 «¿Tiene neuropatía en los pies? Lea antes de que desaparezca» a 0. Oferta não legível. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5722960412",
+      "network": "Mgid",
+      "gravity": 0,
+      "headline": "¿Tiene neuropatía en los pies? Lea antes de que desaparezca",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_odpowiedzi_net_2026_12_06_d7110315.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-07."
+}

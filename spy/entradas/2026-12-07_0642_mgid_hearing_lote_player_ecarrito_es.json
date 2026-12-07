@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-07",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "ecarrito.es",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Mgid"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "¿Ya no oye bien en las comidas familiares? Mire esto"
+  ],
+  "max_gravity": 190,
+  "gravity_por_rede": {
+    "mgid": {
+      "network": "Mgid",
+      "gravity": 190,
+      "ad_id": "5718344378",
+      "last_seen": "2026-12-06"
+    }
+  },
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
+  "movimentos": {
+    "lancando": [
+      "5718344378"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "parcial",
+    "resumo": "https://ecarrito.es/ (HTTP 200, curl, 07/12) é uma loja Shopify genérica em espanhol (seladores antiumidade, spray antimofo, impermeabilizante, €30–€47); nenhum produto de audição na home. Anúncio Mgid ES 5718344378 «¿Ya no oye bien en las comidas familiares? Mire esto» (190, strength 380, 2×). A página de destino do anúncio não foi lida; produto e preço do funil em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5718344378",
+      "network": "Mgid",
+      "gravity": 190,
+      "headline": "¿Ya no oye bien en las comidas familiares? Mire esto",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_jeuxdefriv250_net_2026_12_05_21476093.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-07."
+}
