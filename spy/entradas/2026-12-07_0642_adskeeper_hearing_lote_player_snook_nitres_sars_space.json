@@ -1,0 +1,89 @@
+{
+  "data_coleta": "2026-12-07",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "snook-nitres-sars.space",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "AdsKeeper"
+  ],
+  "n_anuncios": 4,
+  "n_headlines": 2,
+  "headlines": [
+    "Si tienes tinnitus, el nervio está medio muerto; hazlo ya mismo",
+    "Experto en audición: Si tienes pérdida auditiva o tinnitus, ¡hazlo!"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "adskeeper": {
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "ad_id": "5723437875",
+      "last_seen": "2026-12-06"
+    }
+  },
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "movimentos": {
+    "lancando": [
+      "5723437875",
+      "5723438164",
+      "5723438337",
+      "5723439484"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://snook-nitres-sars.space/ (HTTP 200, curl, 07/12): advertorial em espanhol «Esfera de la otorrinolaringología», depoimento de um «profesor Stefano Tomassini» sobre uma «fórmula especial para ayudar a regenerar las células del oído»; preço 69800 CLP riscado → 34900 CLP, com urgência de desconto. Nome do produto não legível no texto. Anúncios AdsKeeper CL «Si tienes tinnitus, el nervio está medio muerto; hazlo ya mismo» e «Experto en audición: Si tienes pérdida auditiva o tinnitus, ¡hazlo!» a 0. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5723437875",
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "headline": "Si tienes tinnitus, el nervio está medio muerto; hazlo ya mismo",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_lavidalucida_com_2026_12_06_5f2b4ca0.webp"
+    },
+    {
+      "ad_id": "5723438164",
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "headline": "Si tienes tinnitus, el nervio está medio muerto; hazlo ya mismo",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_crimechannels_com_2026_12_06_a5ae4135.webp"
+    },
+    {
+      "ad_id": "5723438337",
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "headline": "Experto en audición: Si tienes pérdida auditiva o tinnitus, ¡hazlo!",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A2",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_crimechannels_com_2026_12_06_c2153694.webp"
+    },
+    {
+      "ad_id": "5723439484",
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "headline": "Si tienes tinnitus, el nervio está medio muerto; hazlo ya mismo",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_vkusnobg_eu_2026_12_06_2471218c.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-07."
+}
