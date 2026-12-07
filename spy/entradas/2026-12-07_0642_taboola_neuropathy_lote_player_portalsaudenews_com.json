@@ -1,0 +1,96 @@
+{
+  "data_coleta": "2026-12-07",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "portalsaudenews.com",
+  "status": "escalando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 4,
+  "n_headlines": 4,
+  "headlines": [
+    "Neuropatia e dor nos nervos? Faça isso antes de dormir",
+    "Sofre com neuropatia? Experimente este spray natural",
+    "Todos que sofrem com neuropatia precisam conhecer esta solução natural",
+    "Formigamento e queimação nos pés? Faça isso antes de dormir"
+  ],
+  "max_gravity": 348,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 348,
+      "ad_id": "5602108248",
+      "last_seen": "2026-11-24"
+    }
+  },
+  "first_seen": "2026-01-26",
+  "last_seen": "2026-12-04",
+  "movimentos": {
+    "escalando": [
+      "4288990865"
+    ],
+    "parado": [
+      "5586327370",
+      "5602108248",
+      "5638221984"
+    ]
+  },
+  "dominios_ligados": [
+    "healthtribunenews.com",
+    "suavidahoje.com"
+  ],
+  "funil": {
+    "status": "legivel",
+    "resumo": "https://portalsaudenews.com/ é um WordPress com menu de advertoriais (Adv Neuropatia Taboola, Adv Neuropatia Google, Adv Ciático, Adv Diabetes, etc.). A página «Adv Neuropatia Taboola» (/neuropatia-wp/, «Tratamento Para Neuropatia») é advertorial em PT-BR: «O \"Segredo\" da USP: vazamento revela spray natural que elimina queimação neuropática», contra gabapentina/pregabalina, com depoimentos, e leva ao spray tópico Neutrazon (neutrazon.com/original/, «Site Oficial», «restam apenas 11 frascos com valor promocional»). Preço não aparece no HTML estático (em branco). O lander exato do anúncio não foi lido no painel (lander_url em branco); a página foi escolhida pelo menu. Curl, 04/12. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5602108248",
+      "network": "Taboola",
+      "gravity": 348,
+      "headline": "Todos que sofrem com neuropatia precisam conhecer esta solução natural",
+      "first_seen": "2026-11-05",
+      "last_seen": "2026-11-24",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_acidadeon_com_2026_11_05_5d2880fc.png"
+    },
+    {
+      "ad_id": "4288990865",
+      "network": "Taboola",
+      "gravity": 319,
+      "headline": "Neuropatia e dor nos nervos? Faça isso antes de dormir",
+      "first_seen": "2026-01-26",
+      "last_seen": "2026-12-04",
+      "movimento": "escalando",
+      "angle_id": "NEURO-A14",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_em_com_br_2026_01_26_92c55c48.png"
+    },
+    {
+      "ad_id": "5586327370",
+      "network": "Taboola",
+      "gravity": 136,
+      "headline": "Sofre com neuropatia? Experimente este spray natural",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-11-24",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_acidadeon_com_2026_11_01_9938117b.jpg"
+    },
+    {
+      "ad_id": "5638221984",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Formigamento e queimação nos pés? Faça isso antes de dormir",
+      "first_seen": "2026-11-13",
+      "last_seen": "2026-11-13",
+      "movimento": "parado",
+      "angle_id": "NEURO-A14",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_techtudo_com_br_2026_11_13_ef3d66aa.png"
+    }
+  ],
+  "diff_desde_ontem": "máx. gravidade 637→348; n anúncios agora 4."
+}
