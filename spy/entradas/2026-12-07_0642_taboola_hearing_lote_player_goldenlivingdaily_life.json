@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-07",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "goldenlivingdaily.life",
+  "status": "escalando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Why Melbourne Aussies Are Ditching Overpriced Hearing Aids"
+  ],
+  "max_gravity": 323,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 323,
+      "ad_id": "5529405152",
+      "last_seen": "2026-12-06"
+    }
+  },
+  "first_seen": "2026-10-17",
+  "last_seen": "2026-12-06",
+  "movimentos": {
+    "escalando": [
+      "5529405152"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "parcial",
+    "resumo": "https://goldenlivingdaily.life/ (HTTP 200, curl, 07/12) é uma publicação de saúde/estilo de vida em inglês com aviso «Commissions may be earned on purchases made through links» (afiliado). A home destaca «We Tested the Actual Cost of 5 Top Hearing Aids in Australia» e «We Spent 6 Months Investigating Every Hearing Aid Option in Australia». Anúncio Taboola AU 5529405152 «Why Melbourne Aussies Are Ditching Overpriced Hearing Aids» (323, strength 2377). Produto e preço não visíveis na home. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5529405152",
+      "network": "Taboola",
+      "gravity": 323,
+      "headline": "Why Melbourne Aussies Are Ditching Overpriced Hearing Aids",
+      "first_seen": "2026-10-17",
+      "last_seen": "2026-12-06",
+      "movimento": "escalando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_knoxnews_com_2026_10_17_1ffea2b4.png"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-07."
+}
