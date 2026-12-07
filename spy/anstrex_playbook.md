@@ -309,3 +309,17 @@
 - Funis novos (só leitura): sablestuffslate.live (HTTP 200 com corpo vazio), nutritionalreinforcement.com (blog de suplemento, sem oferta). Nada foi enviado.
 - Entrega: create_or_update_file do conector desescapa entidades HTML; arquivos com entidades (movimentos.html, playbook) vão por push_files; tudo foi por push_files e conferido por SHA de blob.
 - Snapshots master_2026-12-05 e players_2026-12-05 copiados antes da mescla.
+
+## Coleta (2026-12-07)
+- Date Range: **2026-11-07 a 2026-12-06** em todas as visões, Reset All antes de cada visão. Classes: parado = última vista ≤ 03/12; lançando = first_seen ≥ 30/11. Diff contra 06/12 (scripts `_07`, base `_06`).
+- Contagem conferida por visão: hearing 204 linhas (E|tinnitus 9, máx. do slider 1613); neuropathy 250 linhas, nenhuma visão com 0 anúncios (D|nerve 3, E|nerve 1 com máx. 319, E|numbness 9, E|tingling 12, demais 15). 72 de 73 landers lidos.
+- Visão F: hearing todos com gravidade 0 e neuropathy máx. 55 (filtro 0-60 ok). Auditoria de 20/11 a 07/12 segue com só 01/12 neuropathy F sem filtro.
+- **Id com painel inválido:** 5722720833 (hearing C/F, Mgid DK «Forskere forbløffede…», a 0): o painel respondeu «selected id is invalid» (API 422) e o domínio ficou em branco, como no caso 445550. Ficou no master sem domínio; a headline é a mesma do cluster pgsrc/herelnd DK.
+- **Outlier buyhears.com 5187552178 (painel):** 06/12 29262 / 3.154.825 → 07/12 22766 / 3.171.095 (última vista 07/12). Painel não rotulou os números; primeiro = gravidade (assumido). Recuo de 22% com strength subindo: ativo, sem artefato. Continua fora do master, aguardando decisão do usuário. Fora do top 3.
+- Confirmados: lds.xyz 2223→2462 (voltou), testeauditivo24 1266→2203, healthmatters24 Taboola SK 1102→1613 e 1021→1600, audibene.de Outbrain 750→775 (saiu do 2×), science-actualite 803→1176, washbosswhale RO 1109→982 e SI 638→604, green-ri AdsKeeper SI 782→653 (descongelou). Ausentes: geers.pl 1736 e 2417, testeauditivo24 1909, washbosswhale SI 952, beauty-ri 741. Artefatos (strength igual): hearclear 996→498, healthmatters24 Outbrain 1038→260 (¼), portalsaudenews 637→319, yournaturalharmony 825→413 ×2. Congelados: healthmatters24 Outbrain 2075, yournaturalharmony 950.
+- Rever amanhã: healthmatters24 AdsKeeper SK 1066, audibene.de AdsKeeper 810, trendy-info.jp 722, lds.xyz 4801378850 815, washbosswhale AdsKeeper BG 1074, bacanomart 430/415.
+- Filtro de nicho: acrescentado o espanhol «oye» (ecarrito.es «¿Ya no oye bien…?» tinha sido excluído por engano). Excluídos: gazetatema.net (política albanesa) em hearing; snook-nitres-sars.space (zumbido) e consumer-times.com (urinário) nas visões de neuropathy.
+- Funis novos (só leitura): goldenlivingdaily.life (afiliado AU), ecarrito.es (loja Shopify genérica), snook-nitres-sars.space (advertorial, 34900 CLP), natureoffersforsale.top (404), biccy-enviro-pease.site (TIP THERM 799 Kč), deutscher-gesundheits-fachkreis.de (blog). Nada foi enviado.
+- Canal do agente: branch padrão ainda em 2c3382a (25/11), sem pastas spy/ e sem spy/conversa no spy-inbox; nenhum pedido a responder.
+- Entrega: tudo por push_files (máx. 4 arquivos via $file por chamada), conferido por SHA de blob.
+- Snapshots master_2026-12-06 e players_2026-12-06 copiados antes da mescla.
