@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-07",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "biccy-enviro-pease.site",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "AdsKeeper"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Půl šálku každé ráno rychle odstraní neuropatii!"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "adskeeper": {
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "ad_id": "5725092936",
+      "last_seen": "2026-12-06"
+    }
+  },
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "movimentos": {
+    "lancando": [
+      "5725092936"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://biccy-enviro-pease.site/ (HTTP 200, curl, 07/12): advertorial tcheco «Mravenčení a necitlivost chodidel — a tak napořád?» (depoimento «Jarmila, 68»), que leva ao aparelho de diagnóstico TIP THERM Original, 799 Kč, vendido no e-shop PROFI-pedikura.cz (frete grátis acima de 1 500 Kč). Anúncio AdsKeeper CZ 5725092936 «Půl šálku každé ráno rychle odstraní neuropatii!» a 0 — headline do cluster «1/2 šálku» levando a outro produto. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5725092936",
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "headline": "Půl šálku každé ráno rychle odstraní neuropatii!",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_vkusnobg_eu_2026_12_06_60cce300.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-07."
+}
