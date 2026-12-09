@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-09",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "portalg5.com.br",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Pare a neuropatia: descubra como"
+  ],
+  "max_gravity": 4,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 4,
+      "ad_id": "5722194264",
+      "last_seen": "2026-12-06"
+    }
+  },
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "movimentos": {
+    "lancando": [
+      "5722194264"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "parcial",
+    "resumo": "https://portalg5.com.br/ (HTTP 200, curl, 09/12): a home mostra um advertorial genérico de barbeador («Portal G5 – Informação em um clique!»), sem oferta de neuropatia. Anúncio Taboola BR 5722194264 «Pare a neuropatia: descubra como» (4, strength 30). Produto e preço em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5722194264",
+      "network": "Taboola",
+      "gravity": 4,
+      "headline": "Pare a neuropatia: descubra como",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_greenvilleonline_com_2026_12_06_e1e77cfa.jpg"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-09."
+}
