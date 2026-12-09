@@ -323,3 +323,14 @@
 - Canal do agente: branch padrão ainda em 2c3382a (25/11), sem pastas spy/ e sem spy/conversa no spy-inbox; nenhum pedido a responder.
 - Entrega: tudo por push_files (máx. 4 arquivos via $file por chamada), conferido por SHA de blob.
 - Snapshots master_2026-12-06 e players_2026-12-06 copiados antes da mescla.
+
+## Coleta (2026-12-09)
+- Date Range: **2026-11-09 a 2026-12-08** em todas as visões, Reset All antes de cada visão. Classes: parado = última vista ≤ 05/12; lançando = first_seen ≥ 02/12. Diff contra 07/12 (scripts `_09`, base `_07`).
+- **A rodada de 08/12 foi incorporada a esta:** a rotina automática coletou os dois raws de 08/12 (Date Range 2026-11-08..2026-12-07) mas não leu os landers, não analisou e não entregou. Em 09/12 o raw de 08 entrou como fonte mais antiga: anúncio só em 08 → valores de 08 (data_ultima_coleta 2026-12-08); em 08 e 09 → valores de 09 com views/termos/redes/geo unidos. Lista de landers = ids novos de 08+09 sem domínio em master, landers antigos ou JSON (121 ids, todos lidos). Não houve entrega separada de 08/12.
+- 09/12: hearing 206 linhas (E|tinnitus 11); neuropathy 235 linhas, E|numbness 0 (máx. do slider 177), E|nerve 1 (máx. 474), E|tingling 3; F ≤60 nos dois nichos.
+- **Outlier buyhears.com:** 29262 → 22766 → 20574 (strength 3.154.825 → 3.171.095 → 3.189.478). Patamar de ~29 mil não se manteve. Continua fora do master.
+- Hosts de rastreio que não contam como player novo nem top 3: adskeeper.co.uk, pgsrc.com, lphst.com, naturmedizin-news.de (acrescentados ao filtro de hosts do analyze_09). snook-nitres-sars.space é excluído explicitamente do nicho neuropathy (anúncio de zumbido).
+- Regra de pico aplicada a leituras de 3 dias (07/08/09 pelos raws): repetir + strength subindo confirma; metade exata com strength igual = artefato; strength 2× no 1.º dia = pulso; números idênticos com strength congelado não confirmam (trendy-info 486/30026 e beauty-ri 847/68020 em 08 e 09).
+- Correção nos textos gerados: os relatórios de movimentos traziam «desde 04/12» / «Diff vs 04/12» fixos desde 05/12; em 09/12 passaram a dizer 07/12.
+- Funis novos (só leitura): plasmglintmoze.space (palmilhas Akusoli), portalg5.com.br (home genérica), maarivhaboker.co.il (403 Cloudflare, não lido). Nada foi enviado.
+- Snapshots master_2026-12-07 e players_2026-12-07 já existiam (idênticos ao master/players pós-07/12) e foram a base.
