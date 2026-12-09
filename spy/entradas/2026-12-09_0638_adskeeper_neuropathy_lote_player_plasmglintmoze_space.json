@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-09",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "plasmglintmoze.space",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "AdsKeeper"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Een half kopje elke ochtend verhelpt neuropathie in een mum van tijd!"
+  ],
+  "max_gravity": 25,
+  "gravity_por_rede": {
+    "adskeeper": {
+      "network": "AdsKeeper",
+      "gravity": 25,
+      "ad_id": "5726990912",
+      "last_seen": "2026-12-08"
+    }
+  },
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
+  "movimentos": {
+    "lancando": [
+      "5726990912"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "parcial",
+    "resumo": "https://plasmglintmoze.space/ (HTTP 200, curl, 09/12): advertorial em holandês «Wanneer elke stap voelt als op naaldjes lopen…» (assinado «Roos van der Berg»), que leva a palmilhas Akusoli (link akusoli.com), com garantia de 90 dias e frete grátis; preço não aparece na página. O anúncio AdsKeeper NL 5726990912 usa o gancho «Een half kopje elke ochtend verhelpt neuropathie…» (½ xícara), diferente da oferta. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5726990912",
+      "network": "AdsKeeper",
+      "gravity": 25,
+      "headline": "Een half kopje elke ochtend verhelpt neuropathie in een mum van tijd!",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_webtvhd_com_2026_12_07_9862d33a.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-09."
+}
