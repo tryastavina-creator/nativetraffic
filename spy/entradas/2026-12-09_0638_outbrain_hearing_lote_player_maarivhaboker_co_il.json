@@ -1,0 +1,89 @@
+{
+  "data_coleta": "2026-12-09",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "maarivhaboker.co.il",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 4,
+  "n_headlines": 2,
+  "headlines": [
+    "בדקו זכאות למכשיר השמיעה הפרימיום החדש החל מ-300 ₪",
+    "זעיר ונטען: מכשיר השמיעה החדש שמשנה את חוקי המשחק בישראל"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 0,
+      "ad_id": "5728565695",
+      "last_seen": "2026-12-07"
+    }
+  },
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "movimentos": {
+    "lancando": [
+      "5728565695",
+      "5728566222",
+      "5728830584",
+      "5729330688"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://maarivhaboker.co.il/ devolveu HTTP 403 com a página «Attention Required! | Cloudflare» (curl, 09/12). Não tentei contornar. Anúncios Outbrain IL a 0 «בדקו זכאות למכשיר השמיעה הפרימיום החדש החל מ-300 ₪» (aparelho auditivo premium a partir de 300 ₪, segundo a headline). Página não lida; nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5728565695",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "בדקו זכאות למכשיר השמיעה הפרימיום החדש החל מ-300 ₪",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_infomed_co_il_2026_12_07_52cdb6d7.webp"
+    },
+    {
+      "ad_id": "5728566222",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "בדקו זכאות למכשיר השמיעה הפרימיום החדש החל מ-300 ₪",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_hamal_co_il_2026_12_07_f29385b6.webp"
+    },
+    {
+      "ad_id": "5728830584",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "בדקו זכאות למכשיר השמיעה הפרימיום החדש החל מ-300 ₪",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_real-invest_co_il_2026_12_07_a7e7b887.webp"
+    },
+    {
+      "ad_id": "5729330688",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "זעיר ונטען: מכשיר השמיעה החדש שמשנה את חוקי המשחק בישראל",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_one_co_il_2026_12_07_b75db3ab.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-09."
+}
