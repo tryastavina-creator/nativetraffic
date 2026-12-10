@@ -1,0 +1,153 @@
+{
+  "data_coleta": "2026-12-10",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "money-for-life.net",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 9,
+  "n_headlines": 4,
+  "headlines": [
+    "原因は血流じゃない！片足だけしびれる人、実は…",
+    "しびれで足が固まる人は絶対やって！原因は神経損傷。病院は教えない特効薬",
+    "手足のピリピリは神経の悲鳴！スーっと楽になる新習慣",
+    "手がピリピリする人はやって！神経を修復する新習慣"
+  ],
+  "max_gravity": 110,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 110,
+      "ad_id": "5690633084",
+      "last_seen": "2026-11-27"
+    }
+  },
+  "first_seen": "2026-11-27",
+  "last_seen": "2026-12-09",
+  "movimentos": {
+    "lancando": [
+      "5735283517",
+      "5735283551",
+      "5735488960"
+    ],
+    "parado": [
+      "5690858758",
+      "5690857982",
+      "5691094963",
+      "5690867767",
+      "5690861566",
+      "5690633084"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://money-for-life.net/ (curl, 10/12): HTTPS devolveu HTTP 200 com a página padrão da hospedagem XServer (site sem conteúdo publicado); HTTP sem resposta. Oferta não legível. Anúncios Taboola JP a 0 «原因は血流じゃない！片足だけしびれる人、実は…» e «しびれで足が固まる人は絶対やって！原因は神経損傷…» (dormência nos pés, «causa é lesão de nervo»). Produto e preço em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5690633084",
+      "network": "Taboola",
+      "gravity": 110,
+      "headline": "手がピリピリする人はやって！神経を修復する新習慣",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-27",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_yomiuri_co_jp_2026_11_27_608c7256.jpg"
+    },
+    {
+      "ad_id": "5690861566",
+      "network": "Taboola",
+      "gravity": 53,
+      "headline": "手足のピリピリは神経の悲鳴！スーっと楽になる新習慣",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-27",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_oricon_co_jp_2026_11_27_4316cbef.jpg"
+    },
+    {
+      "ad_id": "5691094963",
+      "network": "Taboola",
+      "gravity": 14,
+      "headline": "手がピリピリする人はやって！神経を修復する新習慣",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-27",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_encount_press_2026_11_27_f86876a6.jpg"
+    },
+    {
+      "ad_id": "5690867767",
+      "network": "Taboola",
+      "gravity": 12,
+      "headline": "手足のピリピリは神経の悲鳴！スーっと楽になる新習慣",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-27",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_oricon_co_jp_2026_11_27_2d4d5595.jpg"
+    },
+    {
+      "ad_id": "5690858758",
+      "network": "Taboola",
+      "gravity": 4,
+      "headline": "手足のピリピリは神経の悲鳴！スーっと楽になる新習慣",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-27",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_yomiuri_co_jp_2026_11_27_990c6316.jpg"
+    },
+    {
+      "ad_id": "5690857982",
+      "network": "Taboola",
+      "gravity": 2,
+      "headline": "手がピリピリする人はやって！神経を修復する新習慣",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-27",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_oricon_co_jp_2026_11_27_414a4971.jpg"
+    },
+    {
+      "ad_id": "5735283517",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "原因は血流じゃない！片足だけしびれる人、実は…",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_encount_press_2026_12_09_65c1cd45.jpg"
+    },
+    {
+      "ad_id": "5735283551",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "しびれで足が固まる人は絶対やって！原因は神経損傷。病院は教えない特効薬",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_encount_press_2026_12_09_953356e8.jpg"
+    },
+    {
+      "ad_id": "5735488960",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "原因は血流じゃない！片足だけしびれる人、実は…",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_oricon_co_jp_2026_12_09_623d8ab3.jpg"
+    }
+  ],
+  "diff_desde_ontem": "classe parado→lancando; n anúncios agora 9."
+}
