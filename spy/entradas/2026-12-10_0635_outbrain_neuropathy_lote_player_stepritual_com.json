@@ -1,0 +1,128 @@
+{
+  "data_coleta": "2026-12-10",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "stepritual.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 7,
+  "n_headlines": 1,
+  "headlines": [
+    "Personas con neuropatía: lean esto antes de que lo eliminen."
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 0,
+      "ad_id": "5735348935",
+      "last_seen": "2026-12-09"
+    }
+  },
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "movimentos": {
+    "lancando": [
+      "5735348935",
+      "5735356677",
+      "5735358336",
+      "5735358348",
+      "5735360095",
+      "5735360198",
+      "5735618231"
+    ]
+  },
+  "dominios_ligados": [
+    "mulsh-blogs-ghee.shop",
+    "solveclocktext.space",
+    "washbosswhale.beauty"
+  ],
+  "funil": {
+    "status": "parcial",
+    "resumo": "https://stepritual.com/ (HTTP 200, curl, 10/12): advertorial em grego «Χίλιες βελόνες στα πέλματα…» (assinado «Μαρίνα Αλεξίου»), mesmo tapete EMS para os pés, com link para cool-mania.gr. O preço aparece como placeholder não preenchido («Τιμή: [ΤΙΜΗ]»); garantia de 24 meses e devolução em 14 dias. Anúncios Outbrain GR (7, todos a 0) com headline em espanhol «Personas con neuropatía: lean esto antes de que lo eliminen.». Preço em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5735348935",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Personas con neuropatía: lean esto antes de que lo eliminen.",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_onalert_gr_2026_12_09_222381f1.webp"
+    },
+    {
+      "ad_id": "5735356677",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Personas con neuropatía: lean esto antes de que lo eliminen.",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_cyclades24_gr_2026_12_09_8c40ee51.webp"
+    },
+    {
+      "ad_id": "5735358336",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Personas con neuropatía: lean esto antes de que lo eliminen.",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_iatropedia_gr_2026_12_09_4e13a7fd.webp"
+    },
+    {
+      "ad_id": "5735358348",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Personas con neuropatía: lean esto antes de que lo eliminen.",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_iatropedia_gr_2026_12_09_4dab3d83.webp"
+    },
+    {
+      "ad_id": "5735360095",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Personas con neuropatía: lean esto antes de que lo eliminen.",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_greece_com_2026_12_09_44141232.webp"
+    },
+    {
+      "ad_id": "5735360198",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Personas con neuropatía: lean esto antes de que lo eliminen.",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_fleetnews_gr_2026_12_09_7370bfcf.webp"
+    },
+    {
+      "ad_id": "5735618231",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Personas con neuropatía: lean esto antes de que lo eliminen.",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_voria_gr_2026_12_09_71ece0a8.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-10."
+}

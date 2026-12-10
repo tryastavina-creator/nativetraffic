@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-10",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "solereview.org",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Ni som lider av neuropati: läs detta innan det tas bort."
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 0,
+      "ad_id": "5735055055",
+      "last_seen": "2026-12-09"
+    }
+  },
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "movimentos": {
+    "lancando": [
+      "5735055055"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://solereview.org/ (HTTP 200, curl, 10/12): advertorial em sueco «Myrstinget i fötterna som aldrig tystnar…» (assinado «Lena Bergström»), que leva a um tapete EMS para os pés na loja cool-mania.se (link «ems-fotmassagerare-stimulerande-kalv-och-benmuskler»). Na página: 495 kr (preço normal 715 kr, −31%), entrega em 3–4 dias úteis, garantia de 24 meses, 14 dias para devolver o dinheiro, 15 níveis de intensidade e 2 programas. Anúncio Outbrain SE 5735055055 «Ni som lider av neuropati: läs detta innan det tas bort.» (0). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5735055055",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Ni som lider av neuropati: läs detta innan det tas bort.",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_newsandstar_co_uk_2026_12_09_1be5ae54.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-10."
+}
