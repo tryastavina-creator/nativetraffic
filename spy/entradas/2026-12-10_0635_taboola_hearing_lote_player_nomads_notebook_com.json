@@ -1,0 +1,69 @@
+{
+  "data_coleta": "2026-12-10",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "nomads-notebook.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 2,
+  "n_headlines": 2,
+  "headlines": [
+    "Audífonos: ¿cuánto cuestan realmente? Mira la lista",
+    "Preços de aparelho auditivo: veja os valores em 2026"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5734960017",
+      "last_seen": "2026-12-09"
+    }
+  },
+  "first_seen": "2026-11-25",
+  "last_seen": "2026-12-09",
+  "movimentos": {
+    "lancando": [
+      "5734960017"
+    ],
+    "parado": [
+      "5684654271"
+    ]
+  },
+  "dominios_ligados": [
+    "caffeinecommons.com"
+  ],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://nomads-notebook.com/ redirecionou (302) para http://nomads-notebook.com/en, que fechou a conexão sem resposta (curl, 10/12). Oferta não legível. Anúncio Taboola ES 5734960017 «Audífonos: ¿cuánto cuestan realmente? Mira la lista» (0). Produto e preço em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5734960017",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Audífonos: ¿cuánto cuestan realmente? Mira la lista",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_proceso_com_mx_2026_12_09_122255c5.png"
+    },
+    {
+      "ad_id": "5684654271",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Preços de aparelho auditivo: veja os valores em 2026",
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-11-25",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_kitsapsun_com_2026_11_25_4d8b97de.jpg"
+    }
+  ],
+  "diff_desde_ontem": "classe parado→lancando; n anúncios agora 2."
+}
