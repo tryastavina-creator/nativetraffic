@@ -334,3 +334,12 @@
 - Correção nos textos gerados: os relatórios de movimentos traziam «desde 04/12» / «Diff vs 04/12» fixos desde 05/12; em 09/12 passaram a dizer 07/12.
 - Funis novos (só leitura): plasmglintmoze.space (palmilhas Akusoli), portalg5.com.br (home genérica), maarivhaboker.co.il (403 Cloudflare, não lido). Nada foi enviado.
 - Snapshots master_2026-12-07 e players_2026-12-07 já existiam (idênticos ao master/players pós-07/12) e foram a base.
+
+## Coleta (2026-12-10)
+- Date Range: **2026-11-10 a 2026-12-09** em todas as visões, Reset All antes de cada visão. Classes: parado = última vista ≤ 06/12; lançando = first_seen ≥ 03/12. Diff contra 09/12 (scripts `_10`, base `_09`; snapshots master/players_2026-12-09 criados a partir do estado pós-09/12).
+- Rodada de um dia só: a mescla da fonte extra de 08/12 foi retirada do analyze/convert. 71 landers lidos, nenhum domínio em branco.
+- 10/12: hearing 198 linhas (E|tinnitus 3; F máx. 55); neuropathy 233 linhas, E|nerve 0 (máx. do slider 147), E|numbness 2, E|tingling 5, D|nerve 5, D|numbness 11; F máx. 32.
+- **Outlier buyhears.com:** 29262 → 22766 → 20574 → 34777 (strength 3.154.825 → 3.171.095 → 3.189.478 → 3.238.458). Voltou acima do pico com strength subindo; é a primeira leitura nesse nível e precisa repetir. Continua fora do master e do top 3.
+- Domínios novos conferidos (headline + página por curl, só leitura): solereview.org e stepritual.com no nicho (tapete EMS cool-mania SE/GR); money-for-life.net no nicho (headlines JP de dormência; página padrão XServer); nomads-notebook.com é hearing (site não respondeu); shoporthevia.com fora do nicho (estenose espinal, como drvitalex.com; 403 de verificação de bot, não contornado).
+- Filtro: «しびれ/痺れ» (dormência, JP) entrou no NEURO_KEEP_RE; shoporthevia.com entrou em OFF_NICHE_DOMAINS.
+- Regra de pico: metades exatas com strength igual (trendy-info 565→283, herelnd 408→204, naturegrove24 387→194, artstampsea 266→133) = artefato; pulsos 2× (nutritionalreinforcement 1125/2250, bonne-audition 475/950) não contam; hearclear 1342 (strength andou) fica em rever.
