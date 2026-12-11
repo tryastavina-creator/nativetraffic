@@ -1,0 +1,64 @@
+{
+  "data_coleta": "2026-12-11",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "poojahankgape.rest",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Mgid"
+  ],
+  "n_anuncios": 2,
+  "n_headlines": 1,
+  "headlines": [
+    "Dokter: Cara Sederhana di Rumah yang akan Mengembalikan Pendengaran Anda"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "mgid": {
+      "network": "Mgid",
+      "gravity": 0,
+      "ad_id": "5737455770",
+      "last_seen": "2026-12-10"
+    }
+  },
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "movimentos": {
+    "lancando": [
+      "5737455770",
+      "5737473492"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://poojahankgape.rest/ devolveu HTTP 522 (erro do Cloudflare, origem sem resposta; curl, 11/12). Oferta não legível. Anúncios Mgid ID a 0 «Dokter: Cara Sederhana di Rumah yang akan Mengembalikan Pendengaran Anda» (médico: jeito simples em casa de recuperar a audição). Produto e preço em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5737455770",
+      "network": "Mgid",
+      "gravity": 0,
+      "headline": "Dokter: Cara Sederhana di Rumah yang akan Mengembalikan Pendengaran Anda",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_jaideemesuk_com_2026_12_10_c7256f77.webp"
+    },
+    {
+      "ad_id": "5737473492",
+      "network": "Mgid",
+      "gravity": 0,
+      "headline": "Dokter: Cara Sederhana di Rumah yang akan Mengembalikan Pendengaran Anda",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_klikhijau_com_2026_12_10_d9760388.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-11."
+}
