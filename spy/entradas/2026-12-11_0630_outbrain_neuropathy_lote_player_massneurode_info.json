@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-11",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "massneurode.info",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Menschen, die unter Neuropathie leiden – lesen Sie dies!"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 0,
+      "ad_id": "5738071076",
+      "last_seen": "2026-12-10"
+    }
+  },
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "movimentos": {
+    "lancando": [
+      "5738071076"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://massneurode.info/ (HTTP 200, curl, 11/12): portal-guia em alemão «MassNeuroDE», que se declara «Ratgeberportal mit Werbelinks zu OTTO». Leva a um «Whraills Fußmassagegerät» por 59,99 €* na OTTO. Anúncio Outbrain DE 5738071076 «Menschen, die unter Neuropathie leiden – lesen Sie dies!» (0). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5738071076",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Menschen, die unter Neuropathie leiden – lesen Sie dies!",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_ice_co_il_2026_12_10_4cb7bcb1.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-11."
+}

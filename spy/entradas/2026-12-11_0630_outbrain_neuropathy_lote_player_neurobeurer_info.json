@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-11",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "neurobeurer.info",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Wenn Sie mit Neuropathie zu kämpfen haben, lesen Sie dies."
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 0,
+      "ad_id": "5737892870",
+      "last_seen": "2026-12-10"
+    }
+  },
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "movimentos": {
+    "lancando": [
+      "5737892870"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "parcial",
+    "resumo": "https://neurobeurer.info/ (HTTP 200, curl, 11/12): portal-guia em alemão «NeuroBeurer», que se declara «Ratgeber mit Werbelinks zu Digitec». Leva ao massageador de pés e panturrilhas Beurer FM 42 na Digitec (3 níveis, calor, desliga em 15 min, garantia de 3 anos). A página não mostra preço («Preis bei Digitec ansehen»). Anúncio Outbrain CH 5737892870 «Wenn Sie mit Neuropathie zu kämpfen haben, lesen Sie dies.» (0). Preço em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5737892870",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Wenn Sie mit Neuropathie zu kämpfen haben, lesen Sie dies.",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_theboltonnews_co_uk_2026_12_10_ad66f1bf.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-11."
+}
