@@ -1,0 +1,282 @@
+{
+  "data_coleta": "2026-12-11",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "bacanomart.com",
+  "status": "escalando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola",
+    "Mgid",
+    "AdsKeeper"
+  ],
+  "n_anuncios": 18,
+  "n_headlines": 5,
+  "headlines": [
+    "Bogotá: Especialista revela la forma más rápida de aliviar la neuropatía del pie",
+    "¿Lucha contra la neuropatía? Este nuevo aparato tiene a los médicos sorprendidos",
+    "Neuropatía: no es falta de vitamina B. Conozca al verdadero enemigo (deje de hacer esto)",
+    "Especialista revela la forma más rápida de aliviar la neuropatía del pie",
+    "Especialista en neuropatía revela 3 cosas que debe hacer y 3 que no"
+  ],
+  "max_gravity": 2420,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 2420,
+      "ad_id": "5734582856",
+      "last_seen": "2026-12-09"
+    },
+    "mgid": {
+      "network": "Mgid",
+      "gravity": 308,
+      "ad_id": "5719582960",
+      "last_seen": "2026-12-10"
+    },
+    "adskeeper": {
+      "network": "AdsKeeper",
+      "gravity": 230,
+      "ad_id": "5717658352",
+      "last_seen": "2026-12-07"
+    }
+  },
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-10",
+  "movimentos": {
+    "lancando": [
+      "5734582856",
+      "5731369722",
+      "5719582960",
+      "5717400494",
+      "5715062411",
+      "5719569875",
+      "5736754858",
+      "5736963467",
+      "5735019387",
+      "5735433853",
+      "5731369619",
+      "5731348670",
+      "5721883601"
+    ],
+    "volumando": [
+      "5714545693"
+    ],
+    "parado": [
+      "5717312022",
+      "5717658352",
+      "5717306736",
+      "5715051530"
+    ]
+  },
+  "dominios_ligados": [
+    "agewelljournal.com",
+    "dailywellpress.com",
+    "thejornalwest.com"
+  ],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://bacanomart.com/ devolveu HTTP 403 com página «Verifying your connection...» (verificação de navegador; curl, 04/12). Oferta não legível; não foi feita nenhuma tentativa de contornar. Anúncio Mgid CO «Especialista revela la forma más rápida de aliviar la neuropatía del pie», 0. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5734582856",
+      "network": "Taboola",
+      "gravity": 2420,
+      "headline": "Bogotá: Especialista revela la forma más rápida de aliviar la neuropatía del pie",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_eluniversal_com_co_2026_12_09_460bfad3.jpg"
+    },
+    {
+      "ad_id": "5731369619",
+      "network": "Taboola",
+      "gravity": 480,
+      "headline": "Neuropatía: no es falta de vitamina B. Conozca al verdadero enemigo (deje de hacer esto)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "movimento": "lancando",
+      "angle_id": "NEURO-A10",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_oem_com_mx_2026_12_08_6e53de08.jpg"
+    },
+    {
+      "ad_id": "5731369722",
+      "network": "Taboola",
+      "gravity": 346,
+      "headline": "¿Lucha contra la neuropatía? Este nuevo aparato tiene a los médicos sorprendidos",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_oem_com_mx_2026_12_08_1b229c6e.jpg"
+    },
+    {
+      "ad_id": "5719582960",
+      "network": "Mgid",
+      "gravity": 308,
+      "headline": "Neuropatía: no es falta de vitamina B. Conozca al verdadero enemigo (deje de hacer esto)",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-A10",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_replika-news_top_2026_12_05_7eb0bac4.webp"
+    },
+    {
+      "ad_id": "5717400494",
+      "network": "Mgid",
+      "gravity": 253,
+      "headline": "¿Lucha contra la neuropatía? Este nuevo aparato tiene a los médicos sorprendidos",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_jurnalnewssite_net_2026_12_04_60591307.webp"
+    },
+    {
+      "ad_id": "5714545693",
+      "network": "Mgid",
+      "gravity": 250,
+      "headline": "Especialista revela la forma más rápida de aliviar la neuropatía del pie",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-10",
+      "movimento": "volumando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_pravda-tv_com_2026_12_03_ef4910fc.webp"
+    },
+    {
+      "ad_id": "5715062411",
+      "network": "Mgid",
+      "gravity": 249,
+      "headline": "Especialista revela la forma más rápida de aliviar la neuropatía del pie",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_tsbnews_com_2026_12_04_ef9726f9.webp"
+    },
+    {
+      "ad_id": "5719569875",
+      "network": "Mgid",
+      "gravity": 230,
+      "headline": "¿Lucha contra la neuropatía? Este nuevo aparato tiene a los médicos sorprendidos",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_lamdepcungban_info_2026_12_05_7816a117.webp"
+    },
+    {
+      "ad_id": "5717658352",
+      "network": "AdsKeeper",
+      "gravity": 230,
+      "headline": "Neuropatía: no es falta de vitamina B. Conozca al verdadero enemigo (deje de hacer esto)",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-07",
+      "movimento": "parado",
+      "angle_id": "NEURO-A10",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_onlinefmradio_in_2026_12_04_1d11ccba.webp"
+    },
+    {
+      "ad_id": "5717306736",
+      "network": "Mgid",
+      "gravity": 220,
+      "headline": "Neuropatía: no es falta de vitamina B. Conozca al verdadero enemigo (deje de hacer esto)",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-06",
+      "movimento": "parado",
+      "angle_id": "NEURO-A10",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_formaxmanroe_com_2026_12_04_4732c491.webp"
+    },
+    {
+      "ad_id": "5715051530",
+      "network": "Mgid",
+      "gravity": 170,
+      "headline": "Especialista revela la forma más rápida de aliviar la neuropatía del pie",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-06",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_vikna_if_ua_2026_12_04_28631487.webp"
+    },
+    {
+      "ad_id": "5735019387",
+      "network": "Taboola",
+      "gravity": 161,
+      "headline": "Bogotá: Especialista revela la forma más rápida de aliviar la neuropatía del pie",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_soho_co_2026_12_09_9172fcfc.jpg"
+    },
+    {
+      "ad_id": "5731348670",
+      "network": "Taboola",
+      "gravity": 85,
+      "headline": "¿Lucha contra la neuropatía? Este nuevo aparato tiene a los médicos sorprendidos",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_semana_com_2026_12_08_6e28994f.gif"
+    },
+    {
+      "ad_id": "5721883601",
+      "network": "Mgid",
+      "gravity": 56,
+      "headline": "¿Lucha contra la neuropatía? Este nuevo aparato tiene a los médicos sorprendidos",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_ua_today_2026_12_05_453586c0.webp"
+    },
+    {
+      "ad_id": "5717312022",
+      "network": "Mgid",
+      "gravity": 41,
+      "headline": "Neuropatía: no es falta de vitamina B. Conozca al verdadero enemigo (deje de hacer esto)",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-06",
+      "movimento": "parado",
+      "angle_id": "NEURO-A10",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_topikini_com_2026_12_04_70008b31.webp"
+    },
+    {
+      "ad_id": "5736754858",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Especialista en neuropatía revela 3 cosas que debe hacer y 3 que no",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_semana_com_2026_12_10_1660ffd6.gif"
+    },
+    {
+      "ad_id": "5736963467",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Especialista en neuropatía revela 3 cosas que debe hacer y 3 que no",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_eluniversal_com_co_2026_12_10_650547e6.jpg"
+    },
+    {
+      "ad_id": "5735433853",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "¿Lucha contra la neuropatía? Este nuevo aparato tiene a los médicos sorprendidos",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_listindiario_com_2026_12_09_bec41809.jpg"
+    }
+  ],
+  "diff_desde_ontem": "máx. gravidade 480→2420; n anúncios agora 18."
+}
