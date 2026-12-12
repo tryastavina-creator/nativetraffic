@@ -1,0 +1,161 @@
+{
+  "data_coleta": "2026-12-12",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "ecarrito.es",
+  "status": "escalando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "AdsKeeper",
+    "Mgid"
+  ],
+  "n_anuncios": 9,
+  "n_headlines": 7,
+  "headlines": [
+    "Antes de pagar 2.000 € por un audífono, vea esto",
+    "Su audición puede no mejorar nunca si no hace esto",
+    "Santa Cruz de Tenerife: mayores cambian sus audífonos por este mini amplificador",
+    "La Coruña: mayores cambian sus audífonos por este mini amplificador",
+    "Lo que las clínicas auditivas no le cuentan",
+    "Valencia: mayores cambian sus audífonos por este mini amplificador",
+    "¿Ya no oye bien en las comidas familiares? Mire esto"
+  ],
+  "max_gravity": 545,
+  "gravity_por_rede": {
+    "adskeeper": {
+      "network": "AdsKeeper",
+      "gravity": 545,
+      "ad_id": "5728833811",
+      "last_seen": "2026-12-11"
+    },
+    "mgid": {
+      "network": "Mgid",
+      "gravity": 368,
+      "ad_id": "5728386423",
+      "last_seen": "2026-12-11"
+    }
+  },
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-11",
+  "movimentos": {
+    "lancando": [
+      "5728833811",
+      "5728386423",
+      "5718349108",
+      "5740774990",
+      "5741748862",
+      "5742098090",
+      "5723948010",
+      "5738909115",
+      "5718344378"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "parcial",
+    "resumo": "https://ecarrito.es/ (HTTP 200, curl, 07/12) é uma loja Shopify genérica em espanhol (seladores antiumidade, spray antimofo, impermeabilizante, €30–€47); nenhum produto de audição na home. Anúncio Mgid ES 5718344378 «¿Ya no oye bien en las comidas familiares? Mire esto» (190, strength 380, 2×). A página de destino do anúncio não foi lida; produto e preço do funil em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5728833811",
+      "network": "AdsKeeper",
+      "gravity": 545,
+      "headline": "Antes de pagar 2.000 € por un audífono, vea esto",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_newsyou_info_2026_12_07_c21ab1dd.webp"
+    },
+    {
+      "ad_id": "5728386423",
+      "network": "Mgid",
+      "gravity": 368,
+      "headline": "Antes de pagar 2.000 € por un audífono, vea esto",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_tek_id_2026_12_07_2a2f301e.webp"
+    },
+    {
+      "ad_id": "5718349108",
+      "network": "Mgid",
+      "gravity": 235,
+      "headline": "Su audición puede no mejorar nunca si no hace esto",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_medianasional_id_2026_12_05_1d1b90b0.webp"
+    },
+    {
+      "ad_id": "5718344378",
+      "network": "Mgid",
+      "gravity": 182,
+      "headline": "¿Ya no oye bien en las comidas familiares? Mire esto",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-09",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_jeuxdefriv250_net_2026_12_05_21476093.webp"
+    },
+    {
+      "ad_id": "5723948010",
+      "network": "Mgid",
+      "gravity": 163,
+      "headline": "Su audición puede no mejorar nunca si no hace esto",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_digitalsporty_com_2026_12_06_f27ab6e9.webp"
+    },
+    {
+      "ad_id": "5740774990",
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "headline": "Santa Cruz de Tenerife: mayores cambian sus audífonos por este mini amplificador",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_descargaseriestv_com_2026_12_11_0dff1b4e.webp"
+    },
+    {
+      "ad_id": "5741748862",
+      "network": "Mgid",
+      "gravity": 0,
+      "headline": "La Coruña: mayores cambian sus audífonos por este mini amplificador",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_greenbreporters_com_2026_12_11_bed2be95.webp"
+    },
+    {
+      "ad_id": "5742098090",
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "headline": "Lo que las clínicas auditivas no le cuentan",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_djs_sk_2026_12_11_a79d386c.webp"
+    },
+    {
+      "ad_id": "5738909115",
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "headline": "Valencia: mayores cambian sus audífonos por este mini amplificador",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_newsyou_info_2026_12_10_4183955f.webp"
+    }
+  ],
+  "diff_desde_ontem": "classe lancando→escalando; máx. gravidade 191→545; n anúncios agora 9."
+}
