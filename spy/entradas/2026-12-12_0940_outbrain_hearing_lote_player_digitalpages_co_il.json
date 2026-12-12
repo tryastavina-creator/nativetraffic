@@ -1,0 +1,136 @@
+{
+  "data_coleta": "2026-12-12",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "digitalpages.co.il",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 8,
+  "n_headlines": 2,
+  "headlines": [
+    "לא תאמינו שזה מכשיר שמיעה: חכם, נסתר ובסבסוד לחברי קופ\"ח",
+    "מה? זה מכשיר שמיעה?! מכשיר זעיר, חכם ונטען עכשיו בסבסוד קופ\"ח"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 0,
+      "ad_id": "5740759198",
+      "last_seen": "2026-12-11"
+    }
+  },
+  "first_seen": "2026-11-18",
+  "last_seen": "2026-12-11",
+  "movimentos": {
+    "lancando": [
+      "5740759198"
+    ],
+    "parado": [
+      "5669679280",
+      "5669942667",
+      "5666827074",
+      "5666845060",
+      "5658608663",
+      "5658856648",
+      "5659391861"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {},
+  "anuncios": [
+    {
+      "ad_id": "5740759198",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "לא תאמינו שזה מכשיר שמיעה: חכם, נסתר ובסבסוד לחברי קופ\"ח",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A14",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_start_co_il_2026_12_11_3781e6a8.webp"
+    },
+    {
+      "ad_id": "5669679280",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "לא תאמינו שזה מכשיר שמיעה: חכם, נסתר ובסבסוד לחברי קופ\"ח",
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-11-21",
+      "movimento": "parado",
+      "angle_id": "HEAR-A14",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_start_co_il_2026_11_21_f6a6838c.webp"
+    },
+    {
+      "ad_id": "5669942667",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "לא תאמינו שזה מכשיר שמיעה: חכם, נסתר ובסבסוד לחברי קופ\"ח",
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-11-21",
+      "movimento": "parado",
+      "angle_id": "HEAR-A14",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_myloto_co_il_2026_11_21_1931f87b.webp"
+    },
+    {
+      "ad_id": "5666827074",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "לא תאמינו שזה מכשיר שמיעה: חכם, נסתר ובסבסוד לחברי קופ\"ח",
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-11-20",
+      "movimento": "parado",
+      "angle_id": "HEAR-A14",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_walla_co_il_2026_11_20_7f486fad.webp"
+    },
+    {
+      "ad_id": "5666845060",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "לא תאמינו שזה מכשיר שמיעה: חכם, נסתר ובסבסוד לחברי קופ\"ח",
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-11-20",
+      "movimento": "parado",
+      "angle_id": "HEAR-A14",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_tooty_co_il_2026_11_20_f8b0aba2.webp"
+    },
+    {
+      "ad_id": "5658608663",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "מה? זה מכשיר שמיעה?! מכשיר זעיר, חכם ונטען עכשיו בסבסוד קופ\"ח",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-18",
+      "movimento": "parado",
+      "angle_id": "HEAR-A14",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_shivuk_me_2026_11_18_687c4136.webp"
+    },
+    {
+      "ad_id": "5658856648",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "לא תאמינו שזה מכשיר שמיעה: חכם, נסתר ובסבסוד לחברי קופ\"ח",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-18",
+      "movimento": "parado",
+      "angle_id": "HEAR-A14",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_bizportal_co_il_2026_11_18_45ab8a0b.webp"
+    },
+    {
+      "ad_id": "5659391861",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "מה? זה מכשיר שמיעה?! מכשיר זעיר, חכם ונטען עכשיו בסבסוד קופ\"ח",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-18",
+      "movimento": "parado",
+      "angle_id": "HEAR-A14",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_doch_co_il_2026_11_18_1b843e42.webp"
+    }
+  ],
+  "diff_desde_ontem": "classe parado→lancando; n anúncios agora 8."
+}

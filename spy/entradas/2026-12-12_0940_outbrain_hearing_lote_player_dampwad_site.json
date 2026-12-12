@@ -1,0 +1,76 @@
+{
+  "data_coleta": "2026-12-12",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "dampwad.site",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 3,
+  "n_headlines": 1,
+  "headlines": [
+    "Ο εχθρός του εμβοής και της απώλειας ακοής! Διάβασε αυτό"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 0,
+      "ad_id": "5741471691",
+      "last_seen": "2026-12-11"
+    }
+  },
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "movimentos": {
+    "lancando": [
+      "5741471691",
+      "5741745141",
+      "5742231781"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://dampwad.site/ (HTTP 200, curl, 12/12): página em grego «Dampwad», marcada «Διαφήμιση» (publicidade), sobre pernas pesadas depois de 8 horas em pé ou sentado; leva às botas de massagem de ar Mirusens por 129,13 € em naturalcarepro.gr. Os anúncios Outbrain GR (3 cartões a 0, first_seen 11/12) falam de zumbido e perda auditiva («Ο εχθρός του εμβοής και της απώλειας ακοής!»): a lander não é de audição. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5741471691",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Ο εχθρός του εμβοής και της απώλειας ακοής! Διάβασε αυτό",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_nenaghlive_ie_2026_12_11_0f1c9312.webp"
+    },
+    {
+      "ad_id": "5741745141",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Ο εχθρός του εμβοής και της απώλειας ακοής! Διάβασε αυτό",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_greece_com_2026_12_11_5c4b954b.webp"
+    },
+    {
+      "ad_id": "5742231781",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Ο εχθρός του εμβοής και της απώλειας ακοής! Διάβασε αυτό",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_dailyecho_co_uk_2026_12_11_4647c8f2.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-12."
+}
