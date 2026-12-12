@@ -1,0 +1,86 @@
+{
+  "data_coleta": "2026-12-12",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "nutritionalreinforcement.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain",
+    "Taboola"
+  ],
+  "n_anuncios": 3,
+  "n_headlines": 2,
+  "headlines": [
+    "That Tingling Is Your Nerves Screaming — Neuropathy Fix",
+    "Tingling Nerves Screaming? This Can Help Neuropathy"
+  ],
+  "max_gravity": 293,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 293,
+      "ad_id": "5731277871",
+      "last_seen": "2026-12-09"
+    },
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5718331910",
+      "last_seen": "2026-12-05"
+    }
+  },
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-10",
+  "movimentos": {
+    "lancando": [
+      "5731277871",
+      "5738683906"
+    ],
+    "parado": [
+      "5718331910"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "parcial",
+    "resumo": "https://nutritionalreinforcement.com/ (HTTP 200, curl, 06/12) é um site «Nutritional Reinforcement Dietary Supplement» com posts genéricos de bem-estar (sol e saúde mental, exercício) e menus Review/Blog/Contact; sem oferta nem preço na home. Anúncio Taboola US 5718331910 «Tingling Nerves Screaming? This Can Help Neuropathy» a 0. Produto e preço em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5731277871",
+      "network": "Outbrain",
+      "gravity": 293,
+      "headline": "That Tingling Is Your Nerves Screaming — Neuropathy Fix",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_comingsoon_net_2026_12_08_4716d7f8.webp"
+    },
+    {
+      "ad_id": "5738683906",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "That Tingling Is Your Nerves Screaming — Neuropathy Fix",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_huffpost_com_2026_12_10_e9050640.webp"
+    },
+    {
+      "ad_id": "5718331910",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Tingling Nerves Screaming? This Can Help Neuropathy",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_usatoday_com_2026_12_05_e02b94d8.png"
+    }
+  ],
+  "diff_desde_ontem": "máx. gravidade 570→293; n anúncios agora 3."
+}
