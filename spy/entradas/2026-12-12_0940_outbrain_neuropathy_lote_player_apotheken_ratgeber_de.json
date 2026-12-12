@@ -1,0 +1,64 @@
+{
+  "data_coleta": "2026-12-12",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "apotheken-ratgeber.de",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 2,
+  "n_headlines": 1,
+  "headlines": [
+    "Kribbeln & Wadenkrämpfe nachts? Facharzt zeigt, welches Magnesium wirklich ankommt"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 0,
+      "ad_id": "5741480201",
+      "last_seen": "2026-12-11"
+    }
+  },
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "movimentos": {
+    "lancando": [
+      "5741480201",
+      "5742041850"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://apotheken-ratgeber.de/ devolveu HTTP 404 na raiz (curl, 12/12). Oferta não legível. Anúncios Outbrain DE a 0 (2 cartões, first_seen 11/12) «Kribbeln & Wadenkrämpfe nachts? Facharzt zeigt, welches Magnesium wirklich ankommt». Produto e preço em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5741480201",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Kribbeln & Wadenkrämpfe nachts? Facharzt zeigt, welches Magnesium wirklich ankommt",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "NEURO-A6",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_merkur_de_2026_12_11_0bd48e6a.webp"
+    },
+    {
+      "ad_id": "5742041850",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Kribbeln & Wadenkrämpfe nachts? Facharzt zeigt, welches Magnesium wirklich ankommt",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "NEURO-A6",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_fr_de_2026_12_11_5c21ba65.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-12."
+}

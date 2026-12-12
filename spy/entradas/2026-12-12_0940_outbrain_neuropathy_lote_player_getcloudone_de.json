@@ -1,0 +1,468 @@
+{
+  "data_coleta": "2026-12-12",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "getcloudone.de",
+  "status": "escalando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain",
+    "Taboola"
+  ],
+  "n_anuncios": 34,
+  "n_headlines": 9,
+  "headlines": [
+    "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+    "Nervenschmerzen im Fuß: Sie sterben nicht ab, ihnen fehlt nur eines",
+    "Brennen und Taubheit: Warum Ihre Nerven Sauerstoff brauchen und ohne ersticken",
+    "Kribbeln und Brennen im Fuß? Das Alter ist selten die Ursache",
+    "Taubheitsgefühle: Warum Ihre Nerven Sauerstoff brauchen und ohne absterben",
+    "Neuropathie-Alarm: Das fatale Missverständnis zwischen Schmerz und Taubheit",
+    "Die Schonungs-Falle: Warum Sitzen bei Polyneuropathie das Nervensterben beschleunigt*",
+    "Brennen und Taubheit: Was Sauerstoffmangel mit den Nerven in den Beinen macht",
+    "Warum weniger Gehen bei Kribbeln und Taubheit Nerven schneller absterben lässt"
+  ],
+  "max_gravity": 700,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 700,
+      "ad_id": "5735721771",
+      "last_seen": "2026-12-10"
+    },
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 244,
+      "ad_id": "5693874091",
+      "last_seen": "2026-12-11"
+    }
+  },
+  "first_seen": "2026-10-08",
+  "last_seen": "2026-12-11",
+  "movimentos": {
+    "lancando": [
+      "5735721771",
+      "5736002318",
+      "5735730530",
+      "5735729396",
+      "5735738061",
+      "5736017496",
+      "5735988580",
+      "5735999952",
+      "5736017367",
+      "5735729676",
+      "5736012391",
+      "5735727773",
+      "5735986267",
+      "5735988393",
+      "5736013144"
+    ],
+    "volumando": [
+      "5693874091"
+    ],
+    "testando": [
+      "5694387137",
+      "5718023851"
+    ],
+    "parado": [
+      "5729356419",
+      "5722800078",
+      "5710457001",
+      "5721441044",
+      "5716206417",
+      "5711526023",
+      "5712154840",
+      "5704094058",
+      "5694658710",
+      "5667041948",
+      "5695447757",
+      "5664928108",
+      "5492067067",
+      "5571678644",
+      "5667041635",
+      "5667432568"
+    ]
+  },
+  "dominios_ligados": [
+    "vitalpfad.shop"
+  ],
+  "funil": {},
+  "anuncios": [
+    {
+      "ad_id": "5735721771",
+      "network": "Outbrain",
+      "gravity": 700,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_oe24_at_2026_12_10_ab9aa6e7.webp"
+    },
+    {
+      "ad_id": "5736002318",
+      "network": "Outbrain",
+      "gravity": 575,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_oe24_at_2026_12_10_588aec47.webp"
+    },
+    {
+      "ad_id": "5735730530",
+      "network": "Outbrain",
+      "gravity": 400,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_mein-schoener-garten_de_2026_12_10_72edb816.webp"
+    },
+    {
+      "ad_id": "5735729396",
+      "network": "Outbrain",
+      "gravity": 300,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_merkur_de_2026_12_10_f830d909.webp"
+    },
+    {
+      "ad_id": "5735738061",
+      "network": "Outbrain",
+      "gravity": 250,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_tz_de_2026_12_10_3cd0e08c.webp"
+    },
+    {
+      "ad_id": "5693874091",
+      "network": "Taboola",
+      "gravity": 244,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-11",
+      "movimento": "volumando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_tippsundtricks_co_2026_11_28_750e7332.jpg"
+    },
+    {
+      "ad_id": "5736017496",
+      "network": "Outbrain",
+      "gravity": 200,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_weltski_de_2026_12_10_fcd5ec77.webp"
+    },
+    {
+      "ad_id": "5735988580",
+      "network": "Outbrain",
+      "gravity": 175,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_tagesspiegel_de_2026_12_10_b77212f2.webp"
+    },
+    {
+      "ad_id": "5735999952",
+      "network": "Outbrain",
+      "gravity": 175,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_vol_at_2026_12_10_c8f9d82b.webp"
+    },
+    {
+      "ad_id": "5736017367",
+      "network": "Outbrain",
+      "gravity": 175,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_weltski_de_2026_12_10_d6948a56.webp"
+    },
+    {
+      "ad_id": "5694387137",
+      "network": "Taboola",
+      "gravity": 79,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-10",
+      "movimento": "testando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_tag24_de_2026_11_28_5ea1b157.jpg"
+    },
+    {
+      "ad_id": "5735729676",
+      "network": "Outbrain",
+      "gravity": 75,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_fr_de_2026_12_10_b270e5f8.webp"
+    },
+    {
+      "ad_id": "5736012391",
+      "network": "Outbrain",
+      "gravity": 75,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_tagesspiegel_de_2026_12_10_8dc76fd6.webp"
+    },
+    {
+      "ad_id": "5718023851",
+      "network": "Taboola",
+      "gravity": 54,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-09",
+      "movimento": "testando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_mopo_de_2026_12_04_962d688b.jpg"
+    },
+    {
+      "ad_id": "5664928108",
+      "network": "Taboola",
+      "gravity": 26,
+      "headline": "Taubheitsgefühle: Warum Ihre Nerven Sauerstoff brauchen und ohne absterben",
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-11-30",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_stangl_eu_2026_11_20_8dd3f0ca.jpg"
+    },
+    {
+      "ad_id": "5667432568",
+      "network": "Taboola",
+      "gravity": 24,
+      "headline": "Warum weniger Gehen bei Kribbeln und Taubheit Nerven schneller absterben lässt",
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-11-26",
+      "movimento": "parado",
+      "angle_id": "NEURO-A6",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_vorschauxxl_de_2026_11_21_f014942b.jpg"
+    },
+    {
+      "ad_id": "5721441044",
+      "network": "Taboola",
+      "gravity": 18,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_cumhuriyet_com_tr_2026_12_05_d8cd99e2.gif"
+    },
+    {
+      "ad_id": "5571678644",
+      "network": "Taboola",
+      "gravity": 14,
+      "headline": "Die Schonungs-Falle: Warum Sitzen bei Polyneuropathie das Nervensterben beschleunigt*",
+      "first_seen": "2026-10-28",
+      "last_seen": "2026-11-27",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_vorschauxxl_de_2026_10_28_3c06b0d0.jpg"
+    },
+    {
+      "ad_id": "5729356419",
+      "network": "Taboola",
+      "gravity": 6,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_psychic_de_2026_12_07_34958919.gif"
+    },
+    {
+      "ad_id": "5667041948",
+      "network": "Taboola",
+      "gravity": 6,
+      "headline": "Brennen und Taubheit: Warum Ihre Nerven Sauerstoff brauchen und ohne ersticken",
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-11-29",
+      "movimento": "parado",
+      "angle_id": "NEURO-A1",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_vorschauxxl_de_2026_11_21_d7a272b4.jpg"
+    },
+    {
+      "ad_id": "5722800078",
+      "network": "Taboola",
+      "gravity": 5,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_bayreuther-tagblatt_de_2026_12_06_39eefbf6.gif"
+    },
+    {
+      "ad_id": "5710457001",
+      "network": "Taboola",
+      "gravity": 5,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-08",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_turkiyegazetesi_com_tr_2026_12_02_638061dc.jpg"
+    },
+    {
+      "ad_id": "5716206417",
+      "network": "Taboola",
+      "gravity": 5,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-07",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_ynet_co_il_2026_12_04_707b8e54.jpg"
+    },
+    {
+      "ad_id": "5712154840",
+      "network": "Taboola",
+      "gravity": 4,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-06",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_nbcnewyork_com_2026_12_03_27f2e321.jpg"
+    },
+    {
+      "ad_id": "5704094058",
+      "network": "Taboola",
+      "gravity": 4,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_elpasotimes_com_2026_11_30_8641f976.jpg"
+    },
+    {
+      "ad_id": "5492067067",
+      "network": "Taboola",
+      "gravity": 4,
+      "headline": "Neuropathie-Alarm: Das fatale Missverständnis zwischen Schmerz und Taubheit",
+      "first_seen": "2026-10-08",
+      "last_seen": "2026-11-29",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_milliyet_com_tr_2026_10_08_c7bbac9e.jpg"
+    },
+    {
+      "ad_id": "5667041635",
+      "network": "Taboola",
+      "gravity": 4,
+      "headline": "Brennen und Taubheit: Was Sauerstoffmangel mit den Nerven in den Beinen macht",
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-11-23",
+      "movimento": "parado",
+      "angle_id": "NEURO-A1",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_vorschauxxl_de_2026_11_21_43ebfce3.jpg"
+    },
+    {
+      "ad_id": "5711526023",
+      "network": "Taboola",
+      "gravity": 1,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_aol_com_2026_12_03_485d8814.jpg"
+    },
+    {
+      "ad_id": "5694658710",
+      "network": "Taboola",
+      "gravity": 1,
+      "headline": "Nervenschmerzen im Fuß: Sie sterben nicht ab, ihnen fehlt nur eines",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-30",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_celebapex_com_2026_11_28_4d8b699f.jpg"
+    },
+    {
+      "ad_id": "5695447757",
+      "network": "Taboola",
+      "gravity": 1,
+      "headline": "Kribbeln und Brennen im Fuß? Das Alter ist selten die Ursache",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "movimento": "parado",
+      "angle_id": "NEURO-A6",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_stangl_eu_2026_11_28_ca17d81e.jpg"
+    },
+    {
+      "ad_id": "5735727773",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_fr_de_2026_12_10_03ec64d8.webp"
+    },
+    {
+      "ad_id": "5735986267",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_tagesspiegel_de_2026_12_10_1d757071.webp"
+    },
+    {
+      "ad_id": "5735988393",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_fr_de_2026_12_10_24489aef.webp"
+    },
+    {
+      "ad_id": "5736013144",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_tagesspiegel_de_2026_12_10_6fd54f60.webp"
+    }
+  ],
+  "diff_desde_ontem": "classe volumando→escalando; máx. gravidade 169→700; n anúncios agora 34."
+}
