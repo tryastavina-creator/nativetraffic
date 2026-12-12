@@ -1,0 +1,90 @@
+{
+  "data_coleta": "2026-12-12",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "biccy-enviro-pease.site",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "AdsKeeper"
+  ],
+  "n_anuncios": 4,
+  "n_headlines": 1,
+  "headlines": [
+    "Půl šálku každé ráno rychle odstraní neuropatii!"
+  ],
+  "max_gravity": 107,
+  "gravity_por_rede": {
+    "adskeeper": {
+      "network": "AdsKeeper",
+      "gravity": 107,
+      "ad_id": "5730013312",
+      "last_seen": "2026-12-08"
+    }
+  },
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-11",
+  "movimentos": {
+    "lancando": [
+      "5742214094",
+      "5735204729"
+    ],
+    "parado": [
+      "5730013312",
+      "5725092936"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://biccy-enviro-pease.site/ (HTTP 200, curl, 12/12): advertorial em tcheco «Mravenčení a necitlivost chodidel…», depoimento de Jarmila (68), atualizado em 1 de dezembro de 2026. Leva à ferramenta diagnóstica TIP THERM Original (peça metálica em forma de caneta) a 799 Kč no e-shop PROFI-pedikura.cz (frete grátis a partir de 1 500 Kč). Anúncio AdsKeeper CZ 5742214094 «Půl šálku každé ráno rychle odstraní neuropatii!» (0, first_seen 11/12). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5730013312",
+      "network": "AdsKeeper",
+      "gravity": 107,
+      "headline": "Půl šálku každé ráno rychle odstraní neuropatii!",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_newsyou_info_2026_12_08_b89b136b.webp"
+    },
+    {
+      "ad_id": "5725092936",
+      "network": "AdsKeeper",
+      "gravity": 20,
+      "headline": "Půl šálku každé ráno rychle odstraní neuropatii!",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_vkusnobg_eu_2026_12_06_60cce300.webp"
+    },
+    {
+      "ad_id": "5742214094",
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "headline": "Půl šálku každé ráno rychle odstraní neuropatii!",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_newsyou_info_2026_12_11_4b34b899.webp"
+    },
+    {
+      "ad_id": "5735204729",
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "headline": "Půl šálku každé ráno rychle odstraní neuropatii!",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_onlinefmradio_in_2026_12_09_3b8c9c0c.webp"
+    }
+  ],
+  "diff_desde_ontem": "n anúncios agora 4."
+}

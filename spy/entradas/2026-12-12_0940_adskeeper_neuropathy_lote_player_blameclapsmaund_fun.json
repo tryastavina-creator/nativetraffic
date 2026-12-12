@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-12",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "blameclapsmaund.fun",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "AdsKeeper"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "¡Media taza cada mañana eliminará rápidamente la neuropatía!"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "adskeeper": {
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "ad_id": "5741524428",
+      "last_seen": "2026-12-11"
+    }
+  },
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "movimentos": {
+    "lancando": [
+      "5741524428"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://blameclapsmaund.fun/ (HTTP 200, curl, 12/12): página em espanhol «Wellnexis», suplemento apresentado para estabilizar o açúcar no sangue e «recuperar os nervios» na neuropatia, com pagamento na entrega, entrega em 48 horas e preço de $174.900 COP (de $349.900 COP, «50% de descuento»); formulário de pedido com nome e telefone, não preenchido. Anúncio AdsKeeper MX 5741524428 «¡Media taza cada mañana eliminará rápidamente la neuropatía!» (0, first_seen 11/12). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5741524428",
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "headline": "¡Media taza cada mañana eliminará rápidamente la neuropatía!",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_afondoedomex_com_2026_12_11_052bb757.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-12."
+}
