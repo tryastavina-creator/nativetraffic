@@ -1,0 +1,253 @@
+{
+  "data_coleta": "2026-12-13",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "norsila.site",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 17,
+  "n_headlines": 2,
+  "headlines": [
+    "Se soffri di neuropatia, leggi questo prima che venga rimosso.",
+    "Fallo ogni mattina e la neuropatia scomparirà rapidamente!"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 0,
+      "ad_id": "5742699398",
+      "last_seen": "2026-12-12"
+    }
+  },
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
+  "movimentos": {
+    "lancando": [
+      "5742699398",
+      "5742704091",
+      "5742704366",
+      "5743466354",
+      "5743476140",
+      "5743721495",
+      "5744476702",
+      "5744476922",
+      "5744479745",
+      "5744492122",
+      "5745798621",
+      "5745799405",
+      "5741663619",
+      "5741664150",
+      "5742187483",
+      "5742187689",
+      "5742195856"
+    ]
+  },
+  "dominios_ligados": [
+    "adskeeper.co.uk",
+    "artstampsea.beauty",
+    "beauty-ri.click",
+    "green-ri.click",
+    "solveclocktext.space",
+    "stepritual.com",
+    "washbosswhale.beauty"
+  ],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://norsila.site/ (HTTP 200, curl, 12/12): advertorial em italiano «Norsila» (rotulado «Pubblicità»): «Neuropatia ai piedi? Quasi senza formicolii…», depoimento de Rossana, 68 anos, ex-motorista, atualizado em 7 de dezembro de 2026. Leva ao Massaggiatore in Legno a Rullo por € 15,00 (frete grátis acima de €69) no site do vendedor. Anúncios Outbrain IT, 5 cartões a 0 (first_seen 11/12), «Se soffri di neuropatia, leggi questo prima che venga rimosso.» e «Fallo ogni mattina e la neuropatia scomparirà rapidamente!». Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5742699398",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Se soffri di neuropatia, leggi questo prima che venga rimosso.",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_gazzettadiparma_it_2026_12_12_512bd9d3.webp"
+    },
+    {
+      "ad_id": "5742704091",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Se soffri di neuropatia, leggi questo prima che venga rimosso.",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_motor1_com_2026_12_12_954dce05.webp"
+    },
+    {
+      "ad_id": "5742704366",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Se soffri di neuropatia, leggi questo prima che venga rimosso.",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_motor1_com_2026_12_12_7aa8ba8f.webp"
+    },
+    {
+      "ad_id": "5743466354",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Se soffri di neuropatia, leggi questo prima che venga rimosso.",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_gazzettadiparma_it_2026_12_12_5051affd.webp"
+    },
+    {
+      "ad_id": "5743476140",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Se soffri di neuropatia, leggi questo prima che venga rimosso.",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_maariv_co_il_2026_12_12_264f5130.webp"
+    },
+    {
+      "ad_id": "5743721495",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Fallo ogni mattina e la neuropatia scomparirà rapidamente!",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_maariv_co_il_2026_12_12_62b629fd.webp"
+    },
+    {
+      "ad_id": "5744476702",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Fallo ogni mattina e la neuropatia scomparirà rapidamente!",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_unionesarda_it_2026_12_12_7b958672.webp"
+    },
+    {
+      "ad_id": "5744476922",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Fallo ogni mattina e la neuropatia scomparirà rapidamente!",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_unionesarda_it_2026_12_12_45c64de8.webp"
+    },
+    {
+      "ad_id": "5744479745",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Fallo ogni mattina e la neuropatia scomparirà rapidamente!",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_gazzettadiparma_it_2026_12_12_1274a881.webp"
+    },
+    {
+      "ad_id": "5744492122",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Fallo ogni mattina e la neuropatia scomparirà rapidamente!",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_gala_fr_2026_12_12_70e29035.webp"
+    },
+    {
+      "ad_id": "5745798621",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Fallo ogni mattina e la neuropatia scomparirà rapidamente!",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_maariv_co_il_2026_12_12_9ee1b20a.webp"
+    },
+    {
+      "ad_id": "5745799405",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Se soffri di neuropatia, leggi questo prima che venga rimosso.",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_sassuolo2000_it_2026_12_12_68e32ecc.webp"
+    },
+    {
+      "ad_id": "5741663619",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Se soffri di neuropatia, leggi questo prima che venga rimosso.",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_allfreesewing_com_2026_12_11_92c1f7d1.webp"
+    },
+    {
+      "ad_id": "5741664150",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Se soffri di neuropatia, leggi questo prima che venga rimosso.",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_allfreesewing_com_2026_12_11_fcd1cab3.webp"
+    },
+    {
+      "ad_id": "5742187483",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Fallo ogni mattina e la neuropatia scomparirà rapidamente!",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_gazzettadiparma_it_2026_12_11_83673cbc.webp"
+    },
+    {
+      "ad_id": "5742187689",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Se soffri di neuropatia, leggi questo prima che venga rimosso.",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_gazzettadiparma_it_2026_12_11_87da6190.webp"
+    },
+    {
+      "ad_id": "5742195856",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Se soffri di neuropatia, leggi questo prima che venga rimosso.",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_elcorreo_com_2026_12_11_07e30970.webp"
+    }
+  ],
+  "diff_desde_ontem": "n anúncios agora 17."
+}
