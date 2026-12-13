@@ -1,0 +1,65 @@
+{
+  "data_coleta": "2026-12-13",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "audika.nl",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 2,
+  "n_headlines": 2,
+  "headlines": [
+    "Dit is waarom 55-plussers kiezen voor dit hoortoestel",
+    "Dit is waarom goed horen niet duur hoeft te zijn"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5746179084",
+      "last_seen": "2026-12-12"
+    }
+  },
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "movimentos": {
+    "lancando": [
+      "5746179084",
+      "5746179202"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://audika.nl/ redireciona para https://www.audika.nl/ (HTTP 200, curl, 13/12): site da rede de audiologistas Audika («Voorheen Van Boxtel»), com teste auditivo grátis, agendamento em loja e a ação «één zorgtoestel voor €0,-*». Marca/varejo (concorrente). Anúncios Taboola NL (2 cartões a 0, first_seen 12/12): «Dit is waarom 55-plussers kiezen voor dit hoortoestel» e «Dit is waarom goed horen niet duur hoeft te zijn». Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5746179084",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Dit is waarom 55-plussers kiezen voor dit hoortoestel",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_ensonhaber_com_2026_12_12_aff89a4b.jpg"
+    },
+    {
+      "ad_id": "5746179202",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Dit is waarom goed horen niet duur hoeft te zijn",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_ensonhaber_com_2026_12_12_fa46e567.png"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-13."
+}
