@@ -1,0 +1,76 @@
+{
+  "data_coleta": "2026-12-13",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "purcuff.org",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 3,
+  "n_headlines": 1,
+  "headlines": [
+    "Se o zumbido nos ouvidos o incomoda ou se sente que está a perder a audição, leia isto!"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 0,
+      "ad_id": "5744970921",
+      "last_seen": "2026-12-12"
+    }
+  },
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "movimentos": {
+    "lancando": [
+      "5744970921",
+      "5745486039",
+      "5745738057"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://purcuff.org/ (HTTP 200, curl, 13/12): página em português de Portugal «Purcuff», marcada «Publicidade — este site tem fins publicitários». Vende os protetores auriculares reutilizáveis Soundbrenner Minuendo (alavanca que reduz o som de cerca de 7 a 25 dB) por 199 €, com venda e envio pela loja Soundbrenner; tem comparação com tampões de espuma, cera, auscultadores e algodão. Os anúncios Outbrain PT (3 cartões a 0, first_seen 12/12) dizem «Se o zumbido nos ouvidos o incomoda ou se sente que está a perder a audição, leia isto!»: a lander é de proteção contra barulho, não de aparelho auditivo. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5744970921",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Se o zumbido nos ouvidos o incomoda ou se sente que está a perder a audição, leia isto!",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A2",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_otempo_com_br_2026_12_12_c1b18770.webp"
+    },
+    {
+      "ad_id": "5745486039",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Se o zumbido nos ouvidos o incomoda ou se sente que está a perder a audição, leia isto!",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A2",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_oxfordmail_co_uk_2026_12_12_0f9718c0.webp"
+    },
+    {
+      "ad_id": "5745738057",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Se o zumbido nos ouvidos o incomoda ou se sente que está a perder a audição, leia isto!",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A2",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_nenaghlive_ie_2026_12_12_291ab25b.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-13."
+}
