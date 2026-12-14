@@ -373,3 +373,18 @@
 - Pulsos 2× do 1.º dia que o analyze promoveu a escalando (toprisparmio.com 275, gesund-vital-ratgeber.org 175 ×2 em hearing): não valem como escalada.
 - Funis novos (só leitura, curl): purcuff.org (protetor auricular Soundbrenner Minuendo 199 €, PT; headline de zumbido não bate com o produto), audika.nl (rede Audika NL, teste grátis). Nada foi enviado.
 - Canal do agente: branch padrão ainda em 2c3382a (25/11), sem spy/ (pedidos, aprendizados, resultados, processados, conversa, revisão); spy-inbox sem spy/conversa. Nenhum pedido a responder.
+
+## Coleta (2026-12-14)
+- Date Range: **2026-11-14 a 2026-12-13** em todas as visões, Reset All antes de cada visão. Classes: parado = última vista ≤ 10/12; lançando = first_seen ≥ 07/12. Diff contra 13/12 (scripts `_14`, base `_13`; snapshots master/players_2026-12-13 criados a partir do estado pós-13/12). 90 landers lidos, nenhum em branco.
+- 14/12: hearing 14 visões, 204 linhas (127 únicos; E|tinnitus 9 cartões, 300–1075; F todos a 0); neuropathy 19 visões, 241 linhas (131 únicos; E|nerve 0 com slider máx. 203; D|nerve 11, D|numbness 10, E|numbness 5, E|tingling 5).
+- **F|neuropathy com os mesmos ids de C, mas legítima:** o coletor leu cada visão da própria página e todos os cartões têm first_seen 13/12 a 0. Tratada como em 26/11 (sobreposição natural de anúncios novos), não como bloco copiado: `UNRELIABLE_BLOCKS` vazio no convert_raw_14.
+- **Os «rever» de ontem viraram artefato:** washbosswhale AdsKeeper CZ 5704070438 1942 → 984 → 492 (metade duas vezes, strength congelada desde 12/12) e green-ri Mgid SI 5107502756 916 → 229 (¼, strength igual). Um salto isolado com strength subindo ainda pode virar ½ ou ¼ no dia seguinte: só promover a top 3 depois de repetir.
+- **Número idêntico com strength igual em dois dias** (ecarrito.es 5742703485 650 / 1.300) não confirma nível.
+- Saltos reais de hoje (strength subindo muito, leitura única, rever amanhã): drugie-ucho.pl 5485982246 249 → 2159 (+4.070) e naturacomfort.com Taboola 5315300313 207 → 1500 (+3.345).
+- Grandes ausentes (last_seen 12/12): gaes.es 1861, naturegrove24 Taboola 1514, geers.pl 1167/680/637. Não tratar como queda: só ausência no pull.
+- Pulsos 2× que o analyze promoveu a escalando (purcuff.org 225 em hearing; norsila.site 225 em neuropathy): não valem. linfaflowstore.online 246 → 316 (+740) vale, mas é 1 anúncio e a raiz dá 404.
+- **Falso positivo de lateralização:** «headline próxima» juntou healthgo.life (chinês) e herelnd.com (hebraico) em 27 pares sem phash. Pares só por headline entre escritas diferentes precisam de conferência manual.
+- Funis novos (só leitura, curl): healthgo.life (loja COD de Taiwan, «日本の耳靈通» NT$ 999), deinewohlzeit.com (raiz = cápsulas de creatina com noindex; sinal de página branca), comunicareaparelhosauditivos.com (rede Comunicare BR, Widex/Signia), linfaflowstore.online (404). Nada foi enviado.
+- **Outlier buyhears.com** (Revcontent 5187552178, painel): 31074 / 3.352.780 (12/12) → 21968 / 3.365.642 (13/12) → 21650 / 3.386.975 (14/12). Queda parou e a strength acelerou (+21.333). Segue fora do master e do top 3 até o usuário responder.
+- Hora da entrega: o `date` da caixa mostrou UTC; usar `TZ=America/Sao_Paulo date +%H%M` para o HHMM.
+- Canal do agente: branch padrão ainda em 2c3382a (25/11), sem spy/ (pedidos, aprendizados, resultados, processados, conversa, revisão); spy-inbox sem spy/conversa. Nenhum pedido a responder.
