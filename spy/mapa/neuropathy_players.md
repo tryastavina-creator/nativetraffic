@@ -1,35 +1,32 @@
 # Mapa de players — neuropathy
 
-Mapa de 13/12/2026 (America/Sao_Paulo), comparado com 12/12. Date Range 2026-11-13 a 2026-12-12. neuropathy_raw: 19 visões, 241 linhas; E|nerve 1 cartão (slider máx. 321), E|numbness 5 e E|tingling 6 (máx. 740), D|nerve 10, D|numbness 9; F|neuropathy saiu igual aos 15 primeiros de C (todos a 0, first_seen 12/12) e foi tratada como visão copiada: gravidade e datas entram, a letra F não conta em views nem como evidência. Únicos: 143; 1 excluído (infosalus.com, nervo vago e esclerose múltipla). Master 1218 (38 novos, 104 atualizados, 1076 só histórico); 114 players (12 escalando, 4 volumando, 9 lançando, 1 testando, 88 parado). Nenhum player novo. adskeeper.co.uk é host de rede. Nenhum domínio próprio configurado.
+Mapa de 14/12/2026 (America/Sao_Paulo), comparado com 13/12. Date Range 2026-11-14 a 2026-12-13. neuropathy_raw: 19 visões, 241 linhas; E|nerve 0 (slider máx. 203, abaixo de 300), D|nerve 11, D|numbness 10, E|numbness 5 e E|tingling 5 (até 1500); F todos a 0 e F|neuropathy com os mesmos ids de C|neuropathy, mas lida da própria página (todos first_seen 13/12 a 0): tratada como visão legítima, como em 26/11. Únicos: 131; 3 excluídos (infosalus.com, nervo vago; lavanguardia.com, microcirurgia de nervo; endokrino.com, tireoide). Master 1256 (38 novos, 90 atualizados, 1128 só histórico); 114 players (11 escalando, 5 volumando, 7 lançando, 91 parado). Nenhum player novo. Foram a parado: lifetechadviser.com, medi-komfort.de e massneurode.info. adskeeper.co.uk é host de rede. Nenhum domínio próprio configurado.
 
 | Domínio | Tipo | Status | Anúncios | Redes | Max gravidade (rede) | Última vista | Nota / diff |
 |---------|------|--------|----------|-------|----------------------|--------------|-------------|
-| bacanomart.com | oferta_resposta_direta | escalando | 18 | Taboola, Mgid, AdsKeeper | Taboola 1482, Mgid 308, AdsKeeper 466 | 2026-12-12 | máx. 3630→1482 |
-| adskeeper.co.uk | dominio_da_rede_ou_tracker | escalando | 42 | Mgid, AdsKeeper | Mgid 1157, AdsKeeper 435 | 2026-12-12 | classe lancando→escalando; máx. 1247→1157; dominio_da_rede_ou_tracker |
-| washbosswhale.beauty | oferta_resposta_direta | escalando | 78 | AdsKeeper, Mgid | AdsKeeper 984, Mgid 1006 | 2026-12-12 | máx. 1942→1006 |
-| green-ri.click | oferta_resposta_direta | escalando | 24 | Mgid, AdsKeeper | Mgid 916, AdsKeeper 259 | 2026-12-12 | classe volumando→escalando; máx. 369→916 |
-| solveclocktext.space | oferta_resposta_direta | escalando | 11 | Mgid, AdsKeeper | Mgid 766, AdsKeeper 1 | 2026-12-12 | máx. 842→766 |
-| naturacomfort.com | oferta_resposta_direta | escalando | 28 | Taboola, Outbrain, AdsKeeper | Taboola 740, Outbrain 704, AdsKeeper 40 | 2026-12-12 | máx. 800→740 |
-| serenatura24.com | oferta_resposta_direta | escalando | 19 | Outbrain, Taboola | Outbrain 550, Taboola 206 | 2026-12-12 |  |
-| dailycarepro.com | oferta_resposta_direta | escalando | 6 | AdsKeeper | AdsKeeper 504 | 2026-12-12 | máx. 443→504 |
-| artstampsea.beauty | oferta_resposta_direta | escalando | 22 | Mgid, AdsKeeper | Mgid 425, AdsKeeper 437 | 2026-12-12 | máx. 540→437 |
-| yournaturalharmony.com | oferta_resposta_direta | escalando | 66 | Outbrain, Taboola | Outbrain 425, Taboola 265 | 2026-12-10 |  |
-| science-actualite.com | oferta_resposta_direta | escalando | 88 | Outbrain | Outbrain 404 | 2026-12-12 | máx. 583→404 |
-| getcloudone.de | oferta_resposta_direta | escalando | 35 | Taboola, Outbrain | Taboola 321, Outbrain 200 | 2026-12-12 | máx. 700→321 |
-| wellnessgaze.com | oferta_resposta_direta | volumando | 86 | NewsMax, Revcontent, iMobiTrax | NewsMax 196, Revcontent 360 | 2026-12-12 |  |
-| beauty-ri.click | oferta_resposta_direta | volumando | 8 | Mgid, AdsKeeper | Mgid 294, AdsKeeper 10 | 2026-12-12 | classe escalando→volumando; máx. 302→294 |
-| tadahitasurakeizoku.click | oferta_resposta_direta | volumando | 50 | Popin | Popin 269 | 2026-12-12 | máx. 277→269 |
-| linfaflowstore.online | oferta_resposta_direta | volumando | 1 | Mgid, AdsKeeper | Mgid 246 | 2026-12-11 |  |
-| nutritionalreinforcement.com | oferta_resposta_direta | lancando | 3 | Outbrain, Taboola | Outbrain 293, Taboola 0 | 2026-12-10 |  |
-| neurobeurer.info | oferta_resposta_direta | lancando | 2 | Outbrain | Outbrain 287 | 2026-12-11 | máx. 0→287 |
+| naturacomfort.com | oferta_resposta_direta | escalando | 33 | Taboola, Outbrain, AdsKeeper | Taboola 1500, Outbrain 943, AdsKeeper 220 | 2026-12-13 | máx. 740→1500 |
+| adskeeper.co.uk | dominio_da_rede_ou_tracker | escalando | 44 | AdsKeeper, Mgid | AdsKeeper 1067, Mgid 688 | 2026-12-13 | máx. 1157→1067; dominio_da_rede_ou_tracker |
+| washbosswhale.beauty | oferta_resposta_direta | escalando | 79 | Mgid, AdsKeeper | Mgid 1006, AdsKeeper 492 | 2026-12-13 |  |
+| solveclocktext.space | oferta_resposta_direta | escalando | 11 | Mgid, AdsKeeper | Mgid 713, AdsKeeper 1 | 2026-12-13 | máx. 766→713 |
+| dailycarepro.com | oferta_resposta_direta | escalando | 6 | AdsKeeper | AdsKeeper 522 | 2026-12-13 | máx. 504→522 |
+| green-ri.click | oferta_resposta_direta | escalando | 24 | Mgid, AdsKeeper | Mgid 484, AdsKeeper 377 | 2026-12-13 | máx. 916→484 |
+| artstampsea.beauty | oferta_resposta_direta | escalando | 22 | Mgid, AdsKeeper | Mgid 327, AdsKeeper 437 | 2026-12-13 |  |
+| linfaflowstore.online | oferta_resposta_direta | escalando | 1 | Mgid, AdsKeeper | Mgid 316 | 2026-12-13 | classe volumando→escalando; máx. 246→316 |
+| serenatura24.com | oferta_resposta_direta | escalando | 25 | Outbrain, Taboola | Outbrain 287, Taboola 206 | 2026-12-13 | máx. 550→287 |
+| science-actualite.com | oferta_resposta_direta | escalando | 96 | Outbrain | Outbrain 243 | 2026-12-13 | máx. 404→243 |
+| norsila.site | oferta_resposta_direta | escalando | 29 | Outbrain | Outbrain 225 | 2026-12-13 | classe lancando→escalando; máx. 0→225 |
+| bacanomart.com | oferta_resposta_direta | volumando | 18 | Taboola, AdsKeeper, Mgid | Taboola 1482, AdsKeeper 219, Mgid 308 | 2026-12-13 | classe escalando→volumando |
+| wellnessgaze.com | oferta_resposta_direta | volumando | 86 | Revcontent, NewsMax, iMobiTrax | Revcontent 360, NewsMax 196 | 2026-12-13 |  |
+| tadahitasurakeizoku.click | oferta_resposta_direta | volumando | 50 | Popin | Popin 269 | 2026-12-13 |  |
+| beauty-ri.click | oferta_resposta_direta | volumando | 8 | Mgid, AdsKeeper | Mgid 237, AdsKeeper 40 | 2026-12-13 | máx. 294→237 |
+| getcloudone.de | oferta_resposta_direta | volumando | 35 | Taboola, Outbrain | Taboola 203, Outbrain 200 | 2026-12-13 | classe escalando→volumando; máx. 321→203 |
+| yournaturalharmony.com | oferta_resposta_direta | lancando | 67 | Outbrain, Taboola | Outbrain 425, Taboola 265 | 2026-12-13 | classe escalando→lancando |
+| nutritionalreinforcement.com | oferta_resposta_direta | lancando | 5 | Outbrain, Taboola | Outbrain 293, Taboola 0 | 2026-12-13 |  |
+| neurobeurer.info | oferta_resposta_direta | lancando | 2 | Outbrain | Outbrain 287 | 2026-12-11 |  |
 | money-for-life.net | oferta_resposta_direta | lancando | 15 | Taboola | Taboola 110 | 2026-12-11 |  |
 | biccy-enviro-pease.site | oferta_resposta_direta | lancando | 4 | AdsKeeper | AdsKeeper 107 | 2026-12-11 |  |
-| medi-komfort.de | oferta_resposta_direta | lancando | 10 | Outbrain | Outbrain 90 | 2026-12-10 |  |
-| apotheken-ratgeber.de | oferta_resposta_direta | lancando | 4 | Outbrain | Outbrain 10 | 2026-12-12 | máx. 0→10 |
-| norsila.site | oferta_resposta_direta | lancando | 17 | Outbrain | Outbrain 0 | 2026-12-12 |  |
+| apotheken-ratgeber.de | oferta_resposta_direta | lancando | 5 | Outbrain | Outbrain 10 | 2026-12-13 |  |
 | blameclapsmaund.fun | oferta_resposta_direta | lancando | 1 | AdsKeeper | AdsKeeper 0 | 2026-12-11 |  |
-| massneurode.info | oferta_resposta_direta | lancando | 1 | Outbrain | Outbrain 0 | 2026-12-10 |  |
-| lifetechadviser.com | oferta_resposta_direta | testando | 29 | Taboola, Outbrain | Taboola 66, Outbrain 135 | 2026-12-10 |  |
 | healthweekly.info | oferta_resposta_direta | parado | 15 | Outbrain, Revcontent | Outbrain 165, Revcontent 641 | 2026-11-22 |  |
 | liyng.com | oferta_resposta_direta | parado | 41 | Outbrain, Binom | Outbrain 446 | 2026-11-23 |  |
 | evidwell.com | oferta_resposta_direta | parado | 23 | Mgid, AdsKeeper | Mgid 410, AdsKeeper 290 | 2026-11-17 |  |
@@ -45,7 +42,7 @@ Mapa de 13/12/2026 (America/Sao_Paulo), comparado com 12/12. Date Range 2026-11-
 | thenervehealthreport.com | oferta_resposta_direta | parado | 2 | Revcontent | Revcontent 239 | 2026-11-16 |  |
 | healthvanta.org | oferta_resposta_direta | parado | 1 | Revcontent | Revcontent 230 | 2026-11-15 |  |
 | vidacomritmo.site | oferta_resposta_direta | parado | 9 | Mgid | Mgid 229 | 2026-11-30 |  |
-| stepritual.com | oferta_resposta_direta | parado | 7 | Outbrain | Outbrain 225 | 2026-12-09 | classe escalando→parado |
+| stepritual.com | oferta_resposta_direta | parado | 7 | Outbrain | Outbrain 225 | 2026-12-09 |  |
 | agewelljournal.com | oferta_resposta_direta | parado | 7 | Outbrain, Taboola | Outbrain 210, Taboola 52 | 2026-12-07 |  |
 | skrytunerzibet.fun | oferta_resposta_direta | parado | 3 | AdsKeeper | AdsKeeper 210 | 2026-11-23 |  |
 | medizinbericht.de | oferta_resposta_direta | parado | 42 | Taboola, AdsKeeper, Mgid | Taboola 10, AdsKeeper 203, Mgid 165 | 2026-12-06 |  |
@@ -56,9 +53,10 @@ Mapa de 13/12/2026 (America/Sao_Paulo), comparado com 12/12. Date Range 2026-11-
 | deutscher-gesundheits-fachkreis.de | oferta_resposta_direta | parado | 38 | Outbrain | Outbrain 161 | 2026-11-30 |  |
 | oekomarkt.co | oferta_resposta_direta | parado | 6 | Outbrain | Outbrain 160 | 2026-11-17 | Mesma headline DE de liyng.com (diabetes/taube Füße); domínio distinto |
 | inkedreeksduppy.shop | oferta_resposta_direta | parado | 1 | AdsKeeper | AdsKeeper 155 | 2026-11-16 |  |
-| solereview.org | oferta_resposta_direta | parado | 2 | Outbrain | Outbrain 150 | 2026-12-09 | classe lancando→parado |
+| solereview.org | oferta_resposta_direta | parado | 2 | Outbrain | Outbrain 150 | 2026-12-09 |  |
 | healingdaily.site | oferta_resposta_direta | parado | 33 | Taboola, Outbrain, PeerClick | Taboola 10, Outbrain 150 | 2026-11-24 |  |
 | giornalesm.org | oferta_resposta_direta | parado | 4 | Outbrain | Outbrain 150 | 2026-11-16 |  |
+| lifetechadviser.com | oferta_resposta_direta | parado | 29 | Taboola, Outbrain | Taboola 66, Outbrain 135 | 2026-12-10 | classe testando→parado |
 | doctornewseu.com | oferta_resposta_direta | parado | 1 | Mgid | Mgid 135 | 2026-11-12 |  |
 | suavidaesaude.com | oferta_resposta_direta | parado | 1 | Taboola | Taboola 130 | 2026-12-04 |  |
 | dailywellpress.com | oferta_resposta_direta | parado | 2 | Taboola | Taboola 124 | 2026-11-20 |  |
@@ -68,7 +66,8 @@ Mapa de 13/12/2026 (America/Sao_Paulo), comparado com 12/12. Date Range 2026-11-
 | dcbgio.com | oferta_resposta_direta | parado | 3 | AdsKeeper, Mgid | AdsKeeper 119 | 2026-12-05 |  |
 | gesundheits-beratung.net | oferta_resposta_direta | parado | 1 | Outbrain | Outbrain 118 | 2026-11-05 |  |
 | globallaunch.store | oferta_resposta_direta | parado | 14 | Outbrain, Taboola | Outbrain 105, Taboola 0 | 2026-11-16 |  |
-| mulsh-blogs-ghee.shop | oferta_resposta_direta | parado | 1 | AdsKeeper | AdsKeeper 93 | 2026-12-09 | classe testando→parado |
+| mulsh-blogs-ghee.shop | oferta_resposta_direta | parado | 1 | AdsKeeper | AdsKeeper 93 | 2026-12-09 |  |
+| medi-komfort.de | oferta_resposta_direta | parado | 10 | Outbrain | Outbrain 90 | 2026-12-10 | classe lancando→parado |
 | cuidadosdocorpo.com | oferta_resposta_direta | parado | 2 | Taboola | Taboola 85 | 2026-12-06 |  |
 | tiendacolshop.com | oferta_resposta_direta | parado | 1 | Taboola | Taboola 82 | 2026-11-24 |  |
 | natural-my.click | oferta_resposta_direta | parado | 2 | AdsKeeper | AdsKeeper 75 | 2026-11-09 |  |
@@ -84,7 +83,7 @@ Mapa de 13/12/2026 (America/Sao_Paulo), comparado com 12/12. Date Range 2026-11-
 | gesundheitsreport.site | oferta_resposta_direta | parado | 3 | Mgid | Mgid 35 | 2026-11-17 |  |
 | suavidahoje.com | oferta_resposta_direta | parado | 4 | Taboola | Taboola 32 | 2026-12-07 |  |
 | dailylifeinsider.com | oferta_resposta_direta | parado | 2 | Outbrain, Taboola | Outbrain 30, Taboola 1 | 2026-11-18 |  |
-| plasmglintmoze.space | oferta_resposta_direta | parado | 1 | AdsKeeper | AdsKeeper 25 | 2026-12-09 | classe lancando→parado |
+| plasmglintmoze.space | oferta_resposta_direta | parado | 1 | AdsKeeper | AdsKeeper 25 | 2026-12-09 |  |
 | nervenratgeber.de | oferta_resposta_direta | parado | 8 | Taboola, Outbrain | Taboola 25, Outbrain 0 | 2026-12-02 |  |
 | nativiacare.com | oferta_resposta_direta | parado | 1 | Mgid | Mgid 25 | 2026-11-27 |  |
 | dailynaturalrituals.com | oferta_resposta_direta | parado | 1 | Outbrain | Outbrain 23 | 2026-11-13 |  |
@@ -110,6 +109,7 @@ Mapa de 13/12/2026 (America/Sao_Paulo), comparado com 12/12. Date Range 2026-11-
 | candyai.gg | captura_suspeita | parado | 1 | AdsKeeper | AdsKeeper 1 | 2026-10-31 | lander_suspeita_ou_captura_errada; Redireciona para candy.ai / captura suspeita |
 | nervehealthtodayy.com | oferta_resposta_direta | parado | 1 | Taboola | Taboola 1 | 2026-11-04 |  |
 | getorevive.com | oferta_resposta_direta | parado | 1 | Outbrain | Outbrain 1 | 2026-11-03 |  |
+| massneurode.info | oferta_resposta_direta | parado | 1 | Outbrain | Outbrain 0 | 2026-12-10 | classe lancando→parado |
 | vitalwegweiser.com | oferta_resposta_direta | parado | 1 | Mgid | Mgid 0 | 2026-11-27 |  |
 | bract-reeks-bowie.shop | oferta_resposta_direta | parado | 1 | AdsKeeper | AdsKeeper 0 | 2026-11-21 |  |
 | thejornalwest.com | oferta_resposta_direta | parado | 2 | Outbrain | Outbrain 0 | 2026-11-16 |  |
@@ -119,17 +119,15 @@ Mapa de 13/12/2026 (America/Sao_Paulo), comparado com 12/12. Date Range 2026-11-
 | trylevinasilka.com | oferta_resposta_direta | parado | 1 | Taboola | Taboola 0 | 2026-11-15 |  |
 | daetumblejauks.top | oferta_resposta_direta | parado | 1 | AdsKeeper | AdsKeeper 0 | 2026-11-14 |  |
 
-## O que há de novo desde 12/12
+## O que há de novo desde 13/12
 - **Players novos:** nenhum.
-- **Mudança de classe:** adskeeper.co.uk lancando→escalando (máx. 1247→1157); green-ri.click volumando→escalando (máx. 369→916); beauty-ri.click escalando→volumando (máx. 302→294); stepritual.com escalando→parado (máx. 225→225); solereview.org lancando→parado (máx. 150→150); mulsh-blogs-ghee.shop testando→parado (máx. 93→93); plasmglintmoze.space lancando→parado (máx. 25→25).
-- **Maiores variações de máx. gravidade (player):** bacanomart.com 3630→1482 (-2148); washbosswhale.beauty 1942→1006 (-936); green-ri.click 369→916 (+547); getcloudone.de 700→321 (-379); neurobeurer.info 0→287 (+287); science-actualite.com 583→404 (-179); artstampsea.beauty 540→437 (-103); adskeeper.co.uk 1247→1157 (-90).
-- Anúncios novos no master (nicho): 38. Atualizados: 104. Só no histórico (não reapareceram em 13/12): 1076.
+- **Mudança de classe:** linfaflowstore.online volumando→escalando (máx. 246→316); norsila.site lancando→escalando (máx. 0→225); bacanomart.com escalando→volumando (máx. 1482→1482); getcloudone.de escalando→volumando (máx. 321→203); yournaturalharmony.com escalando→lancando (máx. 425→425); lifetechadviser.com testando→parado (máx. 135→135); medi-komfort.de lancando→parado (máx. 90→90); massneurode.info lancando→parado (máx. 0→0).
+- **Maiores variações de máx. gravidade (player):** naturacomfort.com 740→1500 (+760); green-ri.click 916→484 (-432); serenatura24.com 550→287 (-263); norsila.site 0→225 (+225); science-actualite.com 404→243 (-161); getcloudone.de 321→203 (-118); adskeeper.co.uk 1157→1067 (-90); linfaflowstore.online 246→316 (+70).
+- Anúncios novos no master (nicho): 38. Atualizados: 90. Só no histórico (não reapareceram em 14/12): 1128.
 
-## Lateralização (13/12, pares acumulados; 12/12 entre parênteses)
-- **naturacomfort.com ↔ yournaturalharmony.com**: 708 (708), phash 0.
-- **serenatura24.com ↔ yournaturalharmony.com**: 42 (20) e **naturacomfort.com ↔ serenatura24.com**: 11 (1), phash 0: a imagem do «Brnenie, necitlivosť v nohách a rukách?» (SK) roda em serenatura24 com «Máte v nohou pálení nebo elektrický pocit?» (CZ).
-- **green-ri.click ↔ washbosswhale.beauty**: 144 (137); **artstampsea ↔ washbosswhale**: 109 (109); **beauty-ri ↔ washbosswhale**: 49 (46), phash 0.
-- **norsila.site** (IT) formou pares novos, hamming 2–4: com washbosswhale.beauty 4 (Mgid SI 5732374494 «Nevrologi: 2 zelišči…» ↔ «Fallo ogni mattina e la neuropatia scomparirà rapidamente!») e com solveclocktext.space 4 (HU «Neurológusok: 2 gyógynövény…»); com stepritual.com 7 (2). A lander é outra (rolo de madeira € 15,00), mas a imagem é a do cluster «meia xícara / 2 ervas».
-- **neurobeurer.info ↔ solereview.org**: 2 (novo), phash 0: «Menschen, die unter Neuropathie leiden – lesen Sie dies!» (CH) usa a imagem de «Gör det varje morgon, så försvinner neuropatin snabbt!» (SE). neurobeurer ↔ massneurode.info 1 pela headline.
-- **naturacomfort.com ↔ dailycarepro.com**: 7 (5): inclui naturacomfort AdsKeeper PL 5743796426, que roda a headline da dailycarepro «Neurolodzy pilnie wzywają seniorów z neuropatią: Przestańcie jeść te 3 pokarmy» (0, first_seen 12/12).
-- **getcloudone.de ↔ vitalpfad.shop**: 162 (156), hamming 6.
+## Lateralização (14/12, pares acumulados; 13/12 entre parênteses)
+- **naturacomfort.com ↔ yournaturalharmony.com**: 803 (708), phash 0: a imagem do «Brnenie, necitlivosť v nohách a rukách?» (SK) segue nos dois; yournaturalharmony abriu a versão CZ «Brnění, necitlivost v nohou a rukou? Používejte to každý den» (0).
+- **serenatura24.com ↔ yournaturalharmony.com** 44 (42) e **naturacomfort.com ↔ serenatura24.com** 14 (11), phash 0.
+- **Molde polonês «Neurolog pilnie wzywa…» em três domínios:** adskeeper.co.uk ↔ naturacomfort 25 (17), adskeeper.co.uk ↔ dailycarepro 15 (11), dailycarepro ↔ naturacomfort 10 (7). naturacomfort AdsKeeper PL abriu 3 cartões a 0 (5749308226, 5749314376, 5748901086 «1. Neuropatia nie jest skutkiem starzenia się…») e adskeeper.co.uk 2 com a mesma headline da dailycarepro.
+- **Cluster «meia xícara / leia antes que apaguem» entrando na Itália em duas redes:** norsila.site (Outbrain IT, 13 cartões novos no master) ↔ washbosswhale.beauty 6 (4), ↔ solveclocktext.space 6 (4), ↔ adskeeper.co.uk 6 (3), ↔ beauty-ri.click 4 (2). washbosswhale abriu Mgid IT 5749998451 «Chi soffre di neuropatia: leggetelo prima che lo cancellino!» (0), a mesma ideia de norsila «Se soffri di neuropatia, leggi questo prima che venga rimosso.».
+- **green-ri.click ↔ washbosswhale.beauty**: 144 (144); **artstampsea ↔ washbosswhale**: 109 (109); **beauty-ri ↔ washbosswhale**: 49 (49); **getcloudone.de ↔ vitalpfad.shop**: 162 (162).
