@@ -1,0 +1,77 @@
+{
+  "data_coleta": "2026-12-14",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "hoergeratezentren.at",
+  "status": "lancando",
+  "tipo_player": "lead_gen",
+  "tipo_nota": "Hörgerätezentren Áustria (nome de rede/lead-gen); oferta não lida (HTTP 522)",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 3,
+  "n_headlines": 3,
+  "headlines": [
+    "Erleben Sie dieses neue Hörgerät, ohne einen Groschen zu bezahlen!",
+    "Kaufen Sie keine Hörgeräte, probieren Sie erst das hier (es ist großartig)",
+    "Gesucht: 250 Testpersonen für Unsichtbares Hörgerät (Klicken Sie hier)"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5748757041",
+      "last_seen": "2026-12-13"
+    }
+  },
+  "first_seen": "2026-11-19",
+  "last_seen": "2026-12-13",
+  "movimentos": {
+    "lancando": [
+      "5748757041"
+    ],
+    "parado": [
+      "5710252616",
+      "5661639504"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {},
+  "anuncios": [
+    {
+      "ad_id": "5748757041",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Erleben Sie dieses neue Hörgerät, ohne einen Groschen zu bezahlen!",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_5min_at_2026_12_13_d2aa65f7.png"
+    },
+    {
+      "ad_id": "5710252616",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Kaufen Sie keine Hörgeräte, probieren Sie erst das hier (es ist großartig)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_5min_at_2026_12_02_ebdbad2e.jpg"
+    },
+    {
+      "ad_id": "5661639504",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Gesucht: 250 Testpersonen für Unsichtbares Hörgerät (Klicken Sie hier)",
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-11-19",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_tag24_de_2026_11_19_cd11be56.png"
+    }
+  ],
+  "diff_desde_ontem": "classe parado→lancando; n anúncios agora 3."
+}
