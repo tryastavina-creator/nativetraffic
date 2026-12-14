@@ -1,0 +1,33 @@
+{
+  "data_coleta": "2026-12-14",
+  "nicho": "neuropathy",
+  "tipo": "achado",
+  "prioridade": "decaimento",
+  "visao": "A+D+E+G (ausente em 14/12; última coleta 2026-12-13)",
+  "ad_id": "5566638614",
+  "ad_url": "https://native.anstrex.com/creative/panel/5566638614",
+  "rede": "Mgid",
+  "rede_slug": "mgid",
+  "headline": "Невропатија ће нестати за два дана! Доступно у свакој апотеци, и зове се...",
+  "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_mumcare_org_2026_10_27_27ae9865.webp",
+  "lander_domain": "washbosswhale.beauty",
+  "gravity": 429,
+  "ad_strength": 10040,
+  "first_seen": "2026-10-27",
+  "last_seen": "2026-12-12",
+  "dias_entre_primeira_e_ultima": 46,
+  "idioma_inferido": "ru",
+  "geo_hint": "RS,Serbia",
+  "tags": "",
+  "search_term": "neuropathy (Translated Text)",
+  "angle_id": "NEURO-OUTRO",
+  "movimento": "escalando",
+  "por_que": "Mgid RS «Невропатија ће нестати за два дана!…» 13/12 429 / 10.040 → ausente hoje (last_seen 12/12).",
+  "n_anuncios_do_player": 79,
+  "n_headlines_do_player": 28,
+  "gravity_ultima_coleta": 429,
+  "presente_no_pull_hoje": false,
+  "leituras": {
+    "2026-12-13": "429/10040"
+  }
+}
