@@ -1,0 +1,59 @@
+{
+  "data_coleta": "2026-12-14",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "linfaflowstore.online",
+  "status": "escalando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Mgid",
+    "AdsKeeper"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Neuropátiában szenvedők - Olvassák el, mielőtt törlik!"
+  ],
+  "max_gravity": 316,
+  "gravity_por_rede": {
+    "mgid": {
+      "network": "Mgid",
+      "gravity": 316,
+      "ad_id": "5230485351",
+      "last_seen": "2026-12-13"
+    }
+  },
+  "first_seen": "2026-08-14",
+  "last_seen": "2026-12-13",
+  "movimentos": {
+    "escalando": [
+      "5230485351"
+    ]
+  },
+  "dominios_ligados": [
+    "artstampsea.beauty",
+    "beauty-ri.click",
+    "green-ri.click",
+    "solveclocktext.space",
+    "washbosswhale.beauty"
+  ],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://linfaflowstore.online/ devolveu HTTP 404 (LiteSpeed) na raiz (curl, 14/12). Oferta não legível. Anúncio Mgid/AdsKeeper HU 5230485351 «Neuropátiában szenvedők – Olvassák el, mielőtt törlik!» (316 / 30.841), imagem do cluster washbosswhale (phash 0). Produto e preço em branco. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5230485351",
+      "network": "Mgid",
+      "gravity": 316,
+      "headline": "Neuropátiában szenvedők - Olvassák el, mielőtt törlik!",
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-13",
+      "movimento": "escalando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_videoletoltes_com_2026_08_14_55593799.webp"
+    }
+  ],
+  "diff_desde_ontem": "classe volumando→escalando; máx. gravidade 246→316; n anúncios agora 1."
+}
