@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-14",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "deinewohlzeit.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Was auf dem Nachttisch eines Tinnitus-Betroffenen liegt"
+  ],
+  "max_gravity": 30,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 30,
+      "ad_id": "5743538159",
+      "last_seen": "2026-12-12"
+    }
+  },
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "movimentos": {
+    "lancando": [
+      "5743538159"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://deinewohlzeit.com/ (HTTP 200, curl, 14/12): página em inglês «PrimeLabs Creatine Capsules» (cápsulas de creatina Creapure, 60 cápsulas, €24.95), com meta robots noindex,nofollow. Não tem relação com o anúncio Taboola AT 5743538159 «Was auf dem Nachttisch eines Tinnitus-Betroffenen liegt» (30 / 60, first_seen 12/12): sinal de página branca/cloaking no acesso direto. Oferta de zumbido não legível. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5743538159",
+      "network": "Taboola",
+      "gravity": 30,
+      "headline": "Was auf dem Nachttisch eines Tinnitus-Betroffenen liegt",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_ensonhaber_com_2026_12_12_dad2dc9e.png"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-14."
+}

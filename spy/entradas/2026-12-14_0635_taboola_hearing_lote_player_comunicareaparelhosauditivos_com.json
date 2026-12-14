@@ -1,0 +1,93 @@
+{
+  "data_coleta": "2026-12-14",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "comunicareaparelhosauditivos.com",
+  "status": "lancando",
+  "tipo_player": "lead_gen",
+  "tipo_nota": "Teste gratuito de aparelhos (São Paulo)",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 4,
+  "n_headlines": 4,
+  "headlines": [
+    "Nova tecnologia em aparelho auditivo em parcelas de R$ 239",
+    "São Paulo: teste gratuito de aparelhos auditivos",
+    "Nova tecnologia em aparelho auditivo agora por R$ 239,00 mensais!",
+    "São Paulo: aparelhos auditivos com até 50% de desconto"
+  ],
+  "max_gravity": 110,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 110,
+      "ad_id": "5495980103",
+      "last_seen": "2026-12-07"
+    }
+  },
+  "first_seen": "2026-04-24",
+  "last_seen": "2026-12-13",
+  "movimentos": {
+    "lancando": [
+      "5749235733"
+    ],
+    "parado": [
+      "5495980103",
+      "4787109427",
+      "5655584940"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://comunicareaparelhosauditivos.com/ redireciona para https://www.comunicareaparelhosauditivos.com/ (HTTP 200, curl, 14/12): site institucional da rede Comunicare Brasil (aparelhos Widex e Signia, teste auditivo online grátis, agendamento em unidades, 0800, loja em loja.comunicareaparelhosauditivos.com). Marca/varejo (concorrente). Anúncio Taboola BR 5749235733 «Nova tecnologia em aparelho auditivo em parcelas de R$ 239» (0, first_seen 13/12). Preço do aparelho não está na home. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5495980103",
+      "network": "Taboola",
+      "gravity": 110,
+      "headline": "São Paulo: teste gratuito de aparelhos auditivos",
+      "first_seen": "2026-10-09",
+      "last_seen": "2026-12-07",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_cincinnati_com_2026_10_09_5d8d4e29.jpg"
+    },
+    {
+      "ad_id": "4787109427",
+      "network": "Taboola",
+      "gravity": 3,
+      "headline": "Nova tecnologia em aparelho auditivo agora por R$ 239,00 mensais!",
+      "first_seen": "2026-04-24",
+      "last_seen": "2026-11-15",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": ""
+    },
+    {
+      "ad_id": "5749235733",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Nova tecnologia em aparelho auditivo em parcelas de R$ 239",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_globo_com_2026_12_13_38470966.jpg"
+    },
+    {
+      "ad_id": "5655584940",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "São Paulo: aparelhos auditivos com até 50% de desconto",
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-11-17",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_ksla_com_2026_11_17_b7e88642.jpg"
+    }
+  ],
+  "diff_desde_ontem": "classe parado→lancando; n anúncios agora 4."
+}
