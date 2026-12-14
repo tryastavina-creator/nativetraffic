@@ -1,0 +1,54 @@
+{
+  "data_coleta": "2026-12-14",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "healthgo.life",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "【日本の耳靈通】7天消耳鳴，30天恢復聽力！遠離蟬鳴音~對耳鳴耳聾等耳疾病效果立竿見影！"
+  ],
+  "max_gravity": 75,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 75,
+      "ad_id": "5742844843",
+      "last_seen": "2026-12-12"
+    }
+  },
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "movimentos": {
+    "lancando": [
+      "5742844843"
+    ]
+  },
+  "dominios_ligados": [
+    "herelnd.com"
+  ],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://healthgo.life/ (HTTP 200, curl, 14/12): loja em chinês tradicional (Taiwan) «貨到付款» (pagamento na entrega, frete grátis), plataforma xfcart. Vitrine com vários produtos a NT$ 999,00 cada (verrugas, micose, joelheira, diabetes, hemorroidas etc.); entre eles «【第三件僅需199：均組低至499！日本の耳靈通】7天消耳鳴，30天恢復聽力！», o produto do anúncio, a NT$ 999,00 (terceira unidade por NT$ 199). Anúncio Outbrain TW 5742844843 (75 / 150, first_seen 12/12). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5742844843",
+      "network": "Outbrain",
+      "gravity": 75,
+      "headline": "【日本の耳靈通】7天消耳鳴，30天恢復聽力！遠離蟬鳴音~對耳鳴耳聾等耳疾病效果立竿見影！",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_ltn_com_tw_2026_12_12_a1c1c39c.jpg"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-14."
+}
