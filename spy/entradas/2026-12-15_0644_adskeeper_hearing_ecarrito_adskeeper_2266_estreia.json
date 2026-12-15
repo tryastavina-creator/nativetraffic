@@ -1,0 +1,33 @@
+{
+  "data_coleta": "2026-12-15",
+  "nicho": "hearing",
+  "tipo": "achado",
+  "prioridade": "tendencia_nova",
+  "visao": "A+E",
+  "ad_id": "5741227716",
+  "ad_url": "https://native.anstrex.com/creative/panel/5741227716",
+  "rede": "AdsKeeper",
+  "rede_slug": "adskeeper",
+  "headline": "Lo que las clínicas auditivas no le cuentan",
+  "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_djs_sk_2026_12_11_513b35a7.webp",
+  "lander_domain": "ecarrito.es",
+  "gravity": 2266,
+  "ad_strength": 7300,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-14",
+  "dias_entre_primeira_e_ultima": 3,
+  "idioma_inferido": "",
+  "geo_hint": "ES",
+  "tags": "",
+  "search_term": "hearing (Translated Text)",
+  "angle_id": "HEAR-OUTRO",
+  "movimento": "escalando",
+  "por_que": "AdsKeeper ES «Lo que las clínicas auditivas no le cuentan» (first_seen 11/12) estreou no master com 2266 / 7.300; 5744733673 «¿No entiende lo que le dicen? No siempre necesita…» 1430 / 3.920. Não é pulso 2×. Leitura única: rever amanhã.",
+  "n_anuncios_do_player": 16,
+  "n_headlines_do_player": 9,
+  "gravity_hoje": 2266,
+  "ad_strength_hoje": 7300,
+  "leituras": {
+    "2026-12-15": "2266/7300"
+  }
+}
