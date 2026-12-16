@@ -1,29 +1,29 @@
 # Movimentos — neuropathy
 
-Coleta de 2026-12-15, comparado com 2026-12-14.
+Coleta de 2026-12-16, comparado com 2026-12-15.
 
-- **Escalando:** green-ri.click (2178), adskeeper.co.uk (1782), naturacomfort.com (1071), washbosswhale.beauty (1006), solveclocktext.space (731), dailycarepro.com (522), serenatura24.com (500), linfaflowstore.online (428), yournaturalharmony.com (425), adskeeper.com (310), science-actualite.com (242), norsila.site (225)
-- **Volumando:** bacanomart.com (1482), artstampsea.beauty (437), wellnessgaze.com (360), beauty-ri.click (233), tadahitasurakeizoku.click (219), getcloudone.de (200), suavidahoje.com (123)
-- **Lancando:** nutritionalreinforcement.com (293), apotheken-ratgeber.de (10), neurotens.nl (0)
+- **Escalando:** naturacomfort.com (2485), bacanomart.com (1482), adskeeper.co.uk (1451), green-ri.click (1379), washbosswhale.beauty (1006), solveclocktext.space (491), artstampsea.beauty (437), linfaflowstore.online (429), yournaturalharmony.com (425), science-actualite.com (421), adskeeper.com (380), beauty-ri.click (316), serenatura24.com (258)
+- **Volumando:** wellnessgaze.com (360), tadahitasurakeizoku.click (230), getcloudone.de (200), dailycarepro.com (185)
+- **Lancando:** nutritionalreinforcement.com (293), norsila.site (225), neurotens.nl (50), apotheken-ratgeber.de (50)
+- **Testando:** suavidahoje.com (71)
 - **Parado:** healthweekly.info (641), liyng.com (446), evidwell.com (410), heartlandhealthjournal.com (361), news360.pro (359), portalsaudenews.com (348), smoothspine.com (337), seniorwellnessdigest.com (300), serenatura.com (300), neurobeurer.info (287), recuperabem.site (280), integratedsupplementlatam.fun (270), wexiy.com (243), thenervehealthreport.com (239), healthvanta.org (230), vidacomritmo.site (229), stepritual.com (225), agewelljournal.com (210), skrytunerzibet.fun (210), medizinbericht.de (203), naturenewsdaily.com (190), wellnesshome.blog (178), trimpath.site (168), medizinrundschau.com (165), deutscher-gesundheits-fachkreis.de (161), oekomarkt.co (160), inkedreeksduppy.shop (155), solereview.org (150), healingdaily.site (150), giornalesm.org (150), lifetechadviser.com (135), doctornewseu.com (135), suavidaesaude.com (130), dailywellpress.com (124), obols-egises-muff.shop (121), gadgetswatcher.com (120), elivira.com (120), dcbgio.com (119), gesundheits-beratung.net (118), money-for-life.net (110), biccy-enviro-pease.site (107), globallaunch.store (105), mulsh-blogs-ghee.shop (93), medi-komfort.de (90), cuidadosdocorpo.com (85), tiendacolshop.com (82), natural-my.click (75), candy.ai (73), sablestuffslate.live (60), medizin-blatt.de (60), vitalpfad.shop (60), neuro-socken-de.com (45), fitnessefrance.shop (45), zoryno.org (45), aliexpress.com (45), apothekenblatt.de (40), gesundheitsreport.site (35), dailylifeinsider.com (30), plasmglintmoze.space (25), nervenratgeber.de (25), nativiacare.com (25), dailynaturalrituals.com (23), bienvital.digital (21), gesund-vital-ratgeber.org (20), topgadgetsreview.com (20), lanuvi.com (20), keller-cloudflare-pages.pages.dev (19), natureoffersforsale.top (18), tghealth.blog (18), alqinst.com (12), healthtribunenews.com (10), gesundheitsrundschau24.com (8), wellnesswiredaily.com (7), medizin-report-aktuell.de (6), healthnervess.online (6), hilftnervenschmerz.com (5), portalg5.com.br (4), vitalinsightnews.com (3), myvita.day (1), saudeediadia.site (1), neuroshutz.site (1), candyai.gg (1), nervehealthtodayy.com (1), getorevive.com (1), blameclapsmaund.fun (0), massneurode.info (0), vitalwegweiser.com (0), bract-reeks-bowie.shop (0), thejornalwest.com (0), realfindstoday.com (0), purehorizon.fit (0), christianhealthreport.com (0), trylevinasilka.com (0), daetumblejauks.top (0)
 
 ## Tendências
-- **green-ri.click AdsKeeper RO 5063716658** «1/2 cană în fiecare dimineață elimină rapid neuropatia» 13/12 235 / 550 → 14/12 377 / 1.070 → 15/12 2178 / 5.050 (+3.980): maior número do nicho hoje. Leitura única no patamar: rever amanhã. No mesmo player, Mgid SI 5109869011 sobe há quatro leituras (209 → 439 → 484 → 582).
-- **naturacomfort.com Outbrain SK 5230043727:** 384 → 704 → 943 → 1071 / 159.220 (quarta alta seguida); 5230104292 696 → 773. O Taboola SK 5315300313 recuou 1500 → 880 com strength +260 (patamar menor, ainda ativo).
-- **Cluster «meia xícara» em alta:** washbosswhale Mgid RO 5538641885 770 → 881 (+993), SI 5710790683 580 → 650; solveclocktext Mgid BA 713 → 731; linfaflowstore AdsKeeper HU 316 → 428; washbosswhale Mgid BG 5547419548 8 → 273 («2 billki»).
-- **Hosts (não contam):** adskeeper.co.uk 5345481704 165 → 1782 / 28.532, mesma headline CZ do cluster; adskeeper.com (host novo) 310 / 12.320.
-- **Artefatos e pulsos:** adskeeper.co.uk 5535748504 1067 → 267 (¼, strength igual); serenatura24 Outbrain CZ 3 cartões 0 → 500 / 1.000 e 2 a 250 / 500 (pulsos de 1.º dia); washbosswhale SI 5748333628 175 / 350.
-- **Movimentos:** yournaturalharmony.com lançando→escalando (Taboola SK 5725743764 0 → 329 / 904); artstampsea escalando→volumando. **Ausentes (last_seen 13/12):** dailycarepro 5640666792 (522), solveclocktext 5535678705 (577), naturacomfort Outbrain 5230636733 (555).
+- **naturacomfort.com Outbrain SK 5230043727:** 384 → 704 → 943 → 1071 → 2485 / 163.120 (+3.900, o maior ganho de strength da série): quinta alta seguida. É o topo das visões A/E de numbness e tingling. Marcação Outbrain (comparar com o pico de 17/11) e leitura única neste patamar: rever amanhã. 5230104292 773 → 811; 5230074106 voltou com 304 / 15.922.
+- **naturacomfort Taboola (o 1500 de 14/12) não repetiu:** 5315300313 1500 → 880 → 525 / 6.263 (+170), apagando. Em compensação, 5314359693 358 → 2039 / 7.812 (+3.720): salto novo, leitura única.
+- **green-ri.click AdsKeeper RO 5063716658** (o 2178 de ontem): 1379 / 5.630 (+580). Não repetiu o patamar, mas segue alto com strength subindo. Mgid SI 5109869011 582 → 521 (fim das altas); 5109867429 (421) ausente.
+- **Cluster «meia xícara»:** washbosswhale Mgid RO 5538641885 881 → 940 (+1.000), segunda alta; AdsKeeper RS 5568857426 282 → 486; Mgid PL 5574630683 220 → 305; solveclocktext BA 5535890565 731 → 441 (+152); solveclocktext RO 5535678705 voltou com 491; artstampsea BG 216 → 386 e beauty-ri CZ 233 → 316 (os dois voltaram a escalando).
+- **Hosts (não contam):** adskeeper.co.uk 5345481704 1782 → 1451 e 5602090949 784 → 1082; adskeeper.com 310 → 380.
+- **Artefatos e ausentes:** serenatura24 Outbrain CZ 5747950452 500 → 250 e 5746720621 500 → 125 com strength congelada em 1.000 (½ e ¼: artefato); 5748695731 500 → 258 (strength +16). dailycarepro 5640666792 522 → 185 (classe caiu para volumando). **Ausentes (g ≥ 300):** washbosswhale Mgid RS 5566638614 (469), green-ri Mgid SI 5109867429 (421).
 
 ## Testes promissórios
-- **neurotens.nl** (player novo, Taboola NL): «Tintelende, pijnlijke voeten? Lees dit voordat je iets nieuws probeert» (2 cartões a 0, first_seen 14/12). Loja própria de tapete NMES/TENS a partir de € 99,90 (até 66% com 2–3 unidades, 90 dias de garantia). Aparelho físico, não suplemento: ângulo diferente do resto do nicho.
-- **norsila.site** (Outbrain IT) abriu mais 4 cartões com gravidade (75, 50, 30, 25; pulsos) e 2 a 0 com «Fallo ogni mattina e la neuropatia scomparirà…»; entra mais fundo no cluster «meia xícara».
-- **science-actualite.com** (FR/BE) 5738166046 184 → 242 e 4 cartões novos a 0; «Picotements dans les pieds ou les mains ? Faites…» 5285892067 entrou no master com 128 / 2.710.
-- **naturacomfort.com** AdsKeeper PL testa «Neurolodzy pilnie wzywają seniorów z neuropatią…» (25 / 50, novo) e Taboola SK 5314758989 entrou no master com 252 / 1.658.
-- **nutritionalreinforcement.com** (Outbrain US) «Why Your Feet Burn at Night: Hidden Neuropathy Cause» novo cartão 37 / 75. apotheken-ratgeber.de (raiz 404) com 3 cartões a 0.
-- Excluídos: endokrino.com (tireoide), infosalus.com (nervo vago), truevitalhub.com (zumbido) e top-channel.tv (notícia).
+- **science-actualite.com** (Outbrain FR/BE) «Picotements dans les pieds ou les mains ?…»: 5291904741 218 → 421 / 5.315; 5738184482 0 → 212; 2 cartões entraram no master (201 / 1.478 e 125 / 613) e 6 novos a 0.
+- **tadahitasurakeizoku.click** (Popin JP «全身麻痺！その手足のピリピリ…») 5626736028 230 / 3.379 e 5606960037 127 → 188.
+- **bacanomart.com** (CO) Mgid 5719582960 voltou com 388 / 3.780 (+1.750 desde 11/12); player volumando→escalando.
+- **norsila.site** (IT) 3 cartões novos a 0; **washbosswhale** 2 a 0; **neurotens.nl** 5752675100 12 / 25 e mais 2 a 0; **apotheken-ratgeber.de** e **getcloudone.de** 1 a 0 cada.
+- Excluídos: top-channel.tv (notícia), lavanguardia.com (notícia de microcirurgia do nervo), endokrino.com (tireoide), truevitalhub.com (zumbido) e infosalus.com (nervo vago).
 
-## Diff vs 14/12 (resumo)
-- Anúncios novos no nicho: 23; atualizados: 114; só no histórico: 1142.
-- Players novos: neurotens.nl (lancando 0).
-- Classes: yournaturalharmony.com lancando→escalando; artstampsea.beauty escalando→volumando; suavidahoje.com parado→volumando; neurobeurer.info lancando→parado; money-for-life.net lancando→parado; biccy-enviro-pease.site lancando→parado; blameclapsmaund.fun lancando→parado.
+## Diff vs 15/12 (resumo)
+- Anúncios novos no nicho: 18; atualizados: 113; só no histórico: 1166.
+- Players novos: nenhum.
+- Classes: bacanomart.com volumando→escalando; artstampsea.beauty volumando→escalando; beauty-ri.click volumando→escalando; dailycarepro.com escalando→volumando; norsila.site escalando→lancando; suavidahoje.com volumando→testando.
