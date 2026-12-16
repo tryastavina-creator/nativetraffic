@@ -1,0 +1,87 @@
+{
+  "data_coleta": "2026-12-15",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "wonderbanana.com",
+  "status": "escalando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "AdsKeeper"
+  ],
+  "n_anuncios": 3,
+  "n_headlines": 3,
+  "headlines": [
+    "¡Un cirujano revela: una solución rápida para la pérdida auditiva y el zumbido de oídos!",
+    "Recupera el 100% de tu audición en 7 días. Hazlo 3 veces al día",
+    "A los 78 años escucho perfectamente sin aparato auditivo: les voy a mostrar cómo lo hago"
+  ],
+  "max_gravity": 827,
+  "gravity_por_rede": {
+    "adskeeper": {
+      "network": "AdsKeeper",
+      "gravity": 827,
+      "ad_id": "5640846034",
+      "last_seen": "2026-12-14"
+    }
+  },
+  "first_seen": "2026-11-07",
+  "last_seen": "2026-12-14",
+  "movimentos": {
+    "escalando": [
+      "5640846034"
+    ],
+    "volumando": [
+      "5610497311"
+    ],
+    "parado": [
+      "5610497481"
+    ]
+  },
+  "dominios_ligados": [
+    "adskeeper.co.uk",
+    "basis-rases-wacky.rest",
+    "chudopolsko.info",
+    "grazianeidettagli.info",
+    "herelnd.com",
+    "livenfermstizzy.top",
+    "lphst.com"
+  ],
+  "funil": {},
+  "anuncios": [
+    {
+      "ad_id": "5640846034",
+      "network": "AdsKeeper",
+      "gravity": 827,
+      "headline": "¡Un cirujano revela: una solución rápida para la pérdida auditiva y el zumbido de oídos!",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-12-14",
+      "movimento": "escalando",
+      "angle_id": "HEAR-A6",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_afondoedomex_com_2026_11_14_20f3563c.webp"
+    },
+    {
+      "ad_id": "5610497311",
+      "network": "AdsKeeper",
+      "gravity": 148,
+      "headline": "Recupera el 100% de tu audición en 7 días. Hazlo 3 veces al día",
+      "first_seen": "2026-11-07",
+      "last_seen": "2026-12-14",
+      "movimento": "volumando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_afondoedomex_com_2026_11_07_07034028.webp"
+    },
+    {
+      "ad_id": "5610497481",
+      "network": "AdsKeeper",
+      "gravity": 69,
+      "headline": "A los 78 años escucho perfectamente sin aparato auditivo: les voy a mostrar cómo lo hago",
+      "first_seen": "2026-11-07",
+      "last_seen": "2026-12-09",
+      "movimento": "parado",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_afondoedomex_com_2026_11_07_908a1a14.webp"
+    }
+  ],
+  "diff_desde_ontem": "classe volumando→escalando; máx. gravidade 237→827; n anúncios agora 3."
+}
