@@ -1,0 +1,64 @@
+{
+  "data_coleta": "2026-12-15",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "neurotens.nl",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 2,
+  "n_headlines": 1,
+  "headlines": [
+    "Tintelende, pijnlijke voeten? Lees dit voordat je iets nieuws probeert"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5752311468",
+      "last_seen": "2026-12-14"
+    }
+  },
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "movimentos": {
+    "lancando": [
+      "5752311468",
+      "5753594162"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://neurotens.nl/ (HTTP 200, curl, 15/12): loja oficial em holandês «NeuroTens™ 2.0 – Voetmat met spierstimulatie (NMES) en TENS»: tapete para os pés com eletroestimulação (NMES + TENS, 6 programas, 15 níveis, sessões de 15 minutos, recarregável por USB-C). Preço de introdução «Vanaf € 99,90», até 66% de desconto com 2 ou 3 tapetes, frete grátis NL/BE, garantia de 90 dias, compra única sem assinatura; checkout no próprio domínio. Anúncios Taboola NL 5752311468 e 5753594162 «Tintelende, pijnlijke voeten? Lees dit voordat je iets nieuws probeert» (0, first_seen 14/12). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5752311468",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Tintelende, pijnlijke voeten? Lees dit voordat je iets nieuws probeert",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_sgxl_nl_2026_12_14_ffc2e1e8.jpg"
+    },
+    {
+      "ad_id": "5753594162",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Tintelende, pijnlijke voeten? Lees dit voordat je iets nieuws probeert",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_pnj_com_2026_12_14_e7e6046d.jpg"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-15."
+}
