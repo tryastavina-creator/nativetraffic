@@ -388,3 +388,15 @@
 - **Outlier buyhears.com** (Revcontent 5187552178, painel): 31074 / 3.352.780 (12/12) → 21968 / 3.365.642 (13/12) → 21650 / 3.386.975 (14/12). Queda parou e a strength acelerou (+21.333). Segue fora do master e do top 3 até o usuário responder.
 - Hora da entrega: o `date` da caixa mostrou UTC; usar `TZ=America/Sao_Paulo date +%H%M` para o HHMM.
 - Canal do agente: branch padrão ainda em 2c3382a (25/11), sem spy/ (pedidos, aprendizados, resultados, processados, conversa, revisão); spy-inbox sem spy/conversa. Nenhum pedido a responder.
+
+## Coleta (2026-12-15)
+- Date Range: **2026-11-15 a 2026-12-14** em todas as visões, Reset All antes de cada visão. Classes: parado = última vista ≤ 11/12; lançando = first_seen ≥ 08/12. Diff contra 14/12 (scripts _15, base _14; snapshots master/players_2026-12-14 criados a partir do estado pós-14/12). 64 landers lidos, nenhum em branco.
+- 15/12: hearing 14 visões, 206 linhas (110 únicos; E|tinnitus 11 cartões, 342–1079; E|hearing até 2266; C e F a 0); neuropathy 19 visões, 241 linhas (141 únicos; E|nerve 0 com slider máx. 172; D|nerve 9, D|numbness 9, E|numbness 8, E|tingling 5). O coletor de neuropathy gravou as linhas num arquivo (a resposta não cabia): copiar de /workspace/anstrex_neuropathy_<data>.txt para coleta_<data>/neuropathy_raw.txt.
+- **Filtro:** «tintelend/tintelen» (NL) entrou no NEURO_KEEP_RE (neurotens.nl «Tintelende, pijnlijke voeten?» tinha sido excluído). master/players restaurados do snapshot de 14/12 e analyze_15 rodado de novo.
+- **adskeeper.com** é host da rede, como adskeeper.co.uk: entrou em TRACKING_HOSTS e no guess_tipo; nunca player novo nem top 3.
+- **¼ e ½ de novo, strength congelada:** healthmatters24 Taboola SK 5654447131 1152 → 576 → 144; hearclear 5623007172 1021 → 511 → 256; adskeeper.co.uk 5535748504 1067 → 267.
+- Saltos de leitura única para rever amanhã: green-ri AdsKeeper RO 5063716658 377 → 2178 (+3.980); ecarrito.es AdsKeeper ES 5741227716 2266 / 7.300 e 5744733673 1430 / 3.920 (estreia). O salto de ontem de drugie-ucho (2159) se sustentou (1909, strength +1.660); o de naturacomfort Taboola (1500) recuou para 880.
+- Números congelados que voltaram a andar (ecarrito Mgid 650 / 1.300 → 850 / 3.150): o congelado de dois dias não era o fim do anúncio.
+- Funil novo (só leitura, curl): neurotens.nl (tapete NMES/TENS, € 99,90, 90 dias, checkout próprio). Nada foi enviado.
+- **Outlier buyhears.com** (Revcontent 5187552178, painel): 21968 / 3.365.642 (13/12) → 21650 / 3.386.975 (14/12) → 17563 / 3.400.452 (15/12). Nova queda; strength desacelerou (+13.477). Segue fora do master e do top 3 até o usuário responder.
+- Canal do agente: branch padrão ainda em 2c3382a (25/11), sem spy/ (pedidos, aprendizados, resultados, processados, conversa, revisão). Nenhum pedido a responder.
