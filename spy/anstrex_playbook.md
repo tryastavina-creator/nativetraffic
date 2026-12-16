@@ -400,3 +400,16 @@
 - Funil novo (só leitura, curl): neurotens.nl (tapete NMES/TENS, € 99,90, 90 dias, checkout próprio). Nada foi enviado.
 - **Outlier buyhears.com** (Revcontent 5187552178, painel): 21968 / 3.365.642 (13/12) → 21650 / 3.386.975 (14/12) → 17563 / 3.400.452 (15/12). Nova queda; strength desacelerou (+13.477). Segue fora do master e do top 3 até o usuário responder.
 - Canal do agente: branch padrão ainda em 2c3382a (25/11), sem spy/ (pedidos, aprendizados, resultados, processados, conversa, revisão). Nenhum pedido a responder.
+
+## Coleta (2026-12-16)
+- Date Range: **2026-11-16 a 2026-12-15** em todas as visões, Reset All antes de cada visão. Classes: parado = última vista ≤ 12/12; lançando = first_seen ≥ 09/12. Diff contra 15/12 (scripts _16, base _15; snapshots master/players_2026-12-15 criados a partir do estado pós-15/12). 50 de 51 landers lidos; o id em branco «17886» não é anúncio (o número de gravidade do outlier foi lido como id na lista de landers): ignorar.
+- 16/12: hearing 14 visões, 206 linhas (113 únicos; E|tinnitus 11 cartões, 343–1672; E|hearing 356–3465; máx. dos sliders 1672 e 3465; F|tinnitus até 50, F|hearing a 0); neuropathy 19 visões, 243 linhas (136 únicos; E|nerve 0 com slider máx. 231; D|nerve 8, D|numbness 12, E|numbness 6, E|tingling 7; F ≤ 38).
+- **Outlier sem arquivo próprio:** hoje a linha OUTLIER veio só dentro do hearing_raw.txt. Ela já não entra no raw (o parser só lê linhas A–G), mas foi copiada para coleta_2026-12-16/outlier_5187552178.txt para o convert registrar o id como excluído, como nos dias anteriores.
+- **Teto do slider:** drugie-ucho 5538344585 3465 e healthmatters24 5654444950 1672 são exatamente os máximos dos sliders de E|hearing e E|tinnitus. O máximo do slider é o maior cartão do intervalo, então a coincidência é esperada; mesmo assim, número igual ao teto conta como leitura única até repetir.
+- **Repetições:** o 2159 de drugie-ucho (14/12) ficou em 1909 e depois 1344 (strength +780): sustentou, recuando. O 1500 de naturacomfort Taboola (14/12) não repetiu (880 → 525). ecarrito AdsKeeper ES confirmou (2266 → 2108; 1430 → 1975). green-ri RO 2178 → 1379 (+580): não repetiu o patamar.
+- **½ e ¼ com strength congelada:** healthmatters24 Taboola SK 5654447131 144 → 72; serenatura24 Outbrain CZ 500 → 250 e 500 → 125 (strength 1.000). Números idênticos e congelados (ecarrito Mgid 850 / 3.150 e 534 / 3.720) não confirmam nada.
+- Hosts: riazor.org (futebol) excluído em hearing; lavanguardia.com (notícia) excluído em neuropathy.
+- Funil novo (só leitura, curl): nervopower.com (raiz 404). Nada foi enviado.
+- **Outlier buyhears.com** (Revcontent 5187552178, painel): 21650 / 3.386.975 (14/12) → 17563 / 3.400.452 (15/12) → 17886 / 3.418.662 (16/12, last_seen 16/12). Voltou a subir um pouco; strength +18.210. Segue fora do master e do top 3 até o usuário responder.
+- **Entrega de 15/12 incompleta:** só 14 de 72 arquivos tinham chegado ao spy-inbox (1 arquivo por commit). Os 58 restantes foram enviados em 16/12 em 15 lotes sequenciais («spy 2026-12-15 (complemento em 16/12)») e os 72 conferidos por SHA. Conferir sempre se o último lote chegou.
+- Canal do agente: branch claude/cool-cori-tak1yt ainda em 2c3382a (25/11), sem spy/. Nenhum pedido a responder.
