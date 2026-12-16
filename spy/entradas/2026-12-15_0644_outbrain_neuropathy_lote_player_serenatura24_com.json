@@ -1,0 +1,354 @@
+{
+  "data_coleta": "2026-12-15",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "serenatura24.com",
+  "status": "escalando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain",
+    "Taboola"
+  ],
+  "n_anuncios": 25,
+  "n_headlines": 4,
+  "headlines": [
+    "Máte v nohou pálení nebo elektrický pocit? Jak se můžete vypořádat s necitlivostí nohou?",
+    "Brnění, necitlivost v nohou a rukou? Užívejte to jednou denně",
+    "Stačí minuta každý večer a nepříjemné mravenčení nohou zmizí. Pouze za 49 Kč",
+    "Tento zvláštní lék dobývá Evropu. Neuropatie ustupuje. Za 49 Kč"
+  ],
+  "max_gravity": 500,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 500,
+      "ad_id": "5746720621",
+      "last_seen": "2026-12-13"
+    },
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 206,
+      "ad_id": "5657955395",
+      "last_seen": "2026-11-23"
+    }
+  },
+  "first_seen": "2026-11-18",
+  "last_seen": "2026-12-14",
+  "movimentos": {
+    "lancando": [
+      "5746720621",
+      "5747950452",
+      "5748695731",
+      "5746720692",
+      "5750182002",
+      "5739636012",
+      "5745468659",
+      "5742326319",
+      "5744729805",
+      "5738907406",
+      "5746957058",
+      "5737873253"
+    ],
+    "testando": [
+      "5689163881"
+    ],
+    "parado": [
+      "5738907695",
+      "5688602508",
+      "5688056155",
+      "5688232474",
+      "5688054843",
+      "5689587649",
+      "5688416203",
+      "5684693214",
+      "5657955395",
+      "5657955269",
+      "5660953161",
+      "5657776814"
+    ]
+  },
+  "dominios_ligados": [
+    "naturacomfort.com",
+    "yournaturalharmony.com"
+  ],
+  "funil": {},
+  "anuncios": [
+    {
+      "ad_id": "5746720621",
+      "network": "Outbrain",
+      "gravity": 500,
+      "headline": "Máte v nohou pálení nebo elektrický pocit? Jak se můžete vypořádat s necitlivostí nohou?",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_swp_de_2026_12_13_98a3c907.webp"
+    },
+    {
+      "ad_id": "5747950452",
+      "network": "Outbrain",
+      "gravity": 500,
+      "headline": "Máte v nohou pálení nebo elektrický pocit? Jak se můžete vypořádat s necitlivostí nohou?",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_osthessen-news_de_2026_12_13_c23bb278.webp"
+    },
+    {
+      "ad_id": "5748695731",
+      "network": "Outbrain",
+      "gravity": 500,
+      "headline": "Máte v nohou pálení nebo elektrický pocit? Jak se můžete vypořádat s necitlivostí nohou?",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_nenaghlive_ie_2026_12_13_d6a9820d.webp"
+    },
+    {
+      "ad_id": "5746720692",
+      "network": "Outbrain",
+      "gravity": 250,
+      "headline": "Máte v nohou pálení nebo elektrický pocit? Jak se můžete vypořádat s necitlivostí nohou?",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_swp_de_2026_12_13_34e12a85.webp"
+    },
+    {
+      "ad_id": "5750182002",
+      "network": "Outbrain",
+      "gravity": 250,
+      "headline": "Máte v nohou pálení nebo elektrický pocit? Jak se můžete vypořádat s necitlivostí nohou?",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_swp_de_2026_12_13_7a639c42.webp"
+    },
+    {
+      "ad_id": "5657955395",
+      "network": "Taboola",
+      "gravity": 206,
+      "headline": "Stačí minuta každý večer a nepříjemné mravenčení nohou zmizí. Pouze za 49 Kč",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-23",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_11_18_8ee86ffa.jpg"
+    },
+    {
+      "ad_id": "5739636012",
+      "network": "Outbrain",
+      "gravity": 168,
+      "headline": "Máte v nohou pálení nebo elektrický pocit? Jak se můžete vypořádat s necitlivostí nohou?",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-13",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pnp_de_2026_12_11_89c001e3.webp"
+    },
+    {
+      "ad_id": "5737873253",
+      "network": "Outbrain",
+      "gravity": 144,
+      "headline": "Máte v nohou pálení nebo elektrický pocit? Jak se můžete vypořádat s necitlivostí nohou?",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pnp_de_2026_12_10_012f81f6.webp"
+    },
+    {
+      "ad_id": "5657955269",
+      "network": "Taboola",
+      "gravity": 132,
+      "headline": "Stačí minuta každý večer a nepříjemné mravenčení nohou zmizí. Pouze za 49 Kč",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-22",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_11_18_f78b2801.jpg"
+    },
+    {
+      "ad_id": "5745468659",
+      "network": "Outbrain",
+      "gravity": 93,
+      "headline": "Máte v nohou pálení nebo elektrický pocit? Jak se můžete vypořádat s necitlivostí nohou?",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pnp_de_2026_12_12_101791be.webp"
+    },
+    {
+      "ad_id": "5688602508",
+      "network": "Taboola",
+      "gravity": 86,
+      "headline": "Brnění, necitlivost v nohou a rukou? Užívejte to jednou denně",
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-12-09",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_11_26_173fe8f6.png"
+    },
+    {
+      "ad_id": "5738907406",
+      "network": "Outbrain",
+      "gravity": 85,
+      "headline": "Máte v nohou pálení nebo elektrický pocit? Jak se můžete vypořádat s necitlivostí nohou?",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_osthessen-news_de_2026_12_10_1d42b731.webp"
+    },
+    {
+      "ad_id": "5742326319",
+      "network": "Outbrain",
+      "gravity": 69,
+      "headline": "Máte v nohou pálení nebo elektrický pocit? Jak se můžete vypořádat s necitlivostí nohou?",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pnp_de_2026_12_12_c180b6ba.webp"
+    },
+    {
+      "ad_id": "5738907695",
+      "network": "Outbrain",
+      "gravity": 69,
+      "headline": "Máte v nohou pálení nebo elektrický pocit? Jak se můžete vypořádat s necitlivostí nohou?",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_osthessen-news_de_2026_12_10_b700c71d.webp"
+    },
+    {
+      "ad_id": "5744729805",
+      "network": "Outbrain",
+      "gravity": 58,
+      "headline": "Máte v nohou pálení nebo elektrický pocit? Jak se můžete vypořádat s necitlivostí nohou?",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pnp_de_2026_12_12_c1538ecb.webp"
+    },
+    {
+      "ad_id": "5689163881",
+      "network": "Taboola",
+      "gravity": 40,
+      "headline": "Brnění, necitlivost v nohou a rukou? Užívejte to jednou denně",
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-12-14",
+      "movimento": "testando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_11_26_3134d812.png"
+    },
+    {
+      "ad_id": "5684693214",
+      "network": "Taboola",
+      "gravity": 38,
+      "headline": "Brnění, necitlivost v nohou a rukou? Užívejte to jednou denně",
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-12-01",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_11_25_c7f6dd58.png"
+    },
+    {
+      "ad_id": "5660953161",
+      "network": "Taboola",
+      "gravity": 35,
+      "headline": "Tento zvláštní lék dobývá Evropu. Neuropatie ustupuje. Za 49 Kč",
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-11-20",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_11_19_ce9db275.jpg"
+    },
+    {
+      "ad_id": "5688056155",
+      "network": "Taboola",
+      "gravity": 25,
+      "headline": "Brnění, necitlivost v nohou a rukou? Užívejte to jednou denně",
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_11_26_55c71e67.jpg"
+    },
+    {
+      "ad_id": "5688232474",
+      "network": "Taboola",
+      "gravity": 19,
+      "headline": "Brnění, necitlivost v nohou a rukou? Užívejte to jednou denně",
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_11_26_eefad60a.png"
+    },
+    {
+      "ad_id": "5688054843",
+      "network": "Taboola",
+      "gravity": 13,
+      "headline": "Brnění, necitlivost v nohou a rukou? Užívejte to jednou denně",
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_11_26_bec069ee.jpg"
+    },
+    {
+      "ad_id": "5689587649",
+      "network": "Taboola",
+      "gravity": 13,
+      "headline": "Brnění, necitlivost v nohou a rukou? Užívejte to jednou denně",
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_11_26_d7fa552b.png"
+    },
+    {
+      "ad_id": "5688416203",
+      "network": "Taboola",
+      "gravity": 7,
+      "headline": "Brnění, necitlivost v nohou a rukou? Užívejte to jednou denně",
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_11_26_dafe8301.jpg"
+    },
+    {
+      "ad_id": "5746957058",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Máte v nohou pálení nebo elektrický pocit? Jak se můžete vypořádat s necitlivostí nohou?",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pnp_de_2026_12_13_2b923961.webp"
+    },
+    {
+      "ad_id": "5657776814",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Stačí minuta každý večer a nepříjemné mravenčení nohou zmizí. Pouze za 49 Kč",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-18",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_onlyu_cz_2026_11_18_6a4d485c.jpg"
+    }
+  ],
+  "diff_desde_ontem": "máx. gravidade 287→500; n anúncios agora 25."
+}
