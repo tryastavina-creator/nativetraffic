@@ -1,0 +1,55 @@
+{
+  "data_coleta": "2026-12-17",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "dailysupfeet.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Neuropathy is not from Low Vitamin B. Meet the Real Enemy of Neuropathy (Stop Doing This)"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5759535259",
+      "last_seen": "2026-12-16"
+    }
+  },
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "movimentos": {
+    "lancando": [
+      "5759535259"
+    ]
+  },
+  "dominios_ligados": [
+    "agewelljournal.com",
+    "wellnesshome.blog"
+  ],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://dailysupfeet.com/ (HTTP 200, curl, 17/12): advertorial em inglês «The Red Light Therapy Scam That Nearly Made Me Give Up on Relief…» para o Nouvera™ NeuroSoothe, chinelo de luz vermelha (660 e 850 nm) contra dor de neuropatia nos pés. Preço citado US$ 138 (pagamento único), «80% OFF», garantia de 90 dias; os botões levam a /preclick no mesmo domínio (não seguido). Anúncio Taboola US 5759535259 «Neuropathy is not from Low Vitamin B. Meet the Real Enemy of Neuropathy…» (0, first_seen 16/12), a mesma headline da bacanomart CO em espanhol. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5759535259",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Neuropathy is not from Low Vitamin B. Meet the Real Enemy of Neuropathy (Stop Doing This)",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "movimento": "lancando",
+      "angle_id": "NEURO-A10",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_indiatimes_com_2026_12_16_903f6647.png"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-17."
+}

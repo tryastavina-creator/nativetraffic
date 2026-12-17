@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-17",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "programamundosaude.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Neuropatia: Dor e formigamento causados por um alimento que milhões consomem todo dia"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5759528246",
+      "last_seen": "2026-12-16"
+    }
+  },
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "movimentos": {
+    "lancando": [
+      "5759528246"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "vazio",
+    "resumo": "https://programamundosaude.com/ (HTTP 200, curl, 17/12): WordPress recém-instalado («Hello world!», pt-BR), sem oferta na raiz. Anúncio Taboola MX 5759528246 «Neuropatia: Dor e formigamento causados por um alimento que milhões consomem todos os dias» (0, first_seen 16/12). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5759528246",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Neuropatia: Dor e formigamento causados por um alimento que milhões consomem todo dia",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "movimento": "lancando",
+      "angle_id": "NEURO-A6",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_elfinanciero_com_mx_2026_12_16_09a1c72e.png"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-17."
+}
