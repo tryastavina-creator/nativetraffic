@@ -1,0 +1,167 @@
+{
+  "data_coleta": "2026-12-17",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "medi-komfort.de",
+  "status": "escalando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 10,
+  "n_headlines": 4,
+  "headlines": [
+    "Neuropathie & kalte Füße: Dieser Winterschuh gilt als Durchbruch!",
+    "Endlich warme Füße - trotz Neuropathie!",
+    "Neuropathie im Winter: Ein Schuh überrascht alle Experten!",
+    "Ständig taube Füße? Nervenschädigung bei Diabetes gezielt lindern!"
+  ],
+  "max_gravity": 185,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 185,
+      "ad_id": "5735722053",
+      "last_seen": "2026-12-15"
+    }
+  },
+  "first_seen": "2026-11-16",
+  "last_seen": "2026-12-15",
+  "movimentos": {
+    "lancando": [
+      "5735722053"
+    ],
+    "parado": [
+      "5735727175",
+      "5725826901",
+      "5719369135",
+      "5708106234",
+      "5708106306",
+      "5708106373",
+      "5714641761",
+      "5685599085",
+      "5649694696"
+    ]
+  },
+  "dominios_ligados": [
+    "gadgetswatcher.com",
+    "liyng.com",
+    "oekomarkt.co",
+    "wexiy.com"
+  ],
+  "funil": {},
+  "anuncios": [
+    {
+      "ad_id": "5735722053",
+      "network": "Outbrain",
+      "gravity": 185,
+      "headline": "Neuropathie & kalte Füße: Dieser Winterschuh gilt als Durchbruch!",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-15",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_oe24_at_2026_12_10_e0f323d4.jpg"
+    },
+    {
+      "ad_id": "5649694696",
+      "network": "Outbrain",
+      "gravity": 90,
+      "headline": "Ständig taube Füße? Nervenschädigung bei Diabetes gezielt lindern!",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-11-16",
+      "movimento": "parado",
+      "angle_id": "NEURO-A5",
+      "thumbnail_url": ""
+    },
+    {
+      "ad_id": "5714641761",
+      "network": "Outbrain",
+      "gravity": 75,
+      "headline": "Neuropathie im Winter: Ein Schuh überrascht alle Experten!",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_tagesspiegel_de_2026_12_03_b6b207b7.jpg"
+    },
+    {
+      "ad_id": "5725826901",
+      "network": "Outbrain",
+      "gravity": 32,
+      "headline": "Neuropathie im Winter: Ein Schuh überrascht alle Experten!",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_tagesspiegel_de_2026_12_07_8ae827da.png"
+    },
+    {
+      "ad_id": "5685599085",
+      "network": "Outbrain",
+      "gravity": 4,
+      "headline": "Ständig taube Füße? Nervenschädigung bei Diabetes gezielt lindern!",
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-11-25",
+      "movimento": "parado",
+      "angle_id": "NEURO-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_glasgowtimes_co_uk_2026_11_25_87bb6cab.webp"
+    },
+    {
+      "ad_id": "5719369135",
+      "network": "Outbrain",
+      "gravity": 3,
+      "headline": "Neuropathie & kalte Füße: Dieser Winterschuh gilt als Durchbruch!",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_rosenheim24_de_2026_12_05_4e337673.webp"
+    },
+    {
+      "ad_id": "5708106234",
+      "network": "Outbrain",
+      "gravity": 2,
+      "headline": "Neuropathie im Winter: Ein Schuh überrascht alle Experten!",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_dailyecho_co_uk_2026_12_02_3d75417e.webp"
+    },
+    {
+      "ad_id": "5708106306",
+      "network": "Outbrain",
+      "gravity": 1,
+      "headline": "Neuropathie im Winter: Ein Schuh überrascht alle Experten!",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_dailyecho_co_uk_2026_12_02_b1fa36ce.webp"
+    },
+    {
+      "ad_id": "5708106373",
+      "network": "Outbrain",
+      "gravity": 1,
+      "headline": "Neuropathie im Winter: Ein Schuh überrascht alle Experten!",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_dailyecho_co_uk_2026_12_02_a3642247.webp"
+    },
+    {
+      "ad_id": "5735727175",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Endlich warme Füße - trotz Neuropathie!",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_oe24_at_2026_12_10_c6a913db.png"
+    }
+  ],
+  "diff_desde_ontem": "classe parado→escalando; máx. gravidade 90→185; n anúncios agora 10."
+}
