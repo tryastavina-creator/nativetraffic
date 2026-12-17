@@ -1,0 +1,117 @@
+{
+  "data_coleta": "2026-12-17",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "centros-auditivos.es",
+  "status": "volumando",
+  "tipo_player": "marca_varejo",
+  "tipo_nota": "Centros Auditivos",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 6,
+  "n_headlines": 5,
+  "headlines": [
+    "Sin rodeos: esto es lo que realmente te cuesta un audífono en Madrid",
+    "Los ancianos en Madrid tienen derecho a audífonos invisibles este mes",
+    "Sin rodeos: esto es lo que realmente te cuesta un audífono en Barcelona",
+    "No compre audífonos, pruebe esto primero (es excelente)",
+    "El truco para mejorar la audición que está causando furor en España"
+  ],
+  "max_gravity": 288,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 288,
+      "ad_id": "5706158181",
+      "last_seen": "2026-12-16"
+    }
+  },
+  "first_seen": "2026-07-06",
+  "last_seen": "2026-12-16",
+  "movimentos": {
+    "volumando": [
+      "5706158181"
+    ],
+    "lancando": [
+      "5752729477"
+    ],
+    "parado": [
+      "5707429882",
+      "5089980288",
+      "5380959170",
+      "5638396268"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {},
+  "anuncios": [
+    {
+      "ad_id": "5706158181",
+      "network": "Taboola",
+      "gravity": 288,
+      "headline": "Sin rodeos: esto es lo que realmente te cuesta un audífono en Madrid",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-16",
+      "movimento": "volumando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_ilgiornale_it_2026_12_01_abcffc73.png"
+    },
+    {
+      "ad_id": "5638396268",
+      "network": "Taboola",
+      "gravity": 190,
+      "headline": "El truco para mejorar la audición que está causando furor en España",
+      "first_seen": "2026-11-13",
+      "last_seen": "2026-11-20",
+      "movimento": "parado",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_europapress_es_2026_11_13_40c95729.png"
+    },
+    {
+      "ad_id": "5089980288",
+      "network": "Taboola",
+      "gravity": 181,
+      "headline": "No compre audífonos, pruebe esto primero (es excelente)",
+      "first_seen": "2026-07-06",
+      "last_seen": "2026-11-27",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_palmbeachpost_com_2026_07_06_5ed9f0ac.png"
+    },
+    {
+      "ad_id": "5752729477",
+      "network": "Taboola",
+      "gravity": 170,
+      "headline": "Los ancianos en Madrid tienen derecho a audífonos invisibles este mes",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_espn_com_2026_12_14_1da34402.png"
+    },
+    {
+      "ad_id": "5380959170",
+      "network": "Taboola",
+      "gravity": 1,
+      "headline": "El truco para mejorar la audición que está causando furor en España",
+      "first_seen": "2026-09-14",
+      "last_seen": "2026-11-02",
+      "movimento": "parado",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_espn_com_2026_09_14_6ab83a91.png"
+    },
+    {
+      "ad_id": "5707429882",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Sin rodeos: esto es lo que realmente te cuesta un audífono en Barcelona",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_cumhuriyet_com_tr_2026_12_01_4349e9d8.png"
+    }
+  ],
+  "diff_desde_ontem": "classe parado→volumando; máx. gravidade 190→288; n anúncios agora 6."
+}

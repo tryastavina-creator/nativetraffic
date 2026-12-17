@@ -1,0 +1,144 @@
+{
+  "data_coleta": "2026-12-17",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "audionovabrasil.com.br",
+  "status": "escalando",
+  "tipo_player": "marca_varejo",
+  "tipo_nota": "AudioNova (Sonova)",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 8,
+  "n_headlines": 6,
+  "headlines": [
+    "Buscamos 100 pessoas para testar grátis por 7 dias o menor aparelho auditivo do mundo",
+    "Aparelho auditivo suíço chega no Brasil com vagas para teste grátis por 7 dias!",
+    "3 Sinais de que Você Precisa de uma Avaliação Auditiva Gratuita.",
+    "A maioria das pessoas não conhece esses mitos sobre aparelhos auditivos",
+    "Como testar por 7 dias este aparelho auditivo à prova d'água [Descubra]",
+    "Brasileiros acima dos 50 voltaram a ouvir com este aparelho minúsculo"
+  ],
+  "max_gravity": 1208,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 1208,
+      "ad_id": "5059054838",
+      "last_seen": "2026-12-16"
+    }
+  },
+  "first_seen": "2025-10-06",
+  "last_seen": "2026-12-16",
+  "movimentos": {
+    "escalando": [
+      "5059054838",
+      "4984876651"
+    ],
+    "volumando": [
+      "5087593914",
+      "4992090149"
+    ],
+    "parado": [
+      "3873669696",
+      "5730586202",
+      "4904346531"
+    ],
+    "lancando": [
+      "5760654556"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {},
+  "anuncios": [
+    {
+      "ad_id": "5059054838",
+      "network": "Taboola",
+      "gravity": 1208,
+      "headline": "Buscamos 100 pessoas para testar grátis por 7 dias o menor aparelho auditivo do mundo",
+      "first_seen": "2026-06-29",
+      "last_seen": "2026-12-16",
+      "movimento": "escalando",
+      "angle_id": "HEAR-A16",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_eluniversal_com_mx_2026_06_29_bf357eea.png"
+    },
+    {
+      "ad_id": "4984876651",
+      "network": "Taboola",
+      "gravity": 876,
+      "headline": "Aparelho auditivo suíço chega no Brasil com vagas para teste grátis por 7 dias!",
+      "first_seen": "2026-06-09",
+      "last_seen": "2026-12-15",
+      "movimento": "escalando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_macworld_com_2026_06_09_13c1879d.png"
+    },
+    {
+      "ad_id": "5730586202",
+      "network": "Taboola",
+      "gravity": 415,
+      "headline": "Como testar por 7 dias este aparelho auditivo à prova d'água [Descubra]",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_xataka_com_mx_2026_12_08_159d3b91.jpg"
+    },
+    {
+      "ad_id": "5087593914",
+      "network": "Taboola",
+      "gravity": 221,
+      "headline": "Aparelho auditivo suíço chega no Brasil com vagas para teste grátis por 7 dias!",
+      "first_seen": "2026-07-06",
+      "last_seen": "2026-12-16",
+      "movimento": "volumando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_globo_com_2026_07_06_77f99205.png"
+    },
+    {
+      "ad_id": "4992090149",
+      "network": "Taboola",
+      "gravity": 130,
+      "headline": "Buscamos 100 pessoas para testar grátis por 7 dias o menor aparelho auditivo do mundo",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-12-15",
+      "movimento": "volumando",
+      "angle_id": "HEAR-A16",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_r7_com_2026_06_11_660e06c9.png"
+    },
+    {
+      "ad_id": "4904346531",
+      "network": "Taboola",
+      "gravity": 71,
+      "headline": "Brasileiros acima dos 50 voltaram a ouvir com este aparelho minúsculo",
+      "first_seen": "2026-05-23",
+      "last_seen": "2026-12-09",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_businessinsider_com_2026_05_23_2ba9e398.jpg"
+    },
+    {
+      "ad_id": "3873669696",
+      "network": "Taboola",
+      "gravity": 1,
+      "headline": "3 Sinais de que Você Precisa de uma Avaliação Auditiva Gratuita.",
+      "first_seen": "2025-10-06",
+      "last_seen": "2026-12-11",
+      "movimento": "parado",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_com_r7_com_2025_10_06_b875d987.jpg"
+    },
+    {
+      "ad_id": "5760654556",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "A maioria das pessoas não conhece esses mitos sobre aparelhos auditivos",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_globo_com_2026_12_16_f1be2172.png"
+    }
+  ],
+  "diff_desde_ontem": "máx. gravidade 1587→1208; n anúncios agora 8."
+}
