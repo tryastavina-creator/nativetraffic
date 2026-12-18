@@ -1,0 +1,84 @@
+{
+  "data_coleta": "2026-12-18",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "neurobeurer.info",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 3,
+  "n_headlines": 2,
+  "headlines": [
+    "Menschen, die unter Neuropathie leiden – lesen Sie dies!",
+    "Wenn Sie mit Neuropathie zu kämpfen haben, lesen Sie dies."
+  ],
+  "max_gravity": 287,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 287,
+      "ad_id": "5739618734",
+      "last_seen": "2026-12-11"
+    }
+  },
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-17",
+  "movimentos": {
+    "lancando": [
+      "5763725281"
+    ],
+    "parado": [
+      "5739618734",
+      "5737892870"
+    ]
+  },
+  "dominios_ligados": [
+    "massneurode.info",
+    "neurotavaplus.info",
+    "norsila.site",
+    "solereview.org"
+  ],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://neurobeurer.info/ (HTTP 200, curl, 18/12): «Ratgeber» em alemão (CH) sobre neuropatia com links de afiliado para Digitec: massageador Beurer FM 42 (pés e panturrilha, 3 níveis, calor, 15 minutos, garantia de 3 anos); preço não aparece na raiz. Cartão novo Outbrain CH 5763725281 a 0 (17/12), mesma headline de neurotavaplus. Já estava no master (5739618734, 287, 11/12). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5739618734",
+      "network": "Outbrain",
+      "gravity": 287,
+      "headline": "Menschen, die unter Neuropathie leiden – lesen Sie dies!",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_yourlocalguardian_co_uk_2026_12_11_0f42229e.webp"
+    },
+    {
+      "ad_id": "5763725281",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Menschen, die unter Neuropathie leiden – lesen Sie dies!",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_dailyecho_co_uk_2026_12_17_7e581062.webp"
+    },
+    {
+      "ad_id": "5737892870",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Wenn Sie mit Neuropathie zu kämpfen haben, lesen Sie dies.",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_theboltonnews_co_uk_2026_12_10_ad66f1bf.webp"
+    }
+  ],
+  "diff_desde_ontem": "classe parado→lancando; n anúncios agora 3."
+}

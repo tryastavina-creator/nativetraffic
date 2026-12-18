@@ -1,0 +1,142 @@
+{
+  "data_coleta": "2026-12-18",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "neuro-socken-de.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 8,
+  "n_headlines": 3,
+  "headlines": [
+    "Durchbruch bei Neuropatie: Ärzte finden die wahre Ursache",
+    "Rentner jubeln: So gut sind diese Socken gegen Neuropathie-Schmerzen wirklich",
+    "Nervenschmerzen liegen nicht an Vitamin-Mangel - hier der echte Grund"
+  ],
+  "max_gravity": 50,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 50,
+      "ad_id": "5760066530",
+      "last_seen": "2026-12-17"
+    }
+  },
+  "first_seen": "2026-11-16",
+  "last_seen": "2026-12-17",
+  "movimentos": {
+    "lancando": [
+      "5760066530"
+    ],
+    "parado": [
+      "5706715936",
+      "5709097431",
+      "5710411712",
+      "5705448465",
+      "5654960329",
+      "5649520110",
+      "5653329006"
+    ]
+  },
+  "dominios_ligados": [
+    "medizinrundschau.com"
+  ],
+  "funil": {
+    "status": "estacionado",
+    "resumo": "https://neuro-socken-de.com/ (HTTP 404, curl, 18/12): página «Parked Domain … waiting to be connected to Funnelish». Oferta não legível hoje. Cartão novo Outbrain DE 5760066530 «Durchbruch bei Neuropatie: Ärzte finden die wahre Ursache» 50 / 100; o domínio já estava no master com essa headline (01–03/12). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5760066530",
+      "network": "Outbrain",
+      "gravity": 50,
+      "headline": "Durchbruch bei Neuropatie: Ärzte finden die wahre Ursache",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_lr-online_de_2026_12_16_be4bfb1e.webp"
+    },
+    {
+      "ad_id": "5649520110",
+      "network": "Outbrain",
+      "gravity": 45,
+      "headline": "Nervenschmerzen liegen nicht an Vitamin-Mangel - hier der echte Grund",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-11-16",
+      "movimento": "parado",
+      "angle_id": "NEURO-A10",
+      "thumbnail_url": ""
+    },
+    {
+      "ad_id": "5705448465",
+      "network": "Outbrain",
+      "gravity": 18,
+      "headline": "Durchbruch bei Neuropatie: Ärzte finden die wahre Ursache",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_swp_de_2026_12_01_b5c28b65.webp"
+    },
+    {
+      "ad_id": "5654960329",
+      "network": "Outbrain",
+      "gravity": 15,
+      "headline": "Rentner jubeln: So gut sind diese Socken gegen Neuropathie-Schmerzen wirklich",
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-11-17",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_fr_de_2026_11_17_90ce77c6.webp"
+    },
+    {
+      "ad_id": "5706715936",
+      "network": "Outbrain",
+      "gravity": 4,
+      "headline": "Durchbruch bei Neuropatie: Ärzte finden die wahre Ursache",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_bild_de_2026_12_01_59bd17cb.webp"
+    },
+    {
+      "ad_id": "5709097431",
+      "network": "Outbrain",
+      "gravity": 2,
+      "headline": "Durchbruch bei Neuropatie: Ärzte finden die wahre Ursache",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_merkur_de_2026_12_02_83f0a624.webp"
+    },
+    {
+      "ad_id": "5710411712",
+      "network": "Outbrain",
+      "gravity": 2,
+      "headline": "Durchbruch bei Neuropatie: Ärzte finden die wahre Ursache",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_lr-online_de_2026_12_02_e643a4dc.webp"
+    },
+    {
+      "ad_id": "5653329006",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Rentner jubeln: So gut sind diese Socken gegen Neuropathie-Schmerzen wirklich",
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-11-17",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_hna_de_2026_11_17_9884fade.webp"
+    }
+  ],
+  "diff_desde_ontem": "classe parado→lancando; máx. gravidade 45→50; n anúncios agora 8."
+}
