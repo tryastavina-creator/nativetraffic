@@ -1,0 +1,66 @@
+{
+  "data_coleta": "2026-12-18",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "portalg5.com.br",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 2,
+  "n_headlines": 1,
+  "headlines": [
+    "Pare a neuropatia: descubra como"
+  ],
+  "max_gravity": 40,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 40,
+      "ad_id": "5760405941",
+      "last_seen": "2026-12-16"
+    }
+  },
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-16",
+  "movimentos": {
+    "lancando": [
+      "5760405941"
+    ],
+    "parado": [
+      "5722194264"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "parcial",
+    "resumo": "https://portalg5.com.br/ (HTTP 200, curl, 18/12): portal «Portal G5 – Informação em um clique!»; a raiz mostra um advertorial de barbeador elétrico (Men's Vanity), não a página do anúncio. Cartão novo Taboola MX 5760405941 «Pare a neuropatia: descubra como» 40 / 80; o domínio já estava no master com a mesma headline (5722194264, Taboola BR, 06/12). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5760405941",
+      "network": "Taboola",
+      "gravity": 40,
+      "headline": "Pare a neuropatia: descubra como",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_oem_com_mx_2026_12_16_e69441f8.jpg"
+    },
+    {
+      "ad_id": "5722194264",
+      "network": "Taboola",
+      "gravity": 4,
+      "headline": "Pare a neuropatia: descubra como",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_greenvilleonline_com_2026_12_06_e1e77cfa.jpg"
+    }
+  ],
+  "diff_desde_ontem": "classe parado→lancando; máx. gravidade 4→40; n anúncios agora 2."
+}
