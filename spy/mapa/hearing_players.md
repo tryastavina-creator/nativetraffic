@@ -1,49 +1,45 @@
 # Mapa de players — hearing
 
-Mapa de 17/12/2026 (America/Sao_Paulo), comparado com 16/12 (última entrega). Date Range 2026-11-17 a 2026-12-16. hearing_raw: 14 visões, 207 linhas (E|tinnitus 12 cartões, 309–1658; E|hearing 375–4222). Máximos dos filtros: tinnitus 1658, hearing 4222, G|tinnitus 919; F máx. 45. A leitura do outlier buyhears.com 5187552178 ficou só no outlier_5187552178.txt (painel). Únicos: 117; 1 excluído (capital.fr, «Appels silencieux…», golpe de chamada muda, fora do nicho). Master 1583 (29 novos, 87 atualizados, 1467 só histórico); 121 players (15 escalando, 9 volumando, 10 lançando, 87 parado). 1 player novo: visionaryecho.com (Taboola TR, 0). Movimentos de classe: centros-auditivos.es parado→volumando; toprisparmio.com lançando→volumando; kalmeda.de, purcuff.org e gesund-vital-ratgeber.org foram a lançando; deutscher-gesundheits-fachkreis.de parado→lançando; dampwad.site e hoergeratezentren.at foram a parado. pgsrc.com, lphst.com, adskeeper.co.uk e naturmedizin-news.de são hosts de rastreio, nunca player novo nem top 3. 56 de 56 landers lidos e conferidos com ids_landers.txt (mesmos ids, mesma ordem) e com a headline de cada anúncio; nenhum ficou em branco. Nenhum domínio próprio configurado.
+Mapa de 18/12/2026 (America/Sao_Paulo), comparado com 17/12 (última entrega). Date Range 2026-11-18 a 2026-12-17. hearing_raw: 14 visões, 203 linhas (E|tinnitus 8 cartões, 308–2694; E|hearing 302–3959; F máx. 50). Máximos dos filtros: tinnitus 2694, hearing 3959. A leitura do outlier buyhears.com 5187552178 ficou só no outlier_5187552178.txt (painel). Únicos: 107; 0 excluídos. Master 1612 (29 novos, 78 atualizados, 1505 só histórico); 121 players (17 escalando, 5 volumando, 7 lançando, 92 parado). Nenhum player novo. Movimentos de classe: centros-auditivos.es e pgsrc.com (host) volumando→escalando; gesund-vital-ratgeber.org lançando→volumando; dailylifeinsider.com, audionovaitalia.it e eidikosvarikoias.gr volumando→parado; purcuff.org e nomads-notebook.com lançando→parado. pgsrc.com, lphst.com, adskeeper.co.uk e naturmedizin-news.de são hosts de rastreio, nunca player novo nem top 3. 53 de 53 landers lidos e conferidos com ids_landers.txt (mesmos ids, mesma ordem) e com a headline de cada anúncio; nenhum ficou em branco. Nenhum domínio próprio configurado.
 
 | Domínio | Tipo | Status | Anúncios | Redes | Max gravidade (rede) | Última vista | Nota / diff |
 |---------|------|--------|----------|-------|----------------------|--------------|-------------|
-| drugie-ucho.pl | marca_varejo | escalando | 6 | Taboola | Taboola 4222 | 2026-12-16 | máx. 3465→4222; Drugie Ucho (aparelhos suíços / teste) |
-| testeauditivo24.pt | lead_gen | escalando | 32 | Taboola, Outbrain | Taboola 2082, Outbrain 705 | 2026-12-16 | máx. 1000→2082; Teste auditivo PT (lead-gen de aparelho invisível); gravidade Outbrain 1410 a confirmar — possível artefato |
-| healthmatters24.com | oferta_resposta_direta | escalando | 95 | Taboola, Outbrain, Mgid, AdsKeeper | Taboola 1658, Outbrain 2075, Mgid 435, AdsKeeper 340 | 2026-12-16 |  |
-| ecarrito.es | oferta_resposta_direta | escalando | 16 | AdsKeeper, Mgid | AdsKeeper 1975, Mgid 534 | 2026-12-15 | máx. 2108→1975 |
-| naturegrove24.com | oferta_resposta_direta | escalando | 56 | Taboola, Mgid, AdsKeeper, Outbrain | Taboola 1518, Mgid 261, Outbrain 775, AdsKeeper 0 | 2026-12-16 | máx. 2204→1518 |
-| audionovabrasil.com.br | marca_varejo | escalando | 8 | Taboola | Taboola 1208 | 2026-12-16 | máx. 1587→1208; AudioNova (Sonova) |
-| geers.pl | marca_varejo | escalando | 27 | Taboola, Mgid | Taboola 1167, Mgid 300 | 2026-12-16 | GEERS / Dobry Słuch (Sonova) |
-| seravia.info | oferta_resposta_direta | escalando | 4 | Taboola | Taboola 919 | 2026-12-16 | máx. 734→919 |
-| gaes.es | marca_varejo | escalando | 9 | Outbrain | Outbrain 832 | 2026-12-15 | GAES (Amplifon) |
-| bonne-audition.fr | lead_gen_marca | escalando | 94 | Outbrain, Taboola | Outbrain 702, Taboola 245 | 2026-12-16 | Landing da Audibene para o Signia Silk IX |
-| lphst.com | oferta_resposta_direta | escalando | 74 | AdsKeeper, Mgid | AdsKeeper 600, Mgid 373 | 2026-12-16 |  |
-| trendy-info.jp | oferta_resposta_direta | escalando | 12 | Popin | Popin 593 | 2026-12-16 | máx. 654→593 |
-| lds.xyz | oferta_resposta_direta | escalando | 3 | Taboola | Taboola 540 | 2026-12-16 | máx. 814→540 |
+| naturegrove24.com | oferta_resposta_direta | escalando | 56 | Taboola, Mgid, AdsKeeper, Outbrain | Taboola 3959, Mgid 200, Outbrain 775, AdsKeeper 0 | 2026-12-17 | máx. 1518→3959 |
+| drugie-ucho.pl | marca_varejo | escalando | 7 | Taboola | Taboola 3946 | 2026-12-17 | máx. 4222→3946; Drugie Ucho (aparelhos suíços / teste) |
+| gaes.es | marca_varejo | escalando | 9 | Outbrain | Outbrain 3266 | 2026-12-17 | máx. 832→3266; GAES (Amplifon) |
+| healthmatters24.com | oferta_resposta_direta | escalando | 98 | Taboola, Outbrain, Mgid, AdsKeeper | Taboola 2694, Outbrain 2075, Mgid 325, AdsKeeper 340 | 2026-12-17 | máx. 2075→2694 |
+| ecarrito.es | oferta_resposta_direta | escalando | 16 | AdsKeeper, Mgid | AdsKeeper 1975, Mgid 534 | 2026-12-15 |  |
+| testeauditivo24.pt | lead_gen | escalando | 32 | Taboola, Outbrain | Taboola 1605, Outbrain 705 | 2026-12-17 | máx. 2082→1605; Teste auditivo PT (lead-gen de aparelho invisível); gravidade Outbrain 1410 a confirmar — possível artefato |
+| audionovabrasil.com.br | marca_varejo | escalando | 8 | Taboola | Taboola 1208 | 2026-12-16 | AudioNova (Sonova) |
+| geers.pl | marca_varejo | escalando | 27 | Taboola, Mgid | Taboola 1167, Mgid 300 | 2026-12-17 | GEERS / Dobry Słuch (Sonova) |
+| seravia.info | oferta_resposta_direta | escalando | 4 | Taboola | Taboola 852 | 2026-12-17 | máx. 919→852 |
+| bonne-audition.fr | lead_gen_marca | escalando | 95 | Taboola, Outbrain | Taboola 368, Outbrain 702 | 2026-12-17 | Landing da Audibene para o Signia Silk IX |
+| lds.xyz | oferta_resposta_direta | escalando | 3 | Taboola | Taboola 540 | 2026-12-16 |  |
+| lphst.com | oferta_resposta_direta | escalando | 76 | AdsKeeper, Mgid | AdsKeeper 525, Mgid 373 | 2026-12-17 | máx. 600→525 |
 | wonderbanana.com | oferta_resposta_direta | escalando | 3 | AdsKeeper | AdsKeeper 491 | 2026-12-15 |  |
-| herelnd.com | oferta_resposta_direta | escalando | 77 | AdsKeeper, Mgid | AdsKeeper 317, Mgid 276 | 2026-12-16 | máx. 356→317 |
-| audibene.de | marca_varejo | volumando | 101 | AdsKeeper, Outbrain, Taboola, Mgid | AdsKeeper 545, Outbrain 600, Taboola 157, Mgid 316 | 2026-12-16 | Audibene |
-| hearclear.com | lead_gen | volumando | 7 | Taboola | Taboola 452 | 2026-12-15 | Marketing VF / MVF Global — agenda consulta com especialista |
-| dailylifeinsider.com | oferta_resposta_direta | volumando | 194 | Taboola, Outbrain | Taboola 167, Outbrain 405 | 2026-12-14 |  |
-| pgsrc.com | oferta_resposta_direta | volumando | 120 | Mgid, AdsKeeper | Mgid 297, AdsKeeper 217 | 2026-12-16 |  |
-| centros-auditivos.es | marca_varejo | volumando | 6 | Taboola | Taboola 288 | 2026-12-16 | classe parado→volumando; máx. 190→288; Centros Auditivos |
-| toprisparmio.com | lead_gen | volumando | 31 | Taboola, Outbrain, AdsKeeper, Google, Mgid | Taboola 222, Outbrain 270, AdsKeeper 240, Google 0, Mgid 0 | 2026-12-16 | classe lancando→volumando; Comparador / lead-gen IT de aparelhos (risparmio) |
-| audionovaitalia.it | marca_varejo | volumando | 3 | Taboola | Taboola 266 | 2026-12-14 | AudioNova Itália (grupo Sonova) |
-| eidikosvarikoias.gr | oferta_resposta_direta | volumando | 3 | Taboola | Taboola 179 | 2026-12-14 |  |
-| wellnessgaze.com | oferta_resposta_direta | volumando | 47 | Revcontent, NewsMax, iMobiTrax | Revcontent 139, NewsMax 106 | 2026-12-16 | máx. 163→139 |
-| kalmeda.de | marca_dtc | lancando | 122 | Outbrain, Taboola | Outbrain 250, Taboola 0 | 2026-12-16 | classe escalando→lancando; App Kalmeda (terapia de zumbido) |
-| purcuff.org | oferta_resposta_direta | lancando | 9 | Outbrain | Outbrain 225 | 2026-12-14 | classe escalando→lancando |
-| gesund-vital-ratgeber.org | oferta_resposta_direta | lancando | 24 | Outbrain | Outbrain 188 | 2026-12-15 | classe volumando→lancando |
-| deutscher-gesundheits-fachkreis.de | oferta_resposta_direta | lancando | 10 | Outbrain | Outbrain 135 | 2026-12-16 | classe parado→lancando |
+| centros-auditivos.es | marca_varejo | escalando | 7 | Taboola | Taboola 488 | 2026-12-17 | classe volumando→escalando; máx. 288→488; Centros Auditivos |
+| trendy-info.jp | oferta_resposta_direta | escalando | 12 | Popin | Popin 375 | 2026-12-16 | máx. 593→375 |
+| herelnd.com | oferta_resposta_direta | escalando | 77 | Mgid, AdsKeeper | Mgid 276, AdsKeeper 317 | 2026-12-17 |  |
+| pgsrc.com | oferta_resposta_direta | escalando | 127 | Mgid, AdsKeeper | Mgid 308, AdsKeeper 238 | 2026-12-17 | classe volumando→escalando; máx. 297→308 |
+| audibene.de | marca_varejo | volumando | 109 | AdsKeeper, Outbrain, Taboola, Mgid | AdsKeeper 545, Outbrain 600, Taboola 157, Mgid 316 | 2026-12-17 | Audibene |
+| hearclear.com | lead_gen | volumando | 7 | Taboola | Taboola 452 | 2026-12-17 | Marketing VF / MVF Global — agenda consulta com especialista |
+| toprisparmio.com | lead_gen | volumando | 35 | Taboola, Outbrain, AdsKeeper, Google, Mgid | Taboola 224, Outbrain 270, AdsKeeper 240, Google 0, Mgid 0 | 2026-12-17 | Comparador / lead-gen IT de aparelhos (risparmio) |
+| gesund-vital-ratgeber.org | oferta_resposta_direta | volumando | 26 | Outbrain | Outbrain 188 | 2026-12-17 | classe lancando→volumando |
+| wellnessgaze.com | oferta_resposta_direta | volumando | 47 | Revcontent, NewsMax, iMobiTrax | Revcontent 142, NewsMax 106 | 2026-12-17 | máx. 139→142 |
+| kalmeda.de | marca_dtc | lancando | 122 | Outbrain, Taboola | Outbrain 250, Taboola 0 | 2026-12-16 | App Kalmeda (terapia de zumbido) |
+| deutscher-gesundheits-fachkreis.de | oferta_resposta_direta | lancando | 10 | Outbrain | Outbrain 135 | 2026-12-16 |  |
 | comunicareaparelhosauditivos.com | lead_gen | lancando | 6 | Taboola | Taboola 110 | 2026-12-15 | Teste gratuito de aparelhos (São Paulo) |
 | healthgo.life | oferta_resposta_direta | lancando | 2 | Outbrain | Outbrain 75 | 2026-12-16 |  |
 | digitalpages.co.il | oferta_resposta_direta | lancando | 16 | Outbrain, Taboola | Outbrain 0, Taboola 0 | 2026-12-16 |  |
-| visionaryecho.com | oferta_resposta_direta | lancando | 1 | Taboola | Taboola 0 | 2026-12-16 | NOVO |
+| visionaryecho.com | oferta_resposta_direta | lancando | 1 | Taboola | Taboola 0 | 2026-12-16 |  |
 | nervopower.com | oferta_resposta_direta | lancando | 1 | AdsKeeper | AdsKeeper 0 | 2026-12-15 |  |
-| nomads-notebook.com | oferta_resposta_direta | lancando | 5 | Taboola | Taboola 0 | 2026-12-14 |  |
 | buyhears.com | marca_dtc | parado | 4 | Revcontent | Revcontent 15995 | 2026-12-01 | Hears — tampões auriculares de alta fidelidade (GiddyUp) |
 | hear-pro.com | oferta_resposta_direta | parado | 3 | Taboola | Taboola 958 | 2026-11-22 |  |
 | hear.com | lead_gen_marca | parado | 51 | Taboola, Revcontent, AdsKeeper, Mgid | Taboola 466, Revcontent 722, AdsKeeper 180, Mgid 0 | 2026-11-16 | hear.com (marca/lead-gen de aparelhos, grupo WS Audiology / Sivantos — confirmar na lander) |
 | caffeinecommons.com | oferta_resposta_direta | parado | 3 | Outbrain | Outbrain 642 | 2026-11-29 |  |
 | connecthearing.ca | marca_varejo | parado | 2 | Taboola | Taboola 525 | 2026-11-16 | Connect Hearing (Canadá) |
 | auditorey.com | lead_gen | parado | 2 | Taboola | Taboola 407 | 2026-11-15 | Teste de aparelhos (AU/NZ) — confirmar na lander |
+| dailylifeinsider.com | oferta_resposta_direta | parado | 194 | Taboola, Outbrain | Taboola 167, Outbrain 405 | 2026-12-14 | classe volumando→parado |
 | amplificadorauditivo.com | lead_gen | parado | 16 | Outbrain, PeerClick | Outbrain 362 | 2026-11-22 | Lead-gen de aparelho auditivo (PT); oferta a confirmar na lander |
 | bookappointmentonline.com | lead_gen | parado | 1 | Taboola | Taboola 360 | 2026-11-15 | Agenda de consulta; o anúncio cita Amplifon em Toronto |
 | pillsenpower.click | oferta_resposta_direta | parado | 2 | AdsKeeper | AdsKeeper 345 | 2026-11-19 |  |
@@ -54,6 +50,7 @@ Mapa de 17/12/2026 (America/Sao_Paulo), comparado com 16/12 (última entrega). D
 | elreporte.online | oferta_resposta_direta | parado | 9 | Taboola | Taboola 305 | 2026-11-23 |  |
 | geers.de | marca_varejo | parado | 9 | Outbrain, Taboola | Outbrain 300, Taboola 230 | 2026-11-19 | GEERS (Sonova) |
 | grazianeidettagli.info | oferta_resposta_direta | parado | 4 | AdsKeeper | AdsKeeper 275 | 2026-11-26 |  |
+| audionovaitalia.it | marca_varejo | parado | 3 | Taboola | Taboola 266 | 2026-12-14 | classe volumando→parado; AudioNova Itália (grupo Sonova) |
 | hearease.site | oferta_resposta_direta | parado | 10 | Outbrain | Outbrain 263 | 2026-11-14 |  |
 | chudopolsko.info | oferta_resposta_direta | parado | 4 | AdsKeeper | AdsKeeper 259 | 2026-11-26 |  |
 | livenfermstizzy.top | oferta_resposta_direta | parado | 1 | Mgid | Mgid 255 | 2026-11-12 |  |
@@ -63,11 +60,13 @@ Mapa de 17/12/2026 (America/Sao_Paulo), comparado com 16/12 (última entrega). D
 | poojahankgape.rest | oferta_resposta_direta | parado | 3 | Mgid, AdsKeeper | Mgid 245 | 2026-12-11 |  |
 | apparecchiacustici.philips | marca_varejo | parado | 4 | Outbrain | Outbrain 240 | 2026-11-27 | Philips |
 | hansaton.at | marca_varejo | parado | 6 | Taboola, Mgid | Taboola 232, Mgid 0 | 2026-12-11 | Hansaton Áustria (grupo Sonova): lojas, teste online, trial |
+| purcuff.org | oferta_resposta_direta | parado | 9 | Outbrain | Outbrain 225 | 2026-12-14 | classe lancando→parado |
 | healthcareeu.com | oferta_resposta_direta | parado | 1 | Outbrain | Outbrain 210 | 2026-11-27 |  |
 | adskeeper.co.uk | dominio_da_rede_ou_tracker | parado | 9 | AdsKeeper, Mgid | AdsKeeper 205, Mgid 81 | 2026-11-27 | dominio_da_rede_ou_tracker |
 | curiositaviva.com | oferta_resposta_direta | parado | 2 | Taboola | Taboola 197 | 2026-12-10 |  |
 | torvenqila.info | oferta_resposta_direta | parado | 1 | AdsKeeper | AdsKeeper 191 | 2026-12-08 |  |
 | verifiedhealthwatch.com | oferta_resposta_direta | parado | 9 | AdsKeeper, Mgid | AdsKeeper 191, Mgid 145 | 2026-11-17 |  |
+| eidikosvarikoias.gr | oferta_resposta_direta | parado | 3 | Taboola | Taboola 179 | 2026-12-14 | classe volumando→parado |
 | life-dzen.com | oferta_resposta_direta | parado | 2 | Mgid | Mgid 175 | 2026-12-11 |  |
 | gehoortesters.nl | lead_gen | parado | 4 | Outbrain, Taboola | Outbrain 175, Taboola 1 | 2026-11-21 | Landing de teste/aparelho (marca ou lead-gen); oferta não reaberta nesta correção |
 | psalmkacchafusee.shop | oferta_resposta_direta | parado | 4 | AdsKeeper | AdsKeeper 155 | 2026-11-22 |  |
@@ -91,7 +90,7 @@ Mapa de 17/12/2026 (America/Sao_Paulo), comparado com 16/12 (última entrega). D
 | hertsad.co.uk | editorial_ou_publisher | parado | 1 | Outbrain | Outbrain 75 | 2026-11-13 | editorial_ou_publisher; Site de notícias / publisher, não loja de oferta |
 | gutes-hoeren.de | marca_varejo | parado | 2 | Taboola | Taboola 66 | 2026-11-17 | Gutes Hören |
 | hoergeraete-vergleich.com | lead_gen | parado | 1 | Taboola | Taboola 66 | 2026-11-17 | Comparador de Hörgeräte (DE) |
-| dampwad.site | oferta_resposta_direta | parado | 5 | Outbrain | Outbrain 44 | 2026-12-13 | classe lancando→parado |
+| dampwad.site | oferta_resposta_direta | parado | 5 | Outbrain | Outbrain 44 | 2026-12-13 |  |
 | deinewohlzeit.com | oferta_resposta_direta | parado | 1 | Taboola | Taboola 30 | 2026-12-12 |  |
 | well-being-review.com | oferta_resposta_direta | parado | 8 | Taboola | Taboola 3 | 2026-11-08 |  |
 | neotex.pro | oferta_resposta_direta | parado | 1 | AdNow | AdNow 1 | 2026-11-13 |  |
@@ -102,7 +101,8 @@ Mapa de 17/12/2026 (America/Sao_Paulo), comparado com 16/12 (última entrega). D
 | notechtrends.com | oferta_resposta_direta | parado | 2 | Revcontent | Revcontent 1 | 2026-10-24 |  |
 | migliora-udito.it | lead_gen | parado | 1 | Taboola | Taboola 1 | 2026-11-09 | Landing de teste/aparelho (marca ou lead-gen); oferta não reaberta nesta correção |
 | avaliacao-auditiva.pt | lead_gen | parado | 1 | Outbrain | Outbrain 1 | 2026-10-21 | Landing de teste/aparelho (marca ou lead-gen); oferta não reaberta nesta correção |
-| hoergeratezentren.at | lead_gen | parado | 3 | Taboola | Taboola 0 | 2026-12-13 | classe lancando→parado; Hörgerätezentren Áustria (nome de rede/lead-gen); oferta não lida (HTTP 522) |
+| nomads-notebook.com | oferta_resposta_direta | parado | 5 | Taboola | Taboola 0 | 2026-12-14 | classe lancando→parado |
+| hoergeratezentren.at | lead_gen | parado | 3 | Taboola | Taboola 0 | 2026-12-13 | Hörgerätezentren Áustria (nome de rede/lead-gen); oferta não lida (HTTP 522) |
 | gal-ear.co.il | oferta_resposta_direta | parado | 21 | Outbrain, Taboola | Outbrain 0, Taboola 0 | 2026-12-12 |  |
 | audika.nl | oferta_resposta_direta | parado | 2 | Taboola | Taboola 0 | 2026-12-12 |  |
 | apaidhankplod.site | oferta_resposta_direta | parado | 1 | AdsKeeper | AdsKeeper 0 | 2026-12-10 |  |
@@ -126,15 +126,15 @@ Mapa de 17/12/2026 (America/Sao_Paulo), comparado com 16/12 (última entrega). D
 | santeflux.com | oferta_resposta_direta | parado | 3 | Taboola | Taboola 0 | 2026-11-14 |  |
 | smarthealthmag.com | oferta_resposta_direta | parado | 1 | Outbrain | Outbrain 0 | 2026-11-15 |  |
 
-## O que há de novo desde 16/12
-- **Players novos:** visionaryecho.com (lancando, 0).
-- **Mudança de classe:** centros-auditivos.es parado→volumando (máx. 190→288); toprisparmio.com lancando→volumando (máx. 270→270); kalmeda.de escalando→lancando (máx. 250→250); purcuff.org escalando→lancando (máx. 225→225); gesund-vital-ratgeber.org volumando→lancando (máx. 188→188); deutscher-gesundheits-fachkreis.de parado→lancando (máx. 135→135); dampwad.site lancando→parado (máx. 44→44); hoergeratezentren.at lancando→parado (máx. 0→0).
-- **Maiores variações de máx. gravidade (player):** testeauditivo24.pt 1000→2082 (+1082); drugie-ucho.pl 3465→4222 (+757); naturegrove24.com 2204→1518 (-686); audionovabrasil.com.br 1587→1208 (-379); lds.xyz 814→540 (-274); seravia.info 734→919 (+185); ecarrito.es 2108→1975 (-133); centros-auditivos.es 190→288 (+98).
-- Anúncios novos no master (nicho): 29. Atualizados: 87. Só no histórico (não reapareceram em 17/12): 1467.
+## O que há de novo desde 17/12
+- **Players novos:** nenhum.
+- **Mudança de classe:** centros-auditivos.es volumando→escalando (máx. 288→488); pgsrc.com volumando→escalando (máx. 297→308); gesund-vital-ratgeber.org lancando→volumando (máx. 188→188); dailylifeinsider.com volumando→parado (máx. 405→405); audionovaitalia.it volumando→parado (máx. 266→266); purcuff.org lancando→parado (máx. 225→225); eidikosvarikoias.gr volumando→parado (máx. 179→179); nomads-notebook.com lancando→parado (máx. 0→0).
+- **Maiores variações de máx. gravidade (player):** naturegrove24.com 1518→3959 (+2441); gaes.es 832→3266 (+2434); healthmatters24.com 2075→2694 (+619); testeauditivo24.pt 2082→1605 (-477); drugie-ucho.pl 4222→3946 (-276); trendy-info.jp 593→375 (-218); centros-auditivos.es 288→488 (+200); lphst.com 600→525 (-75).
+- Anúncios novos no master (nicho): 29. Atualizados: 78. Só no histórico (não reapareceram em 18/12): 1505.
 
-## Lateralização (17/12, pares acumulados; 16/12 entre parênteses)
-- **healthmatters24.com ↔ naturegrove24.com**: 684 (684), phash 0. healthmatters24 abriu Outbrain PL «Potrzebujesz pomocy z szumami usznymi?» (1150 / 2.300, pulso).
-- **Cluster de hosts «descoberta que deixa médicos sem palavras»:** herelnd ↔ pgsrc 48 (40), herelnd ↔ lphst 45 (39), lphst ↔ pgsrc 35 (30), phash 0. É o par que mais cresceu: herelnd tem 3 cartões novos no master (265, 124, 120) e pgsrc mais 4 a 0.
-- **audibene.fr ↔ bonne-audition.fr** 196 (192); **gehoortesters.nl ↔ testeauditivo24.pt** 44 (44); **adskeeper.co.uk ↔ pgsrc.com** 35 (35).
-- **nervopower.com ↔ chudopolsko.info** 2 (2), phash 0; nervopower não voltou ao pull hoje.
+## Lateralização (18/12, pares acumulados; 17/12 entre parênteses)
+- **healthmatters24.com ↔ naturegrove24.com**: 684 (684), phash 0. Sem mudança.
+- **Cluster de hosts «descoberta que deixa médicos sem palavras»:** herelnd ↔ pgsrc 51 (48), herelnd ↔ lphst 46 (45), lphst ↔ pgsrc 39 (35), phash 0. Continua crescendo devagar; pgsrc tem 4 cartões novos a 0.
+- **audibene.fr ↔ bonne-audition.fr** 198 (196); **gehoortesters.nl ↔ testeauditivo24.pt** 44 (44); **adskeeper.co.uk ↔ pgsrc.com** 35 (35).
+- **nervopower.com ↔ chudopolsko.info** 2 (2), phash 0; nervopower segue ausente.
 - **Falso positivo mantido:** healthgo.life ↔ herelnd.com 54 (54) só por headline.
