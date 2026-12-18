@@ -1,35 +1,40 @@
 # Mapa de players — neuropathy
 
-Mapa de 17/12/2026 (America/Sao_Paulo), comparado com 16/12. Date Range 2026-11-17 a 2026-12-16. neuropathy_raw: 19 visões, 224 linhas; D|nerve e E|nerve 0 (máx. do filtro 194), D|numbness 6, E|numbness 4 e E|tingling 4 (os mesmos cartões, até 1634); E|neuropathy 310–1858; F máx. 25. Máximos dos filtros: neuropathy 1858, numbness/tingling 1634, nerve 194. Únicos: 139; 4 excluídos (lavanguardia.com, notícia; endokrino.com, tireoide; discover-news.tokyo ×2, «dor latejante do ombro ao braço à noite», sem termo de neuropatia). Master 1321 (24 novos, 111 atualizados, 1186 só histórico); 118 players (12 escalando, 4 volumando, 9 lançando, 1 testando, 92 parado). 2 players novos: dailysupfeet.com (Taboola US, chinelo de luz vermelha US$ 138) e programamundosaude.com (Taboola MX, WordPress vazio). Movimentos: medi-komfort.de parado→escalando; beauty-ri.click escalando→volumando; serenatura24.com escalando→lançando; money-for-life.net e nervenratgeber.de parado→lançando; dailycarepro.com volumando→parado. Nenhum domínio próprio configurado.
+Mapa de 18/12/2026 (America/Sao_Paulo), comparado com 17/12. Date Range 2026-11-18 a 2026-12-17. neuropathy_raw: 19 visões, 230 linhas; D|nerve 5 (máx. do filtro 253), E|nerve 0 (máx. 253 < 300), D|numbness 7, D|tingling 15, E|numbness 5, E|tingling 6; E|neuropathy 13 cartões, 319–1973; F máx. 50. Máximos dos filtros: neuropathy 1973, numbness/tingling 2392, nerve 253. Únicos: 137; 6 excluídos (discover-news.tokyo ×2, ombro/braço, continua fora; top-channel.tv, notícia; truevitalhub.com, zumbido; endokrino.com, tireoide; programamundosaude.com 5763322554 «Quando as dores nos nervos atacar…», sem termo reconhecido pelo filtro). Master 1344 (23 novos, 108 atualizados, 1213 só histórico); 119 players (11 escalando, 5 volumando, 13 lançando, 2 testando, 88 parado). 1 player novo: neurotavaplus.info (Outbrain AT, 4 cartões a 0). Movimentos: beauty-ri.click, tadahitasurakeizoku.click e getcloudone.de volumando→escalando; artstampsea.beauty, yournaturalharmony.com, linfaflowstore.online e adskeeper.com escalando→volumando; neurobeurer.info, neuro-socken-de.com, portalg5.com.br e gesund-vital-ratgeber.org parado→lançando; serenatura24.com lançando→testando. Nenhum domínio próprio configurado.
 
 | Domínio | Tipo | Status | Anúncios | Redes | Max gravidade (rede) | Última vista | Nota / diff |
 |---------|------|--------|----------|-------|----------------------|--------------|-------------|
-| adskeeper.co.uk | dominio_da_rede_ou_tracker | escalando | 45 | AdsKeeper, Mgid | AdsKeeper 1858, Mgid 641 | 2026-12-16 | máx. 1451→1858; dominio_da_rede_ou_tracker |
-| naturacomfort.com | oferta_resposta_direta | escalando | 35 | Outbrain, Taboola, AdsKeeper | Outbrain 1634, Taboola 1584, AdsKeeper 220 | 2026-12-16 | máx. 2485→1634 |
-| bacanomart.com | oferta_resposta_direta | escalando | 20 | Mgid, Taboola, AdsKeeper | Mgid 388, Taboola 1482, AdsKeeper 219 | 2026-12-16 |  |
-| green-ri.click | oferta_resposta_direta | escalando | 24 | Mgid, AdsKeeper | Mgid 410, AdsKeeper 1379 | 2026-12-16 |  |
-| washbosswhale.beauty | oferta_resposta_direta | escalando | 85 | Mgid, AdsKeeper | Mgid 1006, AdsKeeper 492 | 2026-12-16 |  |
-| solveclocktext.space | oferta_resposta_direta | escalando | 12 | Mgid, AdsKeeper | Mgid 560, AdsKeeper 1 | 2026-12-16 | máx. 491→560 |
-| adskeeper.com | dominio_da_rede_ou_tracker | escalando | 1 | Mgid, AdsKeeper | Mgid 490 | 2026-12-15 | máx. 380→490; dominio_da_rede_ou_tracker; Site da rede AdsKeeper |
-| artstampsea.beauty | oferta_resposta_direta | escalando | 22 | AdsKeeper, Mgid | AdsKeeper 437, Mgid 227 | 2026-12-16 |  |
-| yournaturalharmony.com | oferta_resposta_direta | escalando | 67 | Taboola, Outbrain | Taboola 387, Outbrain 425 | 2026-12-15 |  |
-| linfaflowstore.online | oferta_resposta_direta | escalando | 1 | Mgid, AdsKeeper | Mgid 374 | 2026-12-16 | máx. 429→374 |
-| science-actualite.com | oferta_resposta_direta | escalando | 115 | Outbrain | Outbrain 262 | 2026-12-16 | máx. 421→262 |
-| medi-komfort.de | oferta_resposta_direta | escalando | 10 | Outbrain | Outbrain 185 | 2026-12-15 | classe parado→escalando; máx. 90→185 |
-| wellnessgaze.com | oferta_resposta_direta | volumando | 86 | NewsMax, Revcontent, iMobiTrax | NewsMax 201, Revcontent 360 | 2026-12-16 |  |
-| beauty-ri.click | oferta_resposta_direta | volumando | 8 | Mgid, AdsKeeper | Mgid 237, AdsKeeper 36 | 2026-12-16 | classe escalando→volumando; máx. 316→237 |
-| tadahitasurakeizoku.click | oferta_resposta_direta | volumando | 50 | Popin | Popin 230 | 2026-12-16 |  |
-| getcloudone.de | oferta_resposta_direta | volumando | 37 | Taboola, Outbrain | Taboola 194, Outbrain 92 | 2026-12-16 | máx. 200→194 |
+| naturacomfort.com | oferta_resposta_direta | escalando | 37 | Outbrain, Taboola, AdsKeeper | Outbrain 2392, Taboola 1297, AdsKeeper 220 | 2026-12-17 | máx. 1634→2392 |
+| beauty-ri.click | oferta_resposta_direta | escalando | 8 | Mgid, AdsKeeper | Mgid 1973, AdsKeeper 36 | 2026-12-17 | classe volumando→escalando; máx. 237→1973 |
+| bacanomart.com | oferta_resposta_direta | escalando | 21 | Mgid, Taboola, AdsKeeper | Mgid 388, Taboola 1482, AdsKeeper 219 | 2026-12-16 |  |
+| green-ri.click | oferta_resposta_direta | escalando | 24 | Mgid, AdsKeeper | Mgid 380, AdsKeeper 1379 | 2026-12-17 |  |
+| washbosswhale.beauty | oferta_resposta_direta | escalando | 85 | Mgid, AdsKeeper | Mgid 1006, AdsKeeper 505 | 2026-12-17 |  |
+| adskeeper.co.uk | dominio_da_rede_ou_tracker | escalando | 46 | AdsKeeper, Mgid | AdsKeeper 929, Mgid 577 | 2026-12-17 | máx. 1858→929; dominio_da_rede_ou_tracker |
+| solveclocktext.space | oferta_resposta_direta | escalando | 12 | Mgid, AdsKeeper | Mgid 580, AdsKeeper 1 | 2026-12-17 | máx. 560→580 |
+| tadahitasurakeizoku.click | oferta_resposta_direta | escalando | 50 | Popin | Popin 344 | 2026-12-17 | classe volumando→escalando; máx. 230→344 |
+| getcloudone.de | oferta_resposta_direta | escalando | 41 | Taboola, Outbrain | Taboola 247, Outbrain 212 | 2026-12-17 | classe volumando→escalando; máx. 194→247 |
+| science-actualite.com | oferta_resposta_direta | escalando | 118 | Outbrain | Outbrain 225 | 2026-12-17 | máx. 262→225 |
+| medi-komfort.de | oferta_resposta_direta | escalando | 11 | Outbrain | Outbrain 185 | 2026-12-15 |  |
+| artstampsea.beauty | oferta_resposta_direta | volumando | 22 | AdsKeeper, Mgid | AdsKeeper 437, Mgid 227 | 2026-12-16 | classe escalando→volumando |
+| yournaturalharmony.com | oferta_resposta_direta | volumando | 67 | Taboola, Outbrain | Taboola 265, Outbrain 425 | 2026-12-17 | classe escalando→volumando |
+| wellnessgaze.com | oferta_resposta_direta | volumando | 86 | NewsMax, Revcontent, iMobiTrax | NewsMax 189, Revcontent 360 | 2026-12-17 |  |
+| linfaflowstore.online | oferta_resposta_direta | volumando | 1 | Mgid, AdsKeeper | Mgid 287 | 2026-12-17 | classe escalando→volumando; máx. 374→287 |
+| adskeeper.com | dominio_da_rede_ou_tracker | volumando | 1 | Mgid, AdsKeeper | Mgid 245 | 2026-12-15 | classe escalando→volumando; máx. 490→245; dominio_da_rede_ou_tracker; Site da rede AdsKeeper |
 | nutritionalreinforcement.com | oferta_resposta_direta | lancando | 8 | Outbrain, Taboola | Outbrain 293, Taboola 0 | 2026-12-16 |  |
+| neurobeurer.info | oferta_resposta_direta | lancando | 3 | Outbrain | Outbrain 287 | 2026-12-17 | classe parado→lancando |
 | norsila.site | oferta_resposta_direta | lancando | 40 | Outbrain | Outbrain 225 | 2026-12-15 |  |
-| serenatura24.com | oferta_resposta_direta | lancando | 25 | Outbrain, Taboola | Outbrain 144, Taboola 206 | 2026-12-14 | classe escalando→lancando; máx. 258→206 |
-| money-for-life.net | oferta_resposta_direta | lancando | 15 | Taboola | Taboola 110 | 2026-12-16 | classe parado→lancando |
-| apotheken-ratgeber.de | oferta_resposta_direta | lancando | 10 | Outbrain | Outbrain 100 | 2026-12-15 | máx. 50→100 |
-| neurotens.nl | oferta_resposta_direta | lancando | 9 | Taboola | Taboola 50 | 2026-12-16 |  |
-| nervenratgeber.de | oferta_resposta_direta | lancando | 9 | Taboola, Outbrain | Taboola 25, Outbrain 0 | 2026-12-16 | classe parado→lancando |
-| programamundosaude.com | oferta_resposta_direta | lancando | 1 | Taboola | Taboola 0 | 2026-12-16 | NOVO |
-| dailysupfeet.com | oferta_resposta_direta | lancando | 1 | Taboola | Taboola 0 | 2026-12-16 | NOVO |
-| suavidahoje.com | oferta_resposta_direta | testando | 4 | Taboola | Taboola 71 | 2026-12-15 |  |
+| programamundosaude.com | oferta_resposta_direta | lancando | 2 | Taboola | Taboola 115 | 2026-12-17 | máx. 0→115 |
+| money-for-life.net | oferta_resposta_direta | lancando | 16 | Taboola | Taboola 110 | 2026-12-17 |  |
+| apotheken-ratgeber.de | oferta_resposta_direta | lancando | 10 | Outbrain | Outbrain 100 | 2026-12-15 |  |
+| neuro-socken-de.com | oferta_resposta_direta | lancando | 8 | Outbrain | Outbrain 50 | 2026-12-17 | classe parado→lancando; máx. 45→50 |
+| neurotens.nl | oferta_resposta_direta | lancando | 10 | Taboola | Taboola 50 | 2026-12-17 |  |
+| portalg5.com.br | oferta_resposta_direta | lancando | 2 | Taboola | Taboola 40 | 2026-12-16 | classe parado→lancando; máx. 4→40 |
+| nervenratgeber.de | oferta_resposta_direta | lancando | 9 | Taboola, Outbrain | Taboola 25, Outbrain 0 | 2026-12-16 |  |
+| gesund-vital-ratgeber.org | oferta_resposta_direta | lancando | 5 | Outbrain | Outbrain 20 | 2026-12-17 | classe parado→lancando |
+| dailysupfeet.com | oferta_resposta_direta | lancando | 1 | Taboola | Taboola 7 | 2026-12-16 | máx. 0→7 |
+| neurotavaplus.info | oferta_resposta_direta | lancando | 4 | Outbrain | Outbrain 0 | 2026-12-17 | NOVO |
+| serenatura24.com | oferta_resposta_direta | testando | 25 | Taboola, Outbrain | Taboola 206, Outbrain 144 | 2026-12-17 | classe lancando→testando |
+| suavidahoje.com | oferta_resposta_direta | testando | 4 | Taboola | Taboola 64 | 2026-12-16 | máx. 71→64 |
 | healthweekly.info | oferta_resposta_direta | parado | 15 | Outbrain, Revcontent | Outbrain 165, Revcontent 641 | 2026-11-22 |  |
 | liyng.com | oferta_resposta_direta | parado | 41 | Outbrain, Binom | Outbrain 446 | 2026-11-23 |  |
 | evidwell.com | oferta_resposta_direta | parado | 23 | Mgid, AdsKeeper | Mgid 410, AdsKeeper 290 | 2026-11-17 |  |
@@ -39,7 +44,6 @@ Mapa de 17/12/2026 (America/Sao_Paulo), comparado com 16/12. Date Range 2026-11-
 | smoothspine.com | oferta_resposta_direta | parado | 5 | NewsMax, Revcontent | NewsMax 337, Revcontent 1 | 2026-11-16 |  |
 | seniorwellnessdigest.com | oferta_resposta_direta | parado | 26 | Mgid, AdsKeeper | Mgid 300 | 2026-12-02 |  |
 | serenatura.com | oferta_resposta_direta | parado | 2 | Outbrain | Outbrain 300 | 2026-11-29 |  |
-| neurobeurer.info | oferta_resposta_direta | parado | 2 | Outbrain | Outbrain 287 | 2026-12-11 |  |
 | recuperabem.site | oferta_resposta_direta | parado | 9 | AdsKeeper, Mgid, Taboola | AdsKeeper 280, Mgid 237, Taboola 0 | 2026-11-30 |  |
 | integratedsupplementlatam.fun | oferta_resposta_direta | parado | 28 | Outbrain | Outbrain 270 | 2026-11-16 |  |
 | wexiy.com | oferta_resposta_direta | parado | 12 | Outbrain, Binom | Outbrain 243 | 2026-11-22 |  |
@@ -51,7 +55,7 @@ Mapa de 17/12/2026 (America/Sao_Paulo), comparado com 16/12. Date Range 2026-11-
 | skrytunerzibet.fun | oferta_resposta_direta | parado | 3 | AdsKeeper | AdsKeeper 210 | 2026-11-23 |  |
 | medizinbericht.de | oferta_resposta_direta | parado | 42 | Taboola, AdsKeeper, Mgid | Taboola 10, AdsKeeper 203, Mgid 165 | 2026-12-06 |  |
 | naturenewsdaily.com | oferta_resposta_direta | parado | 2 | Mgid, AdsKeeper | Mgid 35, AdsKeeper 190 | 2026-11-24 |  |
-| dailycarepro.com | oferta_resposta_direta | parado | 6 | AdsKeeper | AdsKeeper 185 | 2026-12-13 | classe volumando→parado |
+| dailycarepro.com | oferta_resposta_direta | parado | 6 | AdsKeeper | AdsKeeper 185 | 2026-12-13 |  |
 | wellnesshome.blog | oferta_resposta_direta | parado | 6 | Outbrain, Revcontent | Outbrain 178, Revcontent 0 | 2026-12-04 |  |
 | trimpath.site | oferta_resposta_direta | parado | 7 | Taboola, Mgid, AdsKeeper | Taboola 13, Mgid 168, AdsKeeper 153 | 2026-11-29 |  |
 | medizinrundschau.com | oferta_resposta_direta | parado | 15 | Taboola | Taboola 165 | 2026-11-26 |  |
@@ -80,7 +84,6 @@ Mapa de 17/12/2026 (America/Sao_Paulo), comparado com 16/12. Date Range 2026-11-
 | sablestuffslate.live | oferta_resposta_direta | parado | 1 | Mgid | Mgid 60 | 2026-12-04 |  |
 | medizin-blatt.de | oferta_resposta_direta | parado | 6 | Mgid | Mgid 60 | 2026-11-30 |  |
 | vitalpfad.shop | oferta_resposta_direta | parado | 24 | Taboola | Taboola 60 | 2026-11-26 |  |
-| neuro-socken-de.com | oferta_resposta_direta | parado | 7 | Outbrain | Outbrain 45 | 2026-12-03 |  |
 | fitnessefrance.shop | oferta_resposta_direta | parado | 1 | Mgid | Mgid 45 | 2026-11-26 |  |
 | zoryno.org | oferta_resposta_direta | parado | 1 | Outbrain | Outbrain 45 | 2026-11-16 |  |
 | aliexpress.com | oferta_resposta_direta | parado | 1 | Taboola | Taboola 45 | 2026-11-16 |  |
@@ -91,7 +94,6 @@ Mapa de 17/12/2026 (America/Sao_Paulo), comparado com 16/12. Date Range 2026-11-
 | nativiacare.com | oferta_resposta_direta | parado | 1 | Mgid | Mgid 25 | 2026-11-27 |  |
 | dailynaturalrituals.com | oferta_resposta_direta | parado | 1 | Outbrain | Outbrain 23 | 2026-11-13 |  |
 | bienvital.digital | oferta_resposta_direta | parado | 8 | Mgid, PeerClick | Mgid 21 | 2026-11-19 |  |
-| gesund-vital-ratgeber.org | oferta_resposta_direta | parado | 4 | Outbrain | Outbrain 20 | 2026-12-01 |  |
 | topgadgetsreview.com | oferta_resposta_direta | parado | 3 | Outbrain | Outbrain 20 | 2026-11-18 |  |
 | lanuvi.com | oferta_resposta_direta | parado | 2 | Taboola | Taboola 20 | 2026-11-16 |  |
 | keller-cloudflare-pages.pages.dev | oferta_resposta_direta | parado | 1 | Taboola | Taboola 19 | 2026-11-02 |  |
@@ -104,7 +106,6 @@ Mapa de 17/12/2026 (America/Sao_Paulo), comparado com 16/12. Date Range 2026-11-
 | medizin-report-aktuell.de | oferta_resposta_direta | parado | 1 | Taboola | Taboola 6 | 2026-11-24 |  |
 | healthnervess.online | oferta_resposta_direta | parado | 7 | Taboola | Taboola 6 | 2026-11-16 |  |
 | hilftnervenschmerz.com | oferta_resposta_direta | parado | 1 | Taboola | Taboola 5 | 2026-11-14 |  |
-| portalg5.com.br | oferta_resposta_direta | parado | 1 | Taboola | Taboola 4 | 2026-12-06 |  |
 | vitalinsightnews.com | oferta_resposta_direta | parado | 1 | Taboola | Taboola 3 | 2026-11-27 |  |
 | myvita.day | oferta_resposta_direta | parado | 2 | Mgid, AdsKeeper | Mgid 1 | 2026-11-26 |  |
 | saudeediadia.site | oferta_resposta_direta | parado | 1 | AdsKeeper | AdsKeeper 1 | 2026-11-17 |  |
@@ -123,15 +124,15 @@ Mapa de 17/12/2026 (America/Sao_Paulo), comparado com 16/12. Date Range 2026-11-
 | trylevinasilka.com | oferta_resposta_direta | parado | 1 | Taboola | Taboola 0 | 2026-11-15 |  |
 | daetumblejauks.top | oferta_resposta_direta | parado | 1 | AdsKeeper | AdsKeeper 0 | 2026-11-14 |  |
 
-## O que há de novo desde 16/12
-- **Players novos:** programamundosaude.com (lancando, 0), dailysupfeet.com (lancando, 0).
-- **Mudança de classe:** medi-komfort.de parado→escalando (máx. 90→185); beauty-ri.click escalando→volumando (máx. 316→237); serenatura24.com escalando→lancando (máx. 258→206); money-for-life.net parado→lancando (máx. 110→110); nervenratgeber.de parado→lancando (máx. 25→25); dailycarepro.com volumando→parado (máx. 185→185).
-- **Maiores variações de máx. gravidade (player):** naturacomfort.com 2485→1634 (-851); adskeeper.co.uk 1451→1858 (+407); science-actualite.com 421→262 (-159); adskeeper.com 380→490 (+110); medi-komfort.de 90→185 (+95); beauty-ri.click 316→237 (-79); solveclocktext.space 491→560 (+69); linfaflowstore.online 429→374 (-55).
-- Anúncios novos no master (nicho): 24. Atualizados: 111. Só no histórico (não reapareceram em 17/12): 1186.
+## O que há de novo desde 17/12
+- **Players novos:** neurotavaplus.info (lancando, 0).
+- **Mudança de classe:** beauty-ri.click volumando→escalando (máx. 237→1973); tadahitasurakeizoku.click volumando→escalando (máx. 230→344); getcloudone.de volumando→escalando (máx. 194→247); artstampsea.beauty escalando→volumando (máx. 437→437); yournaturalharmony.com escalando→volumando (máx. 425→425); linfaflowstore.online escalando→volumando (máx. 374→287); adskeeper.com escalando→volumando (máx. 490→245); neurobeurer.info parado→lancando (máx. 287→287); neuro-socken-de.com parado→lancando (máx. 45→50); portalg5.com.br parado→lancando (máx. 4→40); gesund-vital-ratgeber.org parado→lancando (máx. 20→20); serenatura24.com lancando→testando (máx. 206→206).
+- **Maiores variações de máx. gravidade (player):** beauty-ri.click 237→1973 (+1736); adskeeper.co.uk 1858→929 (-929); naturacomfort.com 1634→2392 (+758); adskeeper.com 490→245 (-245); programamundosaude.com 0→115 (+115); tadahitasurakeizoku.click 230→344 (+114); linfaflowstore.online 374→287 (-87); getcloudone.de 194→247 (+53).
+- Anúncios novos no master (nicho): 23. Atualizados: 108. Só no histórico (não reapareceram em 18/12): 1213.
 
-## Lateralização (17/12, pares acumulados; 16/12 entre parênteses)
-- **naturacomfort.com ↔ yournaturalharmony.com** 845 (845) e **serenatura24 ↔ yournaturalharmony** 44 (44), phash 0. Sem mudança.
-- **Cluster «meia xícara»:** green-ri ↔ washbosswhale 150 (150), solveclocktext ↔ washbosswhale 43 (43), artstampsea ↔ solveclocktext 28 (28), green-ri ↔ solveclocktext 21 (21); norsila ↔ washbosswhale 11 (11), ↔ solveclocktext 9 (9). Parado.
-- **«Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes»:** getcloudone.de ↔ nervenratgeber.de 28 e nervenratgeber ↔ vitalpfad.shop 6, só headline; getcloudone ↔ vitalpfad 168 (162), phash 6.
-- **«Não é falta de vitamina B»:** dailysupfeet.com (US, inglês) usa a mesma headline da bacanomart.com (CO, espanhol), mas sem par registrado entre os dois (línguas diferentes); nos pares, dailysupfeet aparece só por headline com agewelljournal.com (3) e wellnesshome.blog (2).
+## Lateralização (18/12, pares acumulados; 17/12 entre parênteses)
+- **naturacomfort.com ↔ yournaturalharmony.com** 935 (845): +90 pares, phash 0; **serenatura24 ↔ yournaturalharmony** 44 (44).
+- **Cluster «meia xícara»:** green-ri ↔ washbosswhale 150 (150), solveclocktext ↔ washbosswhale 43 (43), artstampsea ↔ solveclocktext 28 (28), green-ri ↔ solveclocktext 21 (21); beauty-ri.click ↔ washbosswhale 51, ↔ green-ri 22, ↔ adskeeper.co.uk 13 (beauty-ri saltou para 1973, igual ao máximo do filtro).
+- **«Neuropathie und Nervenschmerzen? Machen Sie sofort Folgendes»:** getcloudone.de ↔ nervenratgeber.de 31 (28) e nervenratgeber ↔ vitalpfad.shop 6 (6), só headline; getcloudone ↔ vitalpfad 186 (168), phash 6.
+- **Ratgeber de massageador (DE):** neurotavaplus.info ↔ neurobeurer.info 7, phash 0; os dois usam as mesmas headlines («Menschen, die unter Neuropathie leiden – lesen Sie dies!») e vendem massageador por afiliado (shöpping.at / Digitec).
 - **Molde polonês:** adskeeper.co.uk ↔ naturacomfort 33 (33).
