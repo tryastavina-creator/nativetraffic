@@ -1,0 +1,65 @@
+{
+  "data_coleta": "2026-12-18",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "programamundosaude.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 2,
+  "n_headlines": 2,
+  "headlines": [
+    "Neuropatia: Dor e formigamento causados por um alimento que milhões consomem todo dia",
+    "A neuropatia tem sido associada a um hábito comum. Você o pratica?"
+  ],
+  "max_gravity": 115,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 115,
+      "ad_id": "5759528246",
+      "last_seen": "2026-12-17"
+    }
+  },
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
+  "movimentos": {
+    "lancando": [
+      "5759528246",
+      "5759666511"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "vazio",
+    "resumo": "https://programamundosaude.com/ (HTTP 200, curl, 18/12): continua WordPress recém-instalado («Hello world!»), sem oferta na raiz. Cartão 5759528246 Taboola MX/BR «Neuropatia: Dor e formigamento causados por um alimento que milhões consomem todos os dias» agora 115 / 230 (era 0). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5759528246",
+      "network": "Taboola",
+      "gravity": 115,
+      "headline": "Neuropatia: Dor e formigamento causados por um alimento que milhões consomem todo dia",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "movimento": "lancando",
+      "angle_id": "NEURO-A6",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_elfinanciero_com_mx_2026_12_16_09a1c72e.png"
+    },
+    {
+      "ad_id": "5759666511",
+      "network": "Taboola",
+      "gravity": 45,
+      "headline": "A neuropatia tem sido associada a um hábito comum. Você o pratica?",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_wapa_tv_2026_12_16_3706117f.png"
+    }
+  ],
+  "diff_desde_ontem": "máx. gravidade 0→115; n anúncios agora 2."
+}
