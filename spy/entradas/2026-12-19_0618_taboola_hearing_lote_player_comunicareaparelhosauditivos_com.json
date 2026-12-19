@@ -1,0 +1,134 @@
+{
+  "data_coleta": "2026-12-19",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "comunicareaparelhosauditivos.com",
+  "status": "escalando",
+  "tipo_player": "lead_gen",
+  "tipo_nota": "Teste gratuito de aparelhos (São Paulo)",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 7,
+  "n_headlines": 7,
+  "headlines": [
+    "São Paulo: teste gratuito de aparelhos auditivos",
+    "Aparelho Auditivo Quase Invisível: Teste Grátis!",
+    "Natal: dê o presente de ouvir melhor em até 20x",
+    "Aparelho auditivo discreto em parcelas de R$ 239",
+    "Nova tecnologia em aparelho auditivo em parcelas de R$ 239",
+    "Nova tecnologia em aparelho auditivo agora por R$ 239,00 mensais!",
+    "São Paulo: aparelhos auditivos com até 50% de desconto"
+  ],
+  "max_gravity": 422,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 422,
+      "ad_id": "5495980103",
+      "last_seen": "2026-12-18"
+    }
+  },
+  "first_seen": "2026-04-24",
+  "last_seen": "2026-12-18",
+  "movimentos": {
+    "escalando": [
+      "5495980103"
+    ],
+    "volumando": [
+      "5524147259"
+    ],
+    "parado": [
+      "5756521889",
+      "5756713529",
+      "5749235733",
+      "4787109427",
+      "5655584940"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://www.comunicareaparelhosauditivos.com/ (HTTP 200, curl, 19/12): site institucional «Comunicare Brasil | Teste Auditivo, Aparelhos Auditivos e Unidades», teste gratuito, até 5 anos de garantia. 5495980103 110 → 422 / 8.377; 5524147259 entrou com 123 / 1.829. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5495980103",
+      "network": "Taboola",
+      "gravity": 422,
+      "headline": "São Paulo: teste gratuito de aparelhos auditivos",
+      "first_seen": "2026-10-09",
+      "last_seen": "2026-12-18",
+      "movimento": "escalando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_cincinnati_com_2026_10_09_5d8d4e29.jpg"
+    },
+    {
+      "ad_id": "5524147259",
+      "network": "Taboola",
+      "gravity": 123,
+      "headline": "Aparelho Auditivo Quase Invisível: Teste Grátis!",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-18",
+      "movimento": "volumando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_oantagonista_com_br_2026_10_15_ddde1e00.jpg"
+    },
+    {
+      "ad_id": "4787109427",
+      "network": "Taboola",
+      "gravity": 3,
+      "headline": "Nova tecnologia em aparelho auditivo agora por R$ 239,00 mensais!",
+      "first_seen": "2026-04-24",
+      "last_seen": "2026-11-15",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": ""
+    },
+    {
+      "ad_id": "5756521889",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Natal: dê o presente de ouvir melhor em até 20x",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "movimento": "parado",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_uai_com_br_2026_12_15_8761935f.jpg"
+    },
+    {
+      "ad_id": "5756713529",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Aparelho auditivo discreto em parcelas de R$ 239",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_r7_com_2026_12_15_4984d99b.jpg"
+    },
+    {
+      "ad_id": "5749235733",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Nova tecnologia em aparelho auditivo em parcelas de R$ 239",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_globo_com_2026_12_13_38470966.jpg"
+    },
+    {
+      "ad_id": "5655584940",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "São Paulo: aparelhos auditivos com até 50% de desconto",
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-11-17",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_ksla_com_2026_11_17_b7e88642.jpg"
+    }
+  ],
+  "diff_desde_ontem": "classe lancando→escalando; máx. gravidade 110→422; n anúncios agora 7."
+}
