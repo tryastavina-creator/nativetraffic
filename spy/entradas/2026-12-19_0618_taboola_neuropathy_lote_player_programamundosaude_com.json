@@ -1,0 +1,90 @@
+{
+  "data_coleta": "2026-12-19",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "programamundosaude.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 4,
+  "n_headlines": 3,
+  "headlines": [
+    "A neuropatia tem sido associada a um hábito comum. Você o pratica?",
+    "Neuropatia: Dor e formigamento causados por um alimento que milhões consomem todo dia",
+    "Os casos de neuropatia crescem e médicos apontam uma bebida comum que idosos tomam toda manhã."
+  ],
+  "max_gravity": 140,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 140,
+      "ad_id": "5762986760",
+      "last_seen": "2026-12-18"
+    }
+  },
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-18",
+  "movimentos": {
+    "lancando": [
+      "5762986760",
+      "5759528246",
+      "5765736687",
+      "5759666511"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "vazio",
+    "resumo": "https://programamundosaude.com/ (HTTP 200, curl, 19/12): continua WordPress recém-instalado («Hello world!»). 5762986760 «A neuropatia tem sido associada a um hábito comum…» entrou com 140 / 280 (pulso 2×); 5759528246 115 → 82 / 280. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5762986760",
+      "network": "Taboola",
+      "gravity": 140,
+      "headline": "A neuropatia tem sido associada a um hábito comum. Você o pratica?",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_krem_com_2026_12_17_fed20d89.png"
+    },
+    {
+      "ad_id": "5759528246",
+      "network": "Taboola",
+      "gravity": 82,
+      "headline": "Neuropatia: Dor e formigamento causados por um alimento que milhões consomem todo dia",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "movimento": "lancando",
+      "angle_id": "NEURO-A6",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_elfinanciero_com_mx_2026_12_16_09a1c72e.png"
+    },
+    {
+      "ad_id": "5759666511",
+      "network": "Taboola",
+      "gravity": 45,
+      "headline": "A neuropatia tem sido associada a um hábito comum. Você o pratica?",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_wapa_tv_2026_12_16_3706117f.png"
+    },
+    {
+      "ad_id": "5765736687",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Os casos de neuropatia crescem e médicos apontam uma bebida comum que idosos tomam toda manhã.",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_globo_com_2026_12_18_dbfbe73f.png"
+    }
+  ],
+  "diff_desde_ontem": "máx. gravidade 115→140; n anúncios agora 4."
+}
