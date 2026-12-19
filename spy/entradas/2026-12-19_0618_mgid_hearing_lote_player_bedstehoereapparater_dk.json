@@ -1,0 +1,54 @@
+{
+  "data_coleta": "2026-12-19",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "bedstehoereapparater.dk",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Mgid"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Sig farvel til dyre høreapparater (hvis du er over 60 år)"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "mgid": {
+      "network": "Mgid",
+      "gravity": 0,
+      "ad_id": "5766482625",
+      "last_seen": "2026-12-18"
+    }
+  },
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "movimentos": {
+    "lancando": [
+      "5766482625"
+    ]
+  },
+  "dominios_ligados": [
+    "hearclear.com"
+  ],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://bedstehoereapparater.dk/ (curl, 19/12): em https devolveu 202 com redirecionamento para captcha do SiteGround (não contornado); em http, redirecionou para https e devolveu 200 com «Prøv høreapparater gratis i 30 dage»: quiz «SØGES: Personer til at teste et revolutionerende høreapparat RISIKOFRIT» que pede e-mail e telefone para «GRATIS prøveperiode». Rodapé: Quote My Energy Ltd, Northwood, GB. Player novo: Mgid DK 5766482625 «Sig farvel til dyre høreapparater (hvis du er over 60 år)» (0). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5766482625",
+      "network": "Mgid",
+      "gravity": 0,
+      "headline": "Sig farvel til dyre høreapparater (hvis du er over 60 år)",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_automotor_hu_2026_12_18_641c2281.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-19."
+}
