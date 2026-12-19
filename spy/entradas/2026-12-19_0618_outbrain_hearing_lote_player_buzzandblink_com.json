@@ -1,0 +1,88 @@
+{
+  "data_coleta": "2026-12-19",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "buzzandblink.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola",
+    "Outbrain"
+  ],
+  "n_anuncios": 3,
+  "n_headlines": 2,
+  "headlines": [
+    "Czego wiele osób nie wie o niewidocznych aparatach słuchowych",
+    "Οι νέες επιλογές ακουστικών βοηθημάτων κερδίζο&u"
+  ],
+  "max_gravity": 114,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5765931358",
+      "last_seen": "2026-12-18"
+    },
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 114,
+      "ad_id": "5511964636",
+      "last_seen": "2026-11-14"
+    }
+  },
+  "first_seen": "2026-10-13",
+  "last_seen": "2026-12-18",
+  "movimentos": {
+    "lancando": [
+      "5765931358",
+      "5766491694"
+    ],
+    "parado": [
+      "5511964636"
+    ]
+  },
+  "dominios_ligados": [
+    "thinkstreamed.com"
+  ],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://buzzandblink.com/ (HTTP 200, curl, 19/12): portal de arbitragem em inglês (/en) com artigos de lifestyle, educação e autos, mesmo molde de visionaryecho.com. Anúncios Taboola BG/PL «o que muitos não sabem sobre aparelhos auditivos invisíveis» a 0. Já estava no master (Outbrain GR, 114, 14/11). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5511964636",
+      "network": "Outbrain",
+      "gravity": 114,
+      "headline": "Οι νέες επιλογές ακουστικών βοηθημάτων κερδίζο&u",
+      "first_seen": "2026-10-13",
+      "last_seen": "2026-11-14",
+      "movimento": "parado",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_iatropedia_gr_2026_10_13_c5c39d16.webp"
+    },
+    {
+      "ad_id": "5765931358",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Czego wiele osób nie wie o niewidocznych aparatach słuchowych",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_12_18_1460db1c.jpg"
+    },
+    {
+      "ad_id": "5766491694",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Czego wiele osób nie wie o niewidocznych aparatach słuchowych",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_12_18_5e4d068b.png"
+    }
+  ],
+  "diff_desde_ontem": "classe parado→lancando; n anúncios agora 3."
+}

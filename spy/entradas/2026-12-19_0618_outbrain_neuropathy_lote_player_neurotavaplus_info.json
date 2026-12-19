@@ -1,0 +1,130 @@
+{
+  "data_coleta": "2026-12-19",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "neurotavaplus.info",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 7,
+  "n_headlines": 2,
+  "headlines": [
+    "Wenn Sie mit Neuropathie zu kämpfen haben, lesen Sie dies.",
+    "Menschen, die unter Neuropathie leiden – lesen Sie dies!"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 0,
+      "ad_id": "5764197741",
+      "last_seen": "2026-12-18"
+    }
+  },
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
+  "movimentos": {
+    "lancando": [
+      "5764197741",
+      "5764197809",
+      "5764436823",
+      "5762655474",
+      "5763651028",
+      "5763656127",
+      "5763935423"
+    ]
+  },
+  "dominios_ligados": [
+    "massneurode.info",
+    "neurobeurer.info",
+    "norsila.site",
+    "solereview.org"
+  ],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://neurotavaplus.info/ (HTTP 200, curl, 18/12): «Ratgeber» em alemão (AT) sobre neuropatia com links de afiliado para shöpping.at: massageador de pés Tavalax, 80,99 € («Preis am 10.12.2026»), 30 dias de devolução, 15 minutos de uso. 4 cartões Outbrain AT a 0 (first_seen 17/12), headlines «Wenn Sie mit Neuropathie zu kämpfen haben, lesen Sie dies.» e «Menschen, die unter Neuropathie leiden – lesen Sie dies!». Player novo. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5764197741",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Wenn Sie mit Neuropathie zu kämpfen haben, lesen Sie dies.",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_weltski_de_2026_12_18_452305c3.webp"
+    },
+    {
+      "ad_id": "5764197809",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Wenn Sie mit Neuropathie zu kämpfen haben, lesen Sie dies.",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_weltski_de_2026_12_18_b4ab467f.webp"
+    },
+    {
+      "ad_id": "5764436823",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Wenn Sie mit Neuropathie zu kämpfen haben, lesen Sie dies.",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_vienna_at_2026_12_18_8dd57890.webp"
+    },
+    {
+      "ad_id": "5762655474",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Wenn Sie mit Neuropathie zu kämpfen haben, lesen Sie dies.",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_radiobielefeld_de_2026_12_17_cf5766e4.webp"
+    },
+    {
+      "ad_id": "5763651028",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Wenn Sie mit Neuropathie zu kämpfen haben, lesen Sie dies.",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_tagesspiegel_de_2026_12_17_8514e9af.webp"
+    },
+    {
+      "ad_id": "5763656127",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Menschen, die unter Neuropathie leiden – lesen Sie dies!",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_echo-news_co_uk_2026_12_17_a086cd3e.webp"
+    },
+    {
+      "ad_id": "5763935423",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Wenn Sie mit Neuropathie zu kämpfen haben, lesen Sie dies.",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_radiobielefeld_de_2026_12_17_e7adaf41.webp"
+    }
+  ],
+  "diff_desde_ontem": "n anúncios agora 7."
+}
