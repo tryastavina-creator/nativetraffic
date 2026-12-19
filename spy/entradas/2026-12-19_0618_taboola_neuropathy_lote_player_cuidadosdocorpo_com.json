@@ -1,0 +1,80 @@
+{
+  "data_coleta": "2026-12-19",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "cuidadosdocorpo.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 3,
+  "n_headlines": 3,
+  "headlines": [
+    "Neuropatia não é causada por falta de vitamina. Conheça o verdadeiro motivo da neuropatia.",
+    "A Neuropatia não é causada pela falta de vitamina - Faça isso para aliviar.",
+    "Dormência ou queimação nos pés (neuropatia) após os 50 pode ter uma única causa."
+  ],
+  "max_gravity": 85,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 85,
+      "ad_id": "5717567687",
+      "last_seen": "2026-12-04"
+    }
+  },
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-18",
+  "movimentos": {
+    "lancando": [
+      "5765196710"
+    ],
+    "parado": [
+      "5724652344",
+      "5717567687"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://cuidadosdocorpo.com/ (HTTP 403 nginx, curl, 19/12; também 403 em 05/12). Anúncio Taboola BR 5765196710 «Neuropatia não é causada por falta de vitamina…» a 0. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5717567687",
+      "network": "Taboola",
+      "gravity": 85,
+      "headline": "Dormência ou queimação nos pés (neuropatia) após os 50 pode ter uma única causa.",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_correiobraziliense_com_br_2026_12_04_b4e9e23b.png"
+    },
+    {
+      "ad_id": "5724652344",
+      "network": "Taboola",
+      "gravity": 25,
+      "headline": "A Neuropatia não é causada pela falta de vitamina - Faça isso para aliviar.",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_globo_com_2026_12_06_6ab2eaa6.png"
+    },
+    {
+      "ad_id": "5765196710",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Neuropatia não é causada por falta de vitamina. Conheça o verdadeiro motivo da neuropatia.",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_globo_com_2026_12_18_341b9356.png"
+    }
+  ],
+  "diff_desde_ontem": "classe parado→lancando; n anúncios agora 3."
+}
