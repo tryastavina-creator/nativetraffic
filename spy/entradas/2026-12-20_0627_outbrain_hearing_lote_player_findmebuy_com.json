@@ -1,0 +1,125 @@
+{
+  "data_coleta": "2026-12-20",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "findmebuy.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola",
+    "Outbrain"
+  ],
+  "n_anuncios": 6,
+  "n_headlines": 3,
+  "headlines": [
+    "Testsieger 2026: Welche Akku-Hörgeräte sind die besten? Hier sind die Ergebnisse.",
+    "Testsieger 2026: Welche Hörgeräte sind die Besten? Hier die Ergebnisse",
+    "Testsieger 2026: Die besten wiederaufladbaren Hörgeräte im Überblick"
+  ],
+  "max_gravity": 125,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5769924753",
+      "last_seen": "2026-12-19"
+    },
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 125,
+      "ad_id": "5430389579",
+      "last_seen": "2026-12-08"
+    }
+  },
+  "first_seen": "2026-09-25",
+  "last_seen": "2026-12-19",
+  "movimentos": {
+    "lancando": [
+      "5769924753"
+    ],
+    "parado": [
+      "5430389579",
+      "5462744673",
+      "5428813140",
+      "5731473158",
+      "5700920602"
+    ]
+  },
+  "dominios_ligados": [
+    "resultssuggestions.com"
+  ],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://www.findmebuy.com/ (HTTP 200, curl, 20/12): página de arbitragem de busca «Findmebuy»: «For advertisers: Traffic to this site originates from social media campaigns. Special URL criteria must be met in order to display search ads.» Já estava no master (hearing). Anúncio novo Taboola DE 5769924753 «Testsieger 2026: Welche Akku-Hörgeräte sind die besten? Hier sind die Ergebnisse.» (0). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5430389579",
+      "network": "Outbrain",
+      "gravity": 125,
+      "headline": "Testsieger 2026: Welche Hörgeräte sind die Besten? Hier die Ergebnisse",
+      "first_seen": "2026-09-25",
+      "last_seen": "2026-12-08",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_newrepublic_com_2026_09_25_d2a49862.webp"
+    },
+    {
+      "ad_id": "5462744673",
+      "network": "Outbrain",
+      "gravity": 97,
+      "headline": "Testsieger 2026: Welche Hörgeräte sind die Besten? Hier die Ergebnisse",
+      "first_seen": "2026-10-02",
+      "last_seen": "2026-12-08",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_newrepublic_com_2026_10_02_1a6eb52f.webp"
+    },
+    {
+      "ad_id": "5428813140",
+      "network": "Outbrain",
+      "gravity": 72,
+      "headline": "Testsieger 2026: Welche Hörgeräte sind die Besten? Hier die Ergebnisse",
+      "first_seen": "2026-09-25",
+      "last_seen": "2026-12-08",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_otempo_com_br_2026_09_25_8acede94.webp"
+    },
+    {
+      "ad_id": "5769924753",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Testsieger 2026: Welche Akku-Hörgeräte sind die besten? Hier sind die Ergebnisse.",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_khan_co_kr_2026_12_19_a67b4e1c.jpg"
+    },
+    {
+      "ad_id": "5731473158",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Testsieger 2026: Welche Akku-Hörgeräte sind die besten? Hier sind die Ergebnisse.",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_as_com_2026_12_08_7460f9fc.jpg"
+    },
+    {
+      "ad_id": "5700920602",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Testsieger 2026: Die besten wiederaufladbaren Hörgeräte im Überblick",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_courier-journal_com_2026_11_29_0e577cc2.png"
+    }
+  ],
+  "diff_desde_ontem": "classe parado→lancando; n anúncios agora 6."
+}
