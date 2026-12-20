@@ -1,0 +1,519 @@
+{
+  "data_coleta": "2026-12-20",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "naturacomfort.com",
+  "status": "escalando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain",
+    "Taboola",
+    "AdsKeeper"
+  ],
+  "n_anuncios": 37,
+  "n_headlines": 8,
+  "headlines": [
+    "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+    "Neurolog pilnie wzywa ludzi z neuropatią i bólami nerwów: Przestańcie to natychmiast robić",
+    "Koniec z uczuciem porażenia prądem: Prosta metoda na ból nerwów i neuropatię",
+    "Neurolodzy pilnie wzywają seniorów z neuropatią: Przestańcie jeść te 3 pokarmy",
+    "1. Neuropatia nie jest skutkiem starzenia się. Poznaj prawdziwego wroga drętwiejących stóp",
+    "Neuropatia nie wynika z niedoboru witamin z grupy B (Poznaj prawdziwego wroga)",
+    "Neuropatia zniknie w ciągu 2 dni! Dostępne w każdej aptece, a nazywa się...",
+    "1/2 szklanki każdego ranka szybko eliminuje neuropatię!"
+  ],
+  "max_gravity": 2716,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 2716,
+      "ad_id": "5230043727",
+      "last_seen": "2026-12-19"
+    },
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 1678,
+      "ad_id": "5314359693",
+      "last_seen": "2026-12-19"
+    },
+    "adskeeper": {
+      "network": "AdsKeeper",
+      "gravity": 220,
+      "ad_id": "5743796426",
+      "last_seen": "2026-12-13"
+    }
+  },
+  "first_seen": "2026-08-14",
+  "last_seen": "2026-12-19",
+  "movimentos": {
+    "escalando": [
+      "5230043727",
+      "5314359693",
+      "5230074106",
+      "5230636733",
+      "5230097006"
+    ],
+    "volumando": [
+      "5315300313",
+      "5230104292",
+      "5314360911"
+    ],
+    "parado": [
+      "5749308226",
+      "5314758989",
+      "5232829693",
+      "5740317172",
+      "5740317069",
+      "5740800520",
+      "5740316471",
+      "5749314376",
+      "5749308992",
+      "5748901086",
+      "5743796426",
+      "5746121013",
+      "5740803077",
+      "5740803317",
+      "5740803390",
+      "5230073493",
+      "5232171201",
+      "5705447455",
+      "5230052044",
+      "5718298307",
+      "5230282604",
+      "5230739917",
+      "5230079794",
+      "5230063301",
+      "5230064155",
+      "5703063786",
+      "5704567415"
+    ],
+    "testando": [
+      "5314760673",
+      "5230080008"
+    ]
+  },
+  "dominios_ligados": [
+    "adskeeper.co.uk",
+    "candy.ai",
+    "dailycarepro.com",
+    "serenatura24.com",
+    "solveclocktext.space",
+    "washbosswhale.beauty",
+    "yournaturalharmony.com"
+  ],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://naturacomfort.com/ devolveu HTTP 403 (nginx) no acesso direto (curl, 02/12). Oferta não legível. Anúncios AdsKeeper PL «Neuropatia zniknie w ciągu 2 dni!…» e «1/2 szklanki każdego ranka szybko eliminuje neuropatię!». Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5230043727",
+      "network": "Outbrain",
+      "gravity": 2716,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-19",
+      "movimento": "escalando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_disclose_tv_2026_08_14_9de77c2b.webp"
+    },
+    {
+      "ad_id": "5314359693",
+      "network": "Taboola",
+      "gravity": 1678,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-09-01",
+      "last_seen": "2026-12-19",
+      "movimento": "escalando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_09_01_914851bd.png"
+    },
+    {
+      "ad_id": "5230097006",
+      "network": "Outbrain",
+      "gravity": 1191,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-18",
+      "movimento": "escalando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_08_14_091e3df9.webp"
+    },
+    {
+      "ad_id": "5230074106",
+      "network": "Outbrain",
+      "gravity": 419,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-19",
+      "movimento": "escalando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_08_14_b82c9cde.webp"
+    },
+    {
+      "ad_id": "5315300313",
+      "network": "Taboola",
+      "gravity": 279,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-09-01",
+      "last_seen": "2026-12-19",
+      "movimento": "volumando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_09_01_34dae5e0.jpg"
+    },
+    {
+      "ad_id": "5230636733",
+      "network": "Outbrain",
+      "gravity": 230,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-19",
+      "movimento": "escalando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_fussball_news_2026_08_14_8406dfe5.webp"
+    },
+    {
+      "ad_id": "5743796426",
+      "network": "AdsKeeper",
+      "gravity": 220,
+      "headline": "Neurolodzy pilnie wzywają seniorów z neuropatią: Przestańcie jeść te 3 pokarmy",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_newsyou_info_2026_12_12_a4c82835.webp"
+    },
+    {
+      "ad_id": "5230052044",
+      "network": "Outbrain",
+      "gravity": 156,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-05",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_08_14_92292a82.webp"
+    },
+    {
+      "ad_id": "5230073493",
+      "network": "Outbrain",
+      "gravity": 136,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-07",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_08_14_550fe8f3.webp"
+    },
+    {
+      "ad_id": "5230282604",
+      "network": "Outbrain",
+      "gravity": 125,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-04",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_eurozpravy_cz_2026_08_14_28519a92.webp"
+    },
+    {
+      "ad_id": "5230104292",
+      "network": "Outbrain",
+      "gravity": 113,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-19",
+      "movimento": "volumando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_08_14_ccdf0074.webp"
+    },
+    {
+      "ad_id": "5314360911",
+      "network": "Taboola",
+      "gravity": 104,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-09-01",
+      "last_seen": "2026-12-19",
+      "movimento": "volumando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_09_01_ebd31bd0.jpg"
+    },
+    {
+      "ad_id": "5230079794",
+      "network": "Outbrain",
+      "gravity": 81,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-03",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_08_14_9c871aff.webp"
+    },
+    {
+      "ad_id": "5230063301",
+      "network": "Outbrain",
+      "gravity": 75,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-03",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_nenaghlive_ie_2026_08_14_01f923ab.webp"
+    },
+    {
+      "ad_id": "5749314376",
+      "network": "AdsKeeper",
+      "gravity": 72,
+      "headline": "Neurolodzy pilnie wzywają seniorów z neuropatią: Przestańcie jeść te 3 pokarmy",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_newsyou_info_2026_12_13_7dab8e31.webp"
+    },
+    {
+      "ad_id": "5232171201",
+      "network": "Outbrain",
+      "gravity": 72,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-08-15",
+      "last_seen": "2026-12-07",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_08_15_ae018b4d.webp"
+    },
+    {
+      "ad_id": "5314758989",
+      "network": "Taboola",
+      "gravity": 60,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-09-01",
+      "last_seen": "2026-12-16",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_09_01_afcc3d8c.png"
+    },
+    {
+      "ad_id": "5314760673",
+      "network": "Taboola",
+      "gravity": 59,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-09-01",
+      "last_seen": "2026-12-18",
+      "movimento": "testando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_09_01_b70a2378.png"
+    },
+    {
+      "ad_id": "5230739917",
+      "network": "Outbrain",
+      "gravity": 50,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-03",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_fussball_news_2026_08_14_1de89ebb.webp"
+    },
+    {
+      "ad_id": "5230064155",
+      "network": "Outbrain",
+      "gravity": 50,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-03",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_nenaghlive_ie_2026_08_14_dd64b15b.webp"
+    },
+    {
+      "ad_id": "5230080008",
+      "network": "Outbrain",
+      "gravity": 46,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-17",
+      "movimento": "testando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_08_14_23368926.webp"
+    },
+    {
+      "ad_id": "5703063786",
+      "network": "AdsKeeper",
+      "gravity": 40,
+      "headline": "Neuropatia zniknie w ciągu 2 dni! Dostępne w każdej aptece, a nazywa się...",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_newsyou_info_2026_11_30_60074f3e.webp"
+    },
+    {
+      "ad_id": "5232829693",
+      "network": "Outbrain",
+      "gravity": 28,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-08-16",
+      "last_seen": "2026-12-16",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_dailyecho_co_uk_2026_08_16_1c9bef7b.webp"
+    },
+    {
+      "ad_id": "5749308992",
+      "network": "AdsKeeper",
+      "gravity": 25,
+      "headline": "Neurolodzy pilnie wzywają seniorów z neuropatią: Przestańcie jeść te 3 pokarmy",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_fastpic_org_2026_12_13_2ec2744e.webp"
+    },
+    {
+      "ad_id": "5704567415",
+      "network": "AdsKeeper",
+      "gravity": 21,
+      "headline": "1/2 szklanki każdego ranka szybko eliminuje neuropatię!",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_fastpic_org_2026_12_01_b1d7ec1f.webp"
+    },
+    {
+      "ad_id": "5748901086",
+      "network": "AdsKeeper",
+      "gravity": 15,
+      "headline": "1. Neuropatia nie jest skutkiem starzenia się. Poznaj prawdziwego wroga drętwiejących stóp",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_fastpic_org_2026_12_13_4e350c47.webp"
+    },
+    {
+      "ad_id": "5705447455",
+      "network": "AdsKeeper",
+      "gravity": 4,
+      "headline": "Neuropatia zniknie w ciągu 2 dni! Dostępne w każdej aptece, a nazywa się...",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_fastpic_org_2026_12_01_0abaf5fa.webp"
+    },
+    {
+      "ad_id": "5740317172",
+      "network": "AdsKeeper",
+      "gravity": 2,
+      "headline": "Koniec z uczuciem porażenia prądem: Prosta metoda na ból nerwów i neuropatię",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_fastpic_org_2026_12_11_38ee91a1.webp"
+    },
+    {
+      "ad_id": "5740316471",
+      "network": "AdsKeeper",
+      "gravity": 2,
+      "headline": "Koniec z uczuciem porażenia prądem: Prosta metoda na ból nerwów i neuropatię",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_fastpic_org_2026_12_11_5189d414.webp"
+    },
+    {
+      "ad_id": "5749308226",
+      "network": "AdsKeeper",
+      "gravity": 1,
+      "headline": "Neurolog pilnie wzywa ludzi z neuropatią i bólami nerwów: Przestańcie to natychmiast robić",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "movimento": "parado",
+      "angle_id": "NEURO-A4",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_fastpic_org_2026_12_13_0941961c.webp"
+    },
+    {
+      "ad_id": "5740317069",
+      "network": "AdsKeeper",
+      "gravity": 1,
+      "headline": "Koniec z uczuciem porażenia prądem: Prosta metoda na ból nerwów i neuropatię",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_fastpic_org_2026_12_11_7be25793.webp"
+    },
+    {
+      "ad_id": "5740800520",
+      "network": "AdsKeeper",
+      "gravity": 1,
+      "headline": "Koniec z uczuciem porażenia prądem: Prosta metoda na ból nerwów i neuropatię",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_fastpic_org_2026_12_11_fc164390.webp"
+    },
+    {
+      "ad_id": "5746121013",
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "headline": "Neurolodzy pilnie wzywają seniorów z neuropatią: Przestańcie jeść te 3 pokarmy",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_fastpic_org_2026_12_12_3617bdfb.webp"
+    },
+    {
+      "ad_id": "5740803077",
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "headline": "Neuropatia nie wynika z niedoboru witamin z grupy B (Poznaj prawdziwego wroga)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_fastpic_org_2026_12_11_0de705c8.webp"
+    },
+    {
+      "ad_id": "5740803317",
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "headline": "Neuropatia nie wynika z niedoboru witamin z grupy B (Poznaj prawdziwego wroga)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_newsyou_info_2026_12_11_6d009be4.webp"
+    },
+    {
+      "ad_id": "5740803390",
+      "network": "AdsKeeper",
+      "gravity": 0,
+      "headline": "Neuropatia nie wynika z niedoboru witamin z grupy B (Poznaj prawdziwego wroga)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_newsyou_info_2026_12_11_5da5c784.webp"
+    },
+    {
+      "ad_id": "5718298307",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Brnenie, necitlivosť v nohách a rukách? Používajte to",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pinkun_com_2026_12_05_420fddf8.jpg"
+    }
+  ],
+  "diff_desde_ontem": "máx. gravidade 1933→2716; n anúncios agora 37."
+}
