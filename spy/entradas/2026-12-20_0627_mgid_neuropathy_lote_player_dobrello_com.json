@@ -1,0 +1,54 @@
+{
+  "data_coleta": "2026-12-20",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "dobrello.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Mgid"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Neuropatia: to nie brak witaminy B. Poznaj prawdziwego wroga (przestań to robić)"
+  ],
+  "max_gravity": 90,
+  "gravity_por_rede": {
+    "mgid": {
+      "network": "Mgid",
+      "gravity": 90,
+      "ad_id": "5766624778",
+      "last_seen": "2026-12-19"
+    }
+  },
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
+  "movimentos": {
+    "lancando": [
+      "5766624778"
+    ]
+  },
+  "dominios_ligados": [
+    "bacanomart.com"
+  ],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://dobrello.com/ (HTTP 200, curl, 20/12): loja Shopify polonesa «Dobrello | Innowacyjne produkty i płatność za pobraniem» (pagamento na entrega), multitema: vedante, aquecedores, repelente, riscos de pintura, armários, facas, massageador de tornozelo Tobivia, luzes de Natal. Empresa no rodapé: Mdm Lojas Virtuais (CNPJ brasileiro), centro de distribuição em Varsóvia. Nenhum produto de neuropatia visível na raiz nem no sitemap de produtos (o anúncio deve levar a uma página interna, não aberta). Player novo em neuropathy: Mgid PL 5766624778 «Neuropatia: to nie brak witaminy B. Poznaj prawdziwego wroga (przestań to robić)» 90 / 180. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5766624778",
+      "network": "Mgid",
+      "gravity": 90,
+      "headline": "Neuropatia: to nie brak witaminy B. Poznaj prawdziwego wroga (przestań to robić)",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_klikhijau_com_2026_12_18_a2ef3b9a.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-20."
+}
