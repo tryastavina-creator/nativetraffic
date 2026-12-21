@@ -1,0 +1,68 @@
+{
+  "data_coleta": "2026-12-21",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "dobrello.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Mgid",
+    "AdsKeeper"
+  ],
+  "n_anuncios": 2,
+  "n_headlines": 1,
+  "headlines": [
+    "Neuropatia: to nie brak witaminy B. Poznaj prawdziwego wroga (przestań to robić)"
+  ],
+  "max_gravity": 90,
+  "gravity_por_rede": {
+    "mgid": {
+      "network": "Mgid",
+      "gravity": 90,
+      "ad_id": "5766624778",
+      "last_seen": "2026-12-19"
+    }
+  },
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-20",
+  "movimentos": {
+    "lancando": [
+      "5768546960",
+      "5766624778"
+    ]
+  },
+  "dominios_ligados": [
+    "adskeeper.co.uk",
+    "bacanomart.com"
+  ],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://dobrello.com/ (HTTP 200, curl, 21/12): continua a loja Shopify polonesa multitema com pagamento na entrega. Anúncio novo Mgid PL 5768546960 «Neuropatia: to nie brak witaminy B…» 36 / 72. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5766624778",
+      "network": "Mgid",
+      "gravity": 90,
+      "headline": "Neuropatia: to nie brak witaminy B. Poznaj prawdziwego wroga (przestań to robić)",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_klikhijau_com_2026_12_18_a2ef3b9a.webp"
+    },
+    {
+      "ad_id": "5768546960",
+      "network": "Mgid",
+      "gravity": 36,
+      "headline": "Neuropatia: to nie brak witaminy B. Poznaj prawdziwego wroga (przestań to robić)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_barta1_com_2026_12_19_0fb7b533.webp"
+    }
+  ],
+  "diff_desde_ontem": "n anúncios agora 2."
+}
