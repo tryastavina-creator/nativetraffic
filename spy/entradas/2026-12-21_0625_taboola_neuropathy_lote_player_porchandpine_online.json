@@ -1,0 +1,54 @@
+{
+  "data_coleta": "2026-12-21",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "porchandpine.online",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Nerve pain and nerve damage? Try this immediately"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5771598134",
+      "last_seen": "2026-12-20"
+    }
+  },
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "movimentos": {
+    "lancando": [
+      "5771598134"
+    ]
+  },
+  "dominios_ligados": [
+    "healthnervess.online"
+  ],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://porchandpine.online/ (HTTP 200, curl, 21/12): advertorial «Numb, Tingling Feet at Night? 6 Things to Look For in a Foot Massager (And What to Eat)», «Porch & Pine – Practical living after sixty», com links de afiliado; recomenda «MedMassager Foot Massager Classic» com link para a Amazon e ícones de cinnamonnerve.online. Player novo em neuropathy: Taboola BA 5771598134 «Nerve pain and nerve damage? Try this immediately» (0). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5771598134",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Nerve pain and nerve damage? Try this immediately",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_eluniverso_com_2026_12_20_84b9968a.jpg"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-21."
+}
