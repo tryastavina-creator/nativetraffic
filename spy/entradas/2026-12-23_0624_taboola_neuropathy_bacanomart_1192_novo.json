@@ -1,0 +1,33 @@
+{
+  "data_coleta": "2026-12-23",
+  "nicho": "neuropathy",
+  "tipo": "achado",
+  "prioridade": "tendencia_nova",
+  "visao": "A+E",
+  "ad_id": "5733198671",
+  "ad_url": "https://native.anstrex.com/creative/panel/5733198671",
+  "rede": "Taboola",
+  "rede_slug": "taboola",
+  "headline": "Neuropatía: no es falta de vitamina B. Conozca al verdadero enemigo (deje de hacer esto)",
+  "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_oem_com_mx_2026_12_09_7065c143.jpg",
+  "lander_domain": "bacanomart.com",
+  "gravity": 1192,
+  "ad_strength": 10270,
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-21",
+  "dias_entre_primeira_e_ultima": 12,
+  "idioma_inferido": "",
+  "geo_hint": "CO",
+  "tags": "",
+  "search_term": "neuropathy (Translated Text)",
+  "angle_id": "NEURO-A10",
+  "movimento": "escalando",
+  "por_que": "Taboola CO «Neuropatía: no es falta de vitamina B…» 1192 / 10.270. Primeira leitura, novo no master.",
+  "n_anuncios_do_player": 26,
+  "n_headlines_do_player": 5,
+  "gravity_hoje": 1192,
+  "ad_strength_hoje": 10270,
+  "leituras": {
+    "2026-12-23": "1192/10270"
+  }
+}
