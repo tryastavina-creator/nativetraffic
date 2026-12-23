@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-23",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "lp-im.com",
+  "status": "parado",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "הכירו את מכשיר השמיעה שמתאים את עצמו אליכם בזמן אמת"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 0,
+      "ad_id": "5769237571",
+      "last_seen": "2026-12-19"
+    }
+  },
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "movimentos": {
+    "parado": [
+      "5769237571"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://lp-im.com/ (HTTP 200, curl, 23/12): continua o template WordPress «Real Estate - Jupiter X Templates». Sem cartão no pull de 23/12; lançando→parado. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5769237571",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "הכירו את מכשיר השמיעה שמתאים את עצמו אליכם בזמן אמת",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "movimento": "parado",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_ashdodnet_com_2026_12_19_d04ee406.webp"
+    }
+  ],
+  "diff_desde_ontem": "classe lancando→parado; n anúncios agora 1."
+}
