@@ -1,0 +1,33 @@
+{
+  "data_coleta": "2026-12-23",
+  "nicho": "hearing",
+  "tipo": "achado",
+  "prioridade": "tendencia_nova",
+  "visao": "A+C+E+F",
+  "ad_id": "5729254413",
+  "ad_url": "https://native.anstrex.com/creative/panel/5729254413",
+  "rede": "AdsKeeper",
+  "rede_slug": "adskeeper",
+  "headline": "Oppdagelsen om hørselstap og tinnitus gjør legene målløse (prøv det i kveld)",
+  "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_webtvhd_com_2026_12_07_366341dd.webp",
+  "lander_domain": "lphst.com",
+  "gravity": 420,
+  "ad_strength": 1165,
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-22",
+  "dias_entre_primeira_e_ultima": 15,
+  "idioma_inferido": "da",
+  "geo_hint": "NO",
+  "tags": "",
+  "search_term": "tinnitus (Translated Text); hearing (Translated Text)",
+  "angle_id": "HEAR-OUTRO",
+  "movimento": "escalando",
+  "por_que": "AdsKeeper NO «Oppdagelsen om hørselstap og tinnitus gjør legene målløse…» 0 → 420 / 1.165. 420 é o máximo do filtro de tinnitus: leitura única. Host de rastreio, nunca top 3.",
+  "n_anuncios_do_player": 86,
+  "n_headlines_do_player": 7,
+  "gravity_hoje": 420,
+  "ad_strength_hoje": 1165,
+  "leituras": {
+    "2026-12-23": "420/1165"
+  }
+}
