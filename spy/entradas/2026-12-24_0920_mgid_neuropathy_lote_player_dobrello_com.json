@@ -1,0 +1,103 @@
+{
+  "data_coleta": "2026-12-24",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "dobrello.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola",
+    "Mgid",
+    "AdsKeeper"
+  ],
+  "n_anuncios": 4,
+  "n_headlines": 3,
+  "headlines": [
+    "Drętwienie stóp po 60-tce? To nie brak witaminy B",
+    "Walczysz z neuropatią? To nowe urządzenie zaskoczyło lekarzy",
+    "Neuropatia: to nie brak witaminy B. Poznaj prawdziwego wroga (przestań to robić)"
+  ],
+  "max_gravity": 90,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5782238426",
+      "last_seen": "2026-12-23"
+    },
+    "mgid": {
+      "network": "Mgid",
+      "gravity": 90,
+      "ad_id": "5766624778",
+      "last_seen": "2026-12-19"
+    }
+  },
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-23",
+  "movimentos": {
+    "lancando": [
+      "5782238426",
+      "5783375864"
+    ],
+    "parado": [
+      "5768546960",
+      "5766624778"
+    ]
+  },
+  "dominios_ligados": [
+    "adskeeper.co.uk",
+    "bacanomart.com"
+  ],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://dobrello.com/ (HTTP 200, curl, 24/12): voltou a abrir; loja polonesa «Dobrello | Innowacyjne produkty i płatność za pobraniem», multitema. 2 cartões novos a 0 em neuropathy (5782238426 Taboola PL, 5783375864 Mgid PL). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5766624778",
+      "network": "Mgid",
+      "gravity": 90,
+      "headline": "Neuropatia: to nie brak witaminy B. Poznaj prawdziwego wroga (przestań to robić)",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_klikhijau_com_2026_12_18_a2ef3b9a.webp"
+    },
+    {
+      "ad_id": "5768546960",
+      "network": "Mgid",
+      "gravity": 36,
+      "headline": "Neuropatia: to nie brak witaminy B. Poznaj prawdziwego wroga (przestań to robić)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_barta1_com_2026_12_19_0fb7b533.webp"
+    },
+    {
+      "ad_id": "5782238426",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Drętwienie stóp po 60-tce? To nie brak witaminy B",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_12_23_e7409f96.jpg"
+    },
+    {
+      "ad_id": "5783375864",
+      "network": "Mgid",
+      "gravity": 0,
+      "headline": "Walczysz z neuropatią? To nowe urządzenie zaskoczyło lekarzy",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_brevenews_com_2026_12_23_ec7fa7fe.webp"
+    }
+  ],
+  "diff_desde_ontem": "n anúncios agora 4."
+}
