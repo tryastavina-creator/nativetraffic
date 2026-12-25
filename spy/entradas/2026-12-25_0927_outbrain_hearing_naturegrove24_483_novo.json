@@ -1,0 +1,33 @@
+{
+  "data_coleta": "2026-12-25",
+  "nicho": "hearing",
+  "tipo": "achado",
+  "prioridade": "teste_promissor",
+  "visao": "A+E",
+  "ad_id": "5782047759",
+  "ad_url": "https://native.anstrex.com/creative/panel/5782047759",
+  "rede": "Outbrain",
+  "rede_slug": "outbrain",
+  "headline": "Problémy se sluchem? Užívejte toto jednou denně večer",
+  "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_pnp_de_2026_12_23_db1980f2.webp",
+  "lander_domain": "naturegrove24.com",
+  "gravity": 483,
+  "ad_strength": 966,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "dias_entre_primeira_e_ultima": "",
+  "idioma_inferido": "cs",
+  "geo_hint": "CZ",
+  "tags": "",
+  "search_term": "hearing (Translated Text)",
+  "angle_id": "HEAR-OUTRO",
+  "movimento": "escalando",
+  "por_que": "Outbrain CZ «Problémy se sluchem? Užívejte toto jednou denně večer» 483 / 966. Primeira leitura e pulso 2×: não conta.",
+  "n_anuncios_do_player": 68,
+  "n_headlines_do_player": 12,
+  "gravity_hoje": 483,
+  "ad_strength_hoje": 966,
+  "leituras": {
+    "2026-12-25": "483/966"
+  }
+}
