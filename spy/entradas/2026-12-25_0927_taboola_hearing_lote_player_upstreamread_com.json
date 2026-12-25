@@ -1,0 +1,132 @@
+{
+  "data_coleta": "2026-12-25",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "upstreamread.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 7,
+  "n_headlines": 3,
+  "headlines": [
+    "El precio de los audífonos: consulta la lista completa",
+    "Lista de precios de audífonos: lo que deberías saber",
+    "¿Cuánto cuesta un audífono? Aquí tienes la lista"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5787330686",
+      "last_seen": "2026-12-24"
+    }
+  },
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-24",
+  "movimentos": {
+    "lancando": [
+      "5787330686",
+      "5787750422",
+      "5783888911",
+      "5784271407"
+    ],
+    "parado": [
+      "5770836813",
+      "5770392370",
+      "5770580756"
+    ]
+  },
+  "dominios_ligados": [
+    "caffeinecommons.com",
+    "nomads-notebook.com",
+    "perfectadd.art"
+  ],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://upstreamread.com/en (HTTP 200, curl, 20/12): portal de arbitragem em inglês com artigos de lifestyle, autos, finanças e jardim («Getting lost on the internet?»). Player novo em hearing: Taboola ES 5770392370 e 5770580756 «¿Cuánto cuesta un audífono? Aquí tienes la lista» (0). Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5787330686",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "El precio de los audífonos: consulta la lista completa",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_wapa_tv_2026_12_24_d6bba893.jpg"
+    },
+    {
+      "ad_id": "5787750422",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Lista de precios de audífonos: lo que deberías saber",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A13",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_gazetevatan_com_2026_12_24_c15616bd.jpg"
+    },
+    {
+      "ad_id": "5783888911",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "¿Cuánto cuesta un audífono? Aquí tienes la lista",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_europapress_es_2026_12_23_30fd5e89.jpg"
+    },
+    {
+      "ad_id": "5784271407",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "¿Cuánto cuesta un audífono? Aquí tienes la lista",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_dha_com_tr_2026_12_23_f7d72503.jpg"
+    },
+    {
+      "ad_id": "5770836813",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Lista de precios de audífonos: lo que deberías saber",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "movimento": "parado",
+      "angle_id": "HEAR-A13",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_cumhuriyet_com_tr_2026_12_20_86c9571b.jpg"
+    },
+    {
+      "ad_id": "5770392370",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "¿Cuánto cuesta un audífono? Aquí tienes la lista",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_elheraldo_co_2026_12_19_2e1ab9b1.jpg"
+    },
+    {
+      "ad_id": "5770580756",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "¿Cuánto cuesta un audífono? Aquí tienes la lista",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_oem_com_mx_2026_12_19_ad33e58a.jpg"
+    }
+  ],
+  "diff_desde_ontem": "n anúncios agora 7."
+}
