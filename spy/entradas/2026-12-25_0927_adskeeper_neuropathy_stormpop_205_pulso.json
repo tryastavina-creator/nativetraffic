@@ -1,0 +1,33 @@
+{
+  "data_coleta": "2026-12-25",
+  "nicho": "neuropathy",
+  "tipo": "achado",
+  "prioridade": "teste_promissor",
+  "visao": "A+D",
+  "ad_id": "5782679607",
+  "ad_url": "https://native.anstrex.com/creative/panel/5782679607",
+  "rede": "AdsKeeper",
+  "rede_slug": "adskeeper",
+  "headline": "Eksperci: Prosta technika łagodzi przewlekły ból nerwowy (wypróbuj to)",
+  "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_newsyou_info_2026_12_23_2c27db2f.webp",
+  "lander_domain": "stormpop.fun",
+  "gravity": 205,
+  "ad_strength": 410,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
+  "dias_entre_primeira_e_ultima": 1,
+  "idioma_inferido": "",
+  "geo_hint": "PL",
+  "tags": "",
+  "search_term": "nerve (Translated Text)",
+  "angle_id": "NEURO-OUTRO",
+  "movimento": "lancando",
+  "por_que": "AdsKeeper PL «Eksperci: Prosta technika łagodzi przewlekły ból nerwowy (wypróbuj to)» 205 / 410: pulso 2×, não conta. Player novo de 24/12.",
+  "n_anuncios_do_player": 4,
+  "n_headlines_do_player": 2,
+  "gravity_hoje": 205,
+  "ad_strength_hoje": 410,
+  "leituras": {
+    "2026-12-25": "205/410"
+  }
+}
