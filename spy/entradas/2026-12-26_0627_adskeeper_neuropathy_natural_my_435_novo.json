@@ -1,0 +1,33 @@
+{
+  "data_coleta": "2026-12-26",
+  "nicho": "neuropathy",
+  "tipo": "achado",
+  "prioridade": "teste_promissor",
+  "visao": "A+E",
+  "ad_id": "5648928036",
+  "ad_url": "https://native.anstrex.com/creative/panel/5648928036",
+  "rede": "AdsKeeper",
+  "rede_slug": "adskeeper",
+  "headline": "Zsibbadnak a kezek? Ez neuropátia! Íme, hogyan szabadulhatsz meg tőle",
+  "thumbnail_url": "https://appresources.anstrex.com/thumbnails/adskeeper_nastol_com_ua_2026_11_16_7d61e62b.webp",
+  "lander_domain": "natural-my.click",
+  "gravity": 435,
+  "ad_strength": 896,
+  "first_seen": "2026-11-16",
+  "last_seen": "2026-12-24",
+  "dias_entre_primeira_e_ultima": 38,
+  "idioma_inferido": "",
+  "geo_hint": "HU",
+  "tags": "",
+  "search_term": "neuropathy (Translated Text)",
+  "angle_id": "NEURO-OUTRO",
+  "movimento": "escalando",
+  "por_que": "AdsKeeper HU «Zsibbadnak a kezek? Ez neuropátia!…» 435 / 896. Novo no master, primeira leitura: precisa repetir. lançando→escalando.",
+  "n_anuncios_do_player": 5,
+  "n_headlines_do_player": 4,
+  "gravity_hoje": 435,
+  "ad_strength_hoje": 896,
+  "leituras": {
+    "2026-12-26": "435/896"
+  }
+}
