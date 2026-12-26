@@ -1,0 +1,33 @@
+{
+  "data_coleta": "2026-12-26",
+  "nicho": "hearing",
+  "tipo": "achado",
+  "prioridade": "teste_promissor",
+  "visao": "A+E+G",
+  "ad_id": "5195262766",
+  "ad_url": "https://native.anstrex.com/creative/panel/5195262766",
+  "rede": "Outbrain",
+  "rede_slug": "outbrain",
+  "headline": "Babkina metóda na problémy so sluchom. Užívajte ho raz denne",
+  "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_eurozpravy_cz_2026_08_03_ded4a118.webp",
+  "lander_domain": "naturegrove24.com",
+  "gravity": 1662,
+  "ad_strength": 6981,
+  "first_seen": "2026-08-03",
+  "last_seen": "2026-12-25",
+  "dias_entre_primeira_e_ultima": 144,
+  "idioma_inferido": "sk",
+  "geo_hint": "SK",
+  "tags": "",
+  "search_term": "hearing (Translated Text)",
+  "angle_id": "HEAR-A8",
+  "movimento": "escalando",
+  "por_que": "Outbrain SK «Babkina metóda na problémy so sluchom…» 1662 / 6.981. Novo no master, primeira leitura: precisa repetir.",
+  "n_anuncios_do_player": 72,
+  "n_headlines_do_player": 12,
+  "gravity_hoje": 1662,
+  "ad_strength_hoje": 6981,
+  "leituras": {
+    "2026-12-26": "1662/6981"
+  }
+}
