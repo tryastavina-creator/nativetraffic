@@ -1,0 +1,33 @@
+{
+  "data_coleta": "2026-12-26",
+  "nicho": "hearing",
+  "tipo": "achado",
+  "prioridade": "teste_promissor",
+  "visao": "C",
+  "ad_id": "5790286054",
+  "ad_url": "https://native.anstrex.com/creative/panel/5790286054",
+  "rede": "Taboola",
+  "rede_slug": "taboola",
+  "headline": "Koľko stojí načúvací prístroj? Tu je zoznam",
+  "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_12_25_b7235790.jpg",
+  "lander_domain": "pocketnotebooked.com",
+  "gravity": 85,
+  "ad_strength": 170,
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "dias_entre_primeira_e_ultima": "",
+  "idioma_inferido": "sk",
+  "geo_hint": "SK",
+  "tags": "",
+  "search_term": "hearing (Translated Text)",
+  "angle_id": "HEAR-OUTRO",
+  "movimento": "lancando",
+  "por_que": "Taboola SK «Koľko stojí načúvací prístroj? Tu je zoznam» 85 / 170. Player novo (portal de conteúdo). O filtro tinha excluído SK e BG; corrigido.",
+  "n_anuncios_do_player": 4,
+  "n_headlines_do_player": 4,
+  "gravity_hoje": 85,
+  "ad_strength_hoje": 170,
+  "leituras": {
+    "2026-12-26": "85/170"
+  }
+}
