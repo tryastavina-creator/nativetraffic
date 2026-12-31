@@ -578,3 +578,12 @@
 - **Landers:** 43 de 43; nenhum em branco. health-to.online 403; lipnumb.online 200 (protetores auriculares para músicos, FR); smartgadgetsexperts.com 200 (raiz genérica); mistluckky.site 403.
 - **Filtro de nicho:** hearing sem excluídos; neuropathy excluiu sobiologia.com.br ×2. Correção: «כאבי עצבים» adicionado em NEURO_KEEP_RE (smartgadgetsexperts.com); snapshots de 29/12 restaurados e analyze reexecutado.
 - Canal do agente: claude/cool-cori-tak1yt em 2c3382a (25/11), sem spy/.
+
+## Coleta (2026-12-31)
+- Base de comparação: 30/12. Date Range: **2026-12-01 a 2026-12-30** (C ≥ 2026-12-24; F ≥ 2026-12-17). Classes: parado = última vista ≤ 27/12; lançando = first_seen ≥ 24/12. Scripts _1231 gerados dos _1230 com notas_1231/mk.py; sem datas 32/12 ou de janeiro. make_task_landers_1231.py usa o cabeçalho de coleta_2026-12-19. Snapshots master/players_2026-12-30 conferidos com cmp. Login uma vez com o login salvo, sem código e sem Cloudflare. O coletor viu instruções escondidas para agentes nas páginas e ignorou. Analyze com o python3 do sistema.
+- 31/12: hearing 14 visões, 201 linhas (91 únicos; E|tinnitus 6); neuropathy 19 visões, 225 linhas (109 únicos). E|nerve usou 299–300 e trouxe 1 anúncio com 300; D|nerve 9.
+- **buyhears:** só na linha OUTLIER, 23191 / 3.789.039 (30/12: 25753 / 3.768.409). Fora do master e do top 3.
+- Tetos: tinnitus 472, hearing 2934 (G|hearing 1582), neuropathy 2504, nerve 300, numbness/tingling 1728. Iguais ao teto: gaes.es 5710101780 2934, audionovabrasil 5059054838 1582 (teto de G), naturegrove24 Mgid 5283780296 472, green-ri 5109869011 2504, naturacomfort 5230043727 1728, money-for-life.net 5784677121 300.
+- **Landers:** 43 de 43; nenhum em branco. moneypost.jp (portal de finanças JP), healthandmatters.com (blog de saúde 45+), evermeadowpress.com (OmniPro OTC hearing aids) e vitalmorgen.de (guia de saúde 50+) responderam 200.
+- **Filtro de nicho:** hearing excluiu thisiscm.com (notícia VN), pgsrc.com 5000802504 (visão, FI) e tmz.com (audiência judicial); neuropathy excluiu sobiologia.com.br ×2. Correção: «nummen i føttene» adicionado em NEURO_KEEP_RE (lifetechadviser.com 3977863497, NO); snapshots de 30/12 restaurados e analyze reexecutado.
+- Canal do agente: claude/cool-cori-tak1yt em 2c3382a (25/11), sem spy/.
