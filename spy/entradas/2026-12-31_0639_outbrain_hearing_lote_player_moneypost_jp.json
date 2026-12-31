@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-31",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "moneypost.jp",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "聴覚診断分野のエキスパート医師が“耳鳴り薬”を飲まない理由「効果に疑問が残る」「補聴器などの『聴覚リハビリ』が本質的な改善につながる」"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 0,
+      "ad_id": "5808372440",
+      "last_seen": "2026-12-30"
+    }
+  },
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "movimentos": {
+    "lancando": [
+      "5808372440"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ok",
+    "resumo": "https://moneypost.jp/ (HTTP 200, redireciona para www, 31/12): a raiz é o portal japonês de investimentos e negócios マネーポストWEB (Shogakukan); a oferta do anúncio não aparece na raiz. Domínio novo em hearing: Outbrain 5808372440 (geo TJ) «聴覚診断分野のエキスパート医師が“耳鳴り薬”を飲まない理由…» 0 / 0, sobre tinnitus e aparelhos auditivos. Lançando. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5808372440",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "聴覚診断分野のエキスパート医師が“耳鳴り薬”を飲まない理由「効果に疑問が残る」「補聴器などの『聴覚リハビリ』が本質的な改善につながる」",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_news-postseven_com_2026_12_30_576c6da0.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-31."
+}
