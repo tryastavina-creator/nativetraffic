@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-31",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "evermeadowpress.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "If Your TV Keeps Getting Louder, See This Tiny Hearing Aid"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5809994759",
+      "last_seen": "2026-12-30"
+    }
+  },
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "movimentos": {
+    "lancando": [
+      "5809994759"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ok",
+    "resumo": "https://evermeadowpress.com/ (HTTP 200, 31/12): página de anúncio «OmniPro OTC Hearing Aids — $99.90 a Pair». Domínio novo em hearing: Taboola BA 5809994759 «If Your TV Keeps Getting Louder, See This Tiny Hearing Aid» 0 / 0. Lançando. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5809994759",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "If Your TV Keeps Getting Louder, See This Tiny Hearing Aid",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_difundir_org_2026_12_30_bc15faed.jpg"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-31."
+}

@@ -1,0 +1,93 @@
+{
+  "data_coleta": "2026-12-31",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "healthandmatters.com",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 4,
+  "n_headlines": 3,
+  "headlines": [
+    "Šum v ušiach alebo strata sluchu? Objednajte si to za 1€",
+    "Šumy v ušiach alebo strata sluchu? Skúste toto",
+    "Šum v ušiach alebo strata sluchu? Odborníci odporúčajú toto"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5808697217",
+      "last_seen": "2026-12-30"
+    }
+  },
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "movimentos": {
+    "lancando": [
+      "5808697217",
+      "5808697619",
+      "5808698114",
+      "5808895162"
+    ]
+  },
+  "dominios_ligados": [
+    "healthmatters24.com",
+    "naturegrove24.com"
+  ],
+  "funil": {
+    "status": "ok",
+    "resumo": "https://healthandmatters.com/ (HTTP 200, 31/12): blog de saúde «Yours Health Matters», histórias para 45+. Domínio novo em hearing: Taboola SK, 4 anúncios a 0 (5808697217, 5808697619, 5808698114, 5808895162) «Šum v ušiach alebo strata sluchu?…». Mesma imagem (phash 0) de healthmatters24.com. Lançando. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5808697217",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Šum v ušiach alebo strata sluchu? Objednajte si to za 1€",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_12_30_7a8854b6.png"
+    },
+    {
+      "ad_id": "5808697619",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Šumy v ušiach alebo strata sluchu? Skúste toto",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_12_30_187b4e6f.png"
+    },
+    {
+      "ad_id": "5808698114",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Šum v ušiach alebo strata sluchu? Odborníci odporúčajú toto",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_12_30_05e582cf.png"
+    },
+    {
+      "ad_id": "5808895162",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Šum v ušiach alebo strata sluchu? Odborníci odporúčajú toto",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fronda_pl_2026_12_30_5a266e61.png"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-31."
+}

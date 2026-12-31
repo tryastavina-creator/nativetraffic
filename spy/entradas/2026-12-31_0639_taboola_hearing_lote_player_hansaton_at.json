@@ -1,0 +1,147 @@
+{
+  "data_coleta": "2026-12-31",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "hansaton.at",
+  "status": "escalando",
+  "tipo_player": "marca_varejo",
+  "tipo_nota": "Hansaton Áustria (grupo Sonova): lojas, teste online, trial",
+  "redes": [
+    "Taboola",
+    "Mgid"
+  ],
+  "n_anuncios": 8,
+  "n_headlines": 4,
+  "headlines": [
+    "Wien: Ansturm auf KI-Hörgeräte – Das ist die Revolution",
+    "Viele über 50 testen gerade neue, kaum sichtbare Hörgeräte",
+    "Wien: Hansaton sucht 100 Tester für kaum sichtbares Hörgerät",
+    "Viele über 50 testen gerade neue, schweizer Hörgeräte"
+  ],
+  "max_gravity": 330,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 330,
+      "ad_id": "5415274282",
+      "last_seen": "2026-12-30"
+    },
+    "mgid": {
+      "network": "Mgid",
+      "gravity": 0,
+      "ad_id": "5806713292",
+      "last_seen": "2026-12-29"
+    }
+  },
+  "first_seen": "2026-08-25",
+  "last_seen": "2026-12-30",
+  "movimentos": {
+    "escalando": [
+      "5415274282"
+    ],
+    "lancando": [
+      "5804781037",
+      "5806713292"
+    ],
+    "parado": [
+      "5275720040",
+      "5721705686",
+      "5673142206",
+      "5658301056",
+      "5658855139"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {},
+  "anuncios": [
+    {
+      "ad_id": "5415274282",
+      "network": "Taboola",
+      "gravity": 330,
+      "headline": "Wien: Ansturm auf KI-Hörgeräte – Das ist die Revolution",
+      "first_seen": "2026-09-22",
+      "last_seen": "2026-12-30",
+      "movimento": "escalando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_birgun_net_2026_09_22_32b7a17c.jpg"
+    },
+    {
+      "ad_id": "5275720040",
+      "network": "Taboola",
+      "gravity": 231,
+      "headline": "Wien: Hansaton sucht 100 Tester für kaum sichtbares Hörgerät",
+      "first_seen": "2026-08-25",
+      "last_seen": "2026-12-05",
+      "movimento": "parado",
+      "angle_id": "HEAR-A16",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_googlewatchblog_de_2026_08_25_3b41c398.jpg"
+    },
+    {
+      "ad_id": "5804781037",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Wien: Ansturm auf KI-Hörgeräte – Das ist die Revolution",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_pcwelt_de_2026_12_29_62101270.png"
+    },
+    {
+      "ad_id": "5806713292",
+      "network": "Mgid",
+      "gravity": 0,
+      "headline": "Viele über 50 testen gerade neue, kaum sichtbare Hörgeräte",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_derwaechter_net_2026_12_29_305ed778.webp"
+    },
+    {
+      "ad_id": "5721705686",
+      "network": "Mgid",
+      "gravity": 0,
+      "headline": "Viele über 50 testen gerade neue, schweizer Hörgeräte",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_codycrossanswers_info_2026_12_05_40414723.webp"
+    },
+    {
+      "ad_id": "5673142206",
+      "network": "Mgid",
+      "gravity": 0,
+      "headline": "Viele über 50 testen gerade neue, kaum sichtbare Hörgeräte",
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-22",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_pravda-tv_com_2026_11_22_49509b04.webp"
+    },
+    {
+      "ad_id": "5658301056",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Wien: Hansaton sucht 100 Tester für kaum sichtbares Hörgerät",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-18",
+      "movimento": "parado",
+      "angle_id": "HEAR-A16",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_journalistenwatch_com_2026_11_18_c2e8135a.jpg"
+    },
+    {
+      "ad_id": "5658855139",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Wien: Hansaton sucht 100 Tester für kaum sichtbares Hörgerät",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-18",
+      "movimento": "parado",
+      "angle_id": "HEAR-A16",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_turkiyegazetesi_com_tr_2026_11_18_1a151454.jpg"
+    }
+  ],
+  "diff_desde_ontem": "classe volumando→escalando; máx. gravidade 231→330; n anúncios agora 8."
+}
