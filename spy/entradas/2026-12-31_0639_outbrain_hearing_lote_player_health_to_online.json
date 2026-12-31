@@ -1,0 +1,79 @@
+{
+  "data_coleta": "2026-12-31",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "health-to.online",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 3,
+  "n_headlines": 2,
+  "headlines": [
+    "Chirurgen: Einfache Methode lindert Tinnitus – hören Sie damit auf",
+    "Ich kämpfte jahrelang gegen Tinnitus – eine einfache Methode änderte alles"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 0,
+      "ad_id": "5808374594",
+      "last_seen": "2026-12-30"
+    }
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
+  "movimentos": {
+    "lancando": [
+      "5808374594",
+      "5804374931",
+      "5804931655"
+    ]
+  },
+  "dominios_ligados": [
+    "dailylifeinsider.com"
+  ],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://health-to.online/ (HTTP 403 nginx, 30/12): oferta ilegível. Domínio novo em hearing: Outbrain AT 5804374931 e 5804931655 «Ich kämpfte jahrelang gegen Tinnitus – eine einfache Methode änderte alles» 0 / 0. Lançando. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5808374594",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Chirurgen: Einfache Methode lindert Tinnitus – hören Sie damit auf",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_swp_de_2026_12_30_56f42e3a.webp"
+    },
+    {
+      "ad_id": "5804374931",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Ich kämpfte jahrelang gegen Tinnitus – eine einfache Methode änderte alles",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_bild_de_2026_12_29_a8f56bc8.jpg"
+    },
+    {
+      "ad_id": "5804931655",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Ich kämpfte jahrelang gegen Tinnitus – eine einfache Methode änderte alles",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_swp_de_2026_12_29_7a707218.webp"
+    }
+  ],
+  "diff_desde_ontem": "n anúncios agora 3."
+}

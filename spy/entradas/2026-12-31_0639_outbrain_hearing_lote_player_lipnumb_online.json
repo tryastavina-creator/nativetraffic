@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-31",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "lipnumb.online",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Le pire ennemi de la perte auditive et des acouphènes. Lisez ceci dès maintenant"
+  ],
+  "max_gravity": 25,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 25,
+      "ad_id": "5805317100",
+      "last_seen": "2026-12-29"
+    }
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "movimentos": {
+    "lancando": [
+      "5805317100"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ok",
+    "resumo": "https://lipnumb.online/ (HTTP 200, 30/12): página publicitária em francês de protetores auriculares para músicos («Jouez fort. Écoutez longtemps.», 39,95 € o par). Domínio novo em hearing: Outbrain FR 5805317100 «Le pire ennemi de la perte auditive et des acouphènes. Lisez ceci dès maintenant» 0 / 0. Lançando. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5805317100",
+      "network": "Outbrain",
+      "gravity": 25,
+      "headline": "Le pire ennemi de la perte auditive et des acouphènes. Lisez ceci dès maintenant",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_swp_de_2026_12_29_11ae3eeb.webp"
+    }
+  ],
+  "diff_desde_ontem": "máx. gravidade 0→25; n anúncios agora 1."
+}
