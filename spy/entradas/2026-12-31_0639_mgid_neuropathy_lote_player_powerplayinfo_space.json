@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2026-12-31",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "powerplayinfo.space",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Mgid"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Neurolog błaga osoby z neuropatią i bólem nerwów: natychmiast przestańcie to robić!"
+  ],
+  "max_gravity": 60,
+  "gravity_por_rede": {
+    "mgid": {
+      "network": "Mgid",
+      "gravity": 60,
+      "ad_id": "5801087996",
+      "last_seen": "2026-12-30"
+    }
+  },
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-30",
+  "movimentos": {
+    "lancando": [
+      "5801087996"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://powerplayinfo.space/ (HTTP 410 Gone, nginx, 29/12): raiz devolve 410 Gone; oferta ilegível. Domínio novo em neuropathy: Mgid PL 5801087996 «Neurolog błaga osoby z neuropatią i bólem nerwów: natychmiast przestańcie to robić!» 0 / 0 (first_seen 28/12). Lançando. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5801087996",
+      "network": "Mgid",
+      "gravity": 60,
+      "headline": "Neurolog błaga osoby z neuropatią i bólem nerwów: natychmiast przestańcie to robić!",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-30",
+      "movimento": "lancando",
+      "angle_id": "NEURO-A4",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/mgid_chakrirkhobor_com_bd_2026_12_28_0892c355.webp"
+    }
+  ],
+  "diff_desde_ontem": "máx. gravidade 0→60; n anúncios agora 1."
+}
