@@ -1,0 +1,65 @@
+{
+  "data_coleta": "2026-12-31",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "vitalmorgen.de",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 2,
+  "n_headlines": 2,
+  "headlines": [
+    "Erst kribbeln die Füße, dann die Hände: Das steckt wirklich hinter Neuropathie",
+    "Kribbeln und Brennen in den Füßen abends? Diese 1-Minuten-Abendroutine fällt auf"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5810139601",
+      "last_seen": "2026-12-30"
+    }
+  },
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "movimentos": {
+    "lancando": [
+      "5810139601",
+      "5810710136"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ok",
+    "resumo": "https://vitalmorgen.de/ (HTTP 200, 31/12): guia de saúde e bem-estar a partir dos 50. Domínio novo em neuropathy: Taboola DE 5810139601 «Erst kribbeln die Füße, dann die Hände…» e 5810710136 «Kribbeln und Brennen in den Füßen abends?…», ambos 0 / 0. Lançando. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5810139601",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Erst kribbeln die Füße, dann die Hände: Das steckt wirklich hinter Neuropathie",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "movimento": "lancando",
+      "angle_id": "NEURO-A6",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_mopo_de_2026_12_30_ca5a5ea5.jpg"
+    },
+    {
+      "ad_id": "5810710136",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Kribbeln und Brennen in den Füßen abends? Diese 1-Minuten-Abendroutine fällt auf",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "movimento": "lancando",
+      "angle_id": "NEURO-A6",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_wickedlocal_com_2026_12_30_a83f11bf.jpg"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2026-12-31."
+}
