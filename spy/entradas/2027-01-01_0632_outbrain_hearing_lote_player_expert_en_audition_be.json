@@ -1,0 +1,115 @@
+{
+  "data_coleta": "2027-01-01",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "expert-en-audition.be",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 6,
+  "n_headlines": 2,
+  "headlines": [
+    "On recherche 300 Belges pour un appareil auditif quasi invisible",
+    "Ce n'est pas une blague : voici ce qu'un appareil auditif vous coûte vraiment"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 0,
+      "ad_id": "5814615824",
+      "last_seen": "2026-12-31"
+    }
+  },
+  "first_seen": "2026-11-21",
+  "last_seen": "2026-12-31",
+  "movimentos": {
+    "lancando": [
+      "5814615824",
+      "5814615929",
+      "5814617442",
+      "5814618240",
+      "5814620225"
+    ],
+    "parado": [
+      "5669582450"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ilegivel",
+    "resumo": "https://expert-en-audition.be/ (HTTP 522, 01/01): oferta não lida. Já era player de hearing. 5 anúncios novos Outbrain BE a 0: «On recherche 300 Belges pour un appareil auditif quasi invisible» e «Ce n'est pas une blague : voici ce qu'un appareil auditif vous coûte vraiment». Anunciante de aparelhos auditivos, mantido. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5814615824",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "On recherche 300 Belges pour un appareil auditif quasi invisible",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_lequipe_fr_2026_12_31_7dc0126f.webp"
+    },
+    {
+      "ad_id": "5814615929",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Ce n'est pas une blague : voici ce qu'un appareil auditif vous coûte vraiment",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_lequipe_fr_2026_12_31_cd01989d.webp"
+    },
+    {
+      "ad_id": "5814617442",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Ce n'est pas une blague : voici ce qu'un appareil auditif vous coûte vraiment",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_gala_fr_2026_12_31_a003d184.webp"
+    },
+    {
+      "ad_id": "5814618240",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "On recherche 300 Belges pour un appareil auditif quasi invisible",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_gala_fr_2026_12_31_ec86e3bc.webp"
+    },
+    {
+      "ad_id": "5814620225",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "On recherche 300 Belges pour un appareil auditif quasi invisible",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_lequipe_fr_2026_12_31_6ca6f93e.webp"
+    },
+    {
+      "ad_id": "5669582450",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "On recherche 300 Belges pour un appareil auditif quasi invisible",
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-11-21",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_bfmtv_com_2026_11_21_3c3c298a.webp"
+    }
+  ],
+  "diff_desde_ontem": "classe parado→lancando; n anúncios agora 6."
+}
