@@ -1,0 +1,115 @@
+{
+  "data_coleta": "2027-01-01",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "audionovaitalia.it",
+  "status": "escalando",
+  "tipo_player": "marca_varejo",
+  "tipo_nota": "AudioNova Itália (grupo Sonova)",
+  "redes": [
+    "Taboola",
+    "Outbrain"
+  ],
+  "n_anuncios": 5,
+  "n_headlines": 5,
+  "headlines": [
+    "Milano: Apparecchio acustico di ultima generazione: AudioNova cerca 250 tester!",
+    "Torino: Apparecchio acustico di ultima generazione: AudioNova cerca 250 tester!",
+    "Torino: una svolta importante per il mercato degli apparecchi acustici",
+    "Vuoi sentire meglio? Da oggi puoi, prova un apparecchio acustico con AI.",
+    "Milano: Solo per 100 persone! Test dell'udito gratuito per chi ha più di 50 anni"
+  ],
+  "max_gravity": 1178,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 1178,
+      "ad_id": "5159522671",
+      "last_seen": "2026-12-31"
+    },
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 0,
+      "ad_id": "5787675748",
+      "last_seen": "2026-12-24"
+    }
+  },
+  "first_seen": "2026-02-13",
+  "last_seen": "2026-12-31",
+  "movimentos": {
+    "escalando": [
+      "5159522671",
+      "5158892879"
+    ],
+    "lancando": [
+      "5810089387"
+    ],
+    "parado": [
+      "5787675748",
+      "4388488514"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "lido",
+    "resumo": "https://www.audionovaitalia.it/ (HTTP 200, curl, 25/12): «AudioNova Italia - Semplicemente sentire». Já estava no master de hearing. Anúncio novo Outbrain IT 5787675748 «Vuoi sentire meglio? Da oggi puoi, prova un apparecchio acustico con AI.» (0). parado→lançando. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5159522671",
+      "network": "Taboola",
+      "gravity": 1178,
+      "headline": "Milano: Apparecchio acustico di ultima generazione: AudioNova cerca 250 tester!",
+      "first_seen": "2026-07-24",
+      "last_seen": "2026-12-31",
+      "movimento": "escalando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_ilgiornale_it_2026_07_24_87b4fce6.png"
+    },
+    {
+      "ad_id": "5158892879",
+      "network": "Taboola",
+      "gravity": 469,
+      "headline": "Torino: Apparecchio acustico di ultima generazione: AudioNova cerca 250 tester!",
+      "first_seen": "2026-07-24",
+      "last_seen": "2026-12-31",
+      "movimento": "escalando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_fcinternews_it_2026_07_24_57eda7e2.png"
+    },
+    {
+      "ad_id": "4388488514",
+      "network": "Taboola",
+      "gravity": 75,
+      "headline": "Milano: Solo per 100 persone! Test dell'udito gratuito per chi ha più di 50 anni",
+      "first_seen": "2026-02-13",
+      "last_seen": "2026-11-06",
+      "movimento": "parado",
+      "angle_id": "HEAR-A2",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_trattoriusati_com_2026_02_13_b87b8df2.png"
+    },
+    {
+      "ad_id": "5810089387",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Torino: una svolta importante per il mercato degli apparecchi acustici",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_courierpress_com_2026_12_30_154b141f.jpg"
+    },
+    {
+      "ad_id": "5787675748",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Vuoi sentire meglio? Da oggi puoi, prova un apparecchio acustico con AI.",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "movimento": "parado",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_gazzettadiparma_it_2026_12_24_f9f86df7.webp"
+    }
+  ],
+  "diff_desde_ontem": "máx. gravidade 1081→1178; n anúncios agora 5."
+}
