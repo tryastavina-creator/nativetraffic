@@ -587,3 +587,12 @@
 - **Landers:** 43 de 43; nenhum em branco. moneypost.jp (portal de finanças JP), healthandmatters.com (blog de saúde 45+), evermeadowpress.com (OmniPro OTC hearing aids) e vitalmorgen.de (guia de saúde 50+) responderam 200.
 - **Filtro de nicho:** hearing excluiu thisiscm.com (notícia VN), pgsrc.com 5000802504 (visão, FI) e tmz.com (audiência judicial); neuropathy excluiu sobiologia.com.br ×2. Correção: «nummen i føttene» adicionado em NEURO_KEEP_RE (lifetechadviser.com 3977863497, NO); snapshots de 30/12 restaurados e analyze reexecutado.
 - Canal do agente: claude/cool-cori-tak1yt em 2c3382a (25/11), sem spy/.
+
+## Coleta (2027-01-01)
+- Base de comparação: 31/12. Date Range: **2026-12-02 a 2026-12-31** (C ≥ 2026-12-25; F ≥ 2026-12-18). Classes: parado = última vista ≤ 28/12; lançando = first_seen ≥ 25/12. Scripts _0101 gerados dos _1231 com notas_0101/mk.py (datetime, virada do ano). Snapshots master/players_2026-12-31 conferidos com cmp. Login uma vez com o login salvo, sem código; um Cloudflare breve liberou sozinho. Analyze com o python3 do sistema.
+- 01/01: hearing 14 visões, 192 linhas (90 únicos; E|tinnitus 3; E|hearing 9); neuropathy 19 visões, 217 linhas (105 únicos). E|nerve 1; D|nerve 10.
+- **buyhears:** só na linha OUTLIER, 38960 / 3.843.769 (31/12: 23191 / 3.789.039). Fora do master e do top 3.
+- Tetos: tinnitus 558, hearing 2586, neuropathy 1952, nerve 790, numbness/tingling 1338. Iguais ao teto: audionovabrasil 5059054838 2586, lphst.com 5695779061 558 (tinnitus, host), green-ri 5109869011 1952, naturacomfort 5230097006 1338, tadahitasurakeizoku 5606161096 790.
+- **Landers:** 45 de 45; nenhum em branco. femmeactuelle.fr (revista; anúncio de notícia judicial, excluído), portalg5.com.br (portal genérico; anúncio de neuropatia, mantido), expert-en-audition.be (522; aparelhos auditivos, mantido), thenervetimes.online (404), gesundheitsbrief.online (advertorial NervenGold).
+- **Filtro de nicho:** hearing excluiu thisiscm.com (notícia VN), pgsrc.com 5000802504 (visão, FI) e femmeactuelle.fr ×2 (caso Jubillar, «audience» judicial); neuropathy excluiu sobiologia.com.br ×2. Sem correção de filtro.
+- Canal do agente: ver resumo do canal.
