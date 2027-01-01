@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2027-01-01",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "gesundheitsbrief.online",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Kribbeln oder Brennen in Händen und Füßen: Forscher vermuten ein Enzym dahinter."
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5812812637",
+      "last_seen": "2026-12-31"
+    }
+  },
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31",
+  "movimentos": {
+    "lancando": [
+      "5812812637"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ok",
+    "resumo": "https://gesundheitsbrief.online/ (HTTP 200, 01/01): advertorial «NervenGold-Protokoll — Medizinische Dokumentation», sobre formigamento/nervos. Domínio novo em neuropathy: Taboola 5812812637 «Kribbeln oder Brennen in Händen und Füßen: Forscher vermuten ein Enzym dahinter.» 0 / 0. Lançando. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5812812637",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Kribbeln oder Brennen in Händen und Füßen: Forscher vermuten ein Enzym dahinter.",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "movimento": "lancando",
+      "angle_id": "NEURO-A6",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_mobiflip_de_2026_12_31_68e654ca.jpg"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2027-01-01."
+}

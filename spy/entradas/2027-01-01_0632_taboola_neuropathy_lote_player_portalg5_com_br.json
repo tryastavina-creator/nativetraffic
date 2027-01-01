@@ -1,0 +1,78 @@
+{
+  "data_coleta": "2027-01-01",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "portalg5.com.br",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 3,
+  "n_headlines": 1,
+  "headlines": [
+    "Pare a neuropatia: descubra como"
+  ],
+  "max_gravity": 40,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 40,
+      "ad_id": "5760405941",
+      "last_seen": "2026-12-16"
+    }
+  },
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-31",
+  "movimentos": {
+    "lancando": [
+      "5812798596"
+    ],
+    "parado": [
+      "5760405941",
+      "5722194264"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "ok",
+    "resumo": "https://portalg5.com.br/ (HTTP 200, 01/01): portal genérico «Portal G5 – Informação em um clique!», com seção Advertorial. Já era player de neuropathy (first_seen 2026-12-06). Anúncio novo 5812798596 «Pare a neuropatia: descubra como» 0 / 0: anunciante do nicho, mantido. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5760405941",
+      "network": "Taboola",
+      "gravity": 40,
+      "headline": "Pare a neuropatia: descubra como",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_oem_com_mx_2026_12_16_e69441f8.jpg"
+    },
+    {
+      "ad_id": "5722194264",
+      "network": "Taboola",
+      "gravity": 4,
+      "headline": "Pare a neuropatia: descubra como",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "movimento": "parado",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_greenvilleonline_com_2026_12_06_e1e77cfa.jpg"
+    },
+    {
+      "ad_id": "5812798596",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Pare a neuropatia: descubra como",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_clicrbs_com_br_2026_12_31_3cb9f89f.gif"
+    }
+  ],
+  "diff_desde_ontem": "classe parado→lancando; n anúncios agora 3."
+}
