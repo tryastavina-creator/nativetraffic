@@ -1,0 +1,208 @@
+{
+  "data_coleta": "2027-01-02",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "audibene.fr",
+  "status": "escalando",
+  "tipo_player": "marca_varejo",
+  "tipo_nota": "Audibene (marca/lead-gen de aparelhos, grupo WS Audiology)",
+  "redes": [
+    "Outbrain",
+    "Taboola"
+  ],
+  "n_anuncios": 13,
+  "n_headlines": 3,
+  "headlines": [
+    "Que valent ces aides auditives 100% remboursées ?",
+    "Ces aides auditives font fureur auprès des seniors",
+    "Ce que l’intelligence artificielle change vraiment pour votre audition"
+  ],
+  "max_gravity": 292,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 275,
+      "ad_id": "5813127429",
+      "last_seen": "2026-12-31"
+    },
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 292,
+      "ad_id": "5731583971",
+      "last_seen": "2026-12-30"
+    }
+  },
+  "first_seen": "2026-11-05",
+  "last_seen": "2026-12-31",
+  "movimentos": {
+    "lancando": [
+      "5813127429"
+    ],
+    "volumando": [
+      "5731583971",
+      "5601820426"
+    ],
+    "parado": [
+      "5694811986",
+      "5787261410",
+      "5732186012",
+      "5721820836",
+      "5700706092",
+      "5687839781",
+      "5685747957",
+      "5679100695",
+      "5672814914",
+      "5662873042"
+    ]
+  },
+  "dominios_ligados": [
+    "bonne-audition.fr"
+  ],
+  "funil": {},
+  "anuncios": [
+    {
+      "ad_id": "5731583971",
+      "network": "Taboola",
+      "gravity": 292,
+      "headline": "Ces aides auditives font fureur auprès des seniors",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-30",
+      "movimento": "volumando",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_air-journal_fr_2026_12_08_7f163472.png"
+    },
+    {
+      "ad_id": "5601820426",
+      "network": "Taboola",
+      "gravity": 289,
+      "headline": "Que valent ces aides auditives 100% remboursées ?",
+      "first_seen": "2026-11-05",
+      "last_seen": "2026-12-30",
+      "movimento": "volumando",
+      "angle_id": "HEAR-A14",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_benricho_org_2026_11_05_ffb8264c.jpg"
+    },
+    {
+      "ad_id": "5694811986",
+      "network": "Taboola",
+      "gravity": 287,
+      "headline": "Que valent ces aides auditives 100% remboursées ?",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-29",
+      "movimento": "parado",
+      "angle_id": "HEAR-A14",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_benricho_org_2026_11_28_5fa6fad7.png"
+    },
+    {
+      "ad_id": "5813127429",
+      "network": "Outbrain",
+      "gravity": 275,
+      "headline": "Que valent ces aides auditives 100% remboursées ?",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "movimento": "lancando",
+      "angle_id": "HEAR-A14",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_blogspot_com_2026_12_31_164c22e3.webp"
+    },
+    {
+      "ad_id": "5732186012",
+      "network": "Taboola",
+      "gravity": 158,
+      "headline": "Ces aides auditives font fureur auprès des seniors",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-18",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_theseniormag_com_2026_12_08_9e856784.gif"
+    },
+    {
+      "ad_id": "5787261410",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Que valent ces aides auditives 100% remboursées ?",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "movimento": "parado",
+      "angle_id": "HEAR-A14",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_impartialreporter_com_2026_12_24_974b13f8.webp"
+    },
+    {
+      "ad_id": "5721820836",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Que valent ces aides auditives 100% remboursées ?",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "movimento": "parado",
+      "angle_id": "HEAR-A14",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_one_co_il_2026_12_05_46698756.webp"
+    },
+    {
+      "ad_id": "5700706092",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Que valent ces aides auditives 100% remboursées ?",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "movimento": "parado",
+      "angle_id": "HEAR-A14",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_one_co_il_2026_11_29_86edf34f.webp"
+    },
+    {
+      "ad_id": "5687839781",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Que valent ces aides auditives 100% remboursées ?",
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-11-26",
+      "movimento": "parado",
+      "angle_id": "HEAR-A14",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_impartialreporter_com_2026_11_26_0c181713.webp"
+    },
+    {
+      "ad_id": "5685747957",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Que valent ces aides auditives 100% remboursées ?",
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-11-25",
+      "movimento": "parado",
+      "angle_id": "HEAR-A14",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_mundodeportivo_com_2026_11_25_9a8ef42d.webp"
+    },
+    {
+      "ad_id": "5679100695",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Ce que l’intelligence artificielle change vraiment pour votre audition",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-11-23",
+      "movimento": "parado",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_mundodeportivo_com_2026_11_23_f0b10439.webp"
+    },
+    {
+      "ad_id": "5672814914",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Ce que l’intelligence artificielle change vraiment pour votre audition",
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-22",
+      "movimento": "parado",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_maariv_co_il_2026_11_22_e4f4638b.webp"
+    },
+    {
+      "ad_id": "5662873042",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Ces aides auditives font fureur auprès des seniors",
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-11-19",
+      "movimento": "parado",
+      "angle_id": "HEAR-A5",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_ccm_net_2026_11_19_f41d5884.png"
+    }
+  ],
+  "diff_desde_ontem": "classe volumando→escalando; n anúncios agora 13."
+}

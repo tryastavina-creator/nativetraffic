@@ -1,0 +1,52 @@
+{
+  "data_coleta": "2027-01-02",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "audio-zen.pl",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 1,
+  "n_headlines": 1,
+  "headlines": [
+    "Jeśli ktoś ma szumy uszne, powinien to zrobić natychmiast"
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 0,
+      "ad_id": "5817421558",
+      "last_seen": "2027-01-01"
+    }
+  },
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "movimentos": {
+    "lancando": [
+      "5817421558"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "sem_leitura",
+    "resumo": "Domínio novo em hearing (02/01). Taboola PL 5817421558 «Jeśli ktoś ma szumy uszne, powinien to zrobić natychmiast» 0 / 0. Lançando. Na primeira passagem o filtro excluiu o anúncio; «szumy uszne» = zumbido, então o termo foi incluído e o anúncio mantido. A oferta não foi descrita. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5817421558",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Jeśli ktoś ma szumy uszne, powinien to zrobić natychmiast",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_punchng_com_2027_01_01_4b7b5233.png"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2027-01-02."
+}
