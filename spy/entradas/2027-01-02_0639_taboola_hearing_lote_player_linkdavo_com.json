@@ -1,0 +1,91 @@
+{
+  "data_coleta": "2027-01-02",
+  "nicho": "hearing",
+  "tipo": "lote_player",
+  "lander_domain": "linkdavo.com",
+  "status": "escalando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Taboola"
+  ],
+  "n_anuncios": 4,
+  "n_headlines": 2,
+  "headlines": [
+    "Taistelin vuosia tinnitusta vastaan – yksi pieni niksi muutti kaiken",
+    "Kamppailin tinnituksen kanssa vuosia – yksi yksinkertainen menetelmä muutti kaiken"
+  ],
+  "max_gravity": 310,
+  "gravity_por_rede": {
+    "taboola": {
+      "network": "Taboola",
+      "gravity": 310,
+      "ad_id": "5812418021",
+      "last_seen": "2027-01-01"
+    }
+  },
+  "first_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
+  "movimentos": {
+    "lancando": [
+      "5812418021",
+      "5817294688",
+      "5817858464",
+      "5818041019"
+    ]
+  },
+  "dominios_ligados": [
+    "dailylifeinsider.com"
+  ],
+  "funil": {
+    "status": "sem_leitura",
+    "resumo": "Domínio novo em hearing (02/01). Taboola FI 5812418021 «Taistelin vuosia tinnitusta vastaan – yksi pieni niksi muutti kaiken» 310 / 620 (pulso 2×, primeiro dia). Mais 3 anúncios a 0. Escalando. O arquivo landers.txt só registra o domínio; a oferta não foi descrita. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5812418021",
+      "network": "Taboola",
+      "gravity": 310,
+      "headline": "Taistelin vuosia tinnitusta vastaan – yksi pieni niksi muutti kaiken",
+      "first_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_askelterveyteen_com_2026_12_31_5006a77a.jpg"
+    },
+    {
+      "ad_id": "5817294688",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Kamppailin tinnituksen kanssa vuosia – yksi yksinkertainen menetelmä muutti kaiken",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_gossiplankanews_com_2027_01_01_0a5a4e54.jpg"
+    },
+    {
+      "ad_id": "5817858464",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Taistelin vuosia tinnitusta vastaan – yksi pieni niksi muutti kaiken",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_hirunews_lk_2027_01_01_5747b0d0.jpg"
+    },
+    {
+      "ad_id": "5818041019",
+      "network": "Taboola",
+      "gravity": 0,
+      "headline": "Taistelin vuosia tinnitusta vastaan – yksi pieni niksi muutti kaiken",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "movimento": "lancando",
+      "angle_id": "HEAR-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/taboola_watchers_news_2027_01_01_a4cd1b40.jpg"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2027-01-02."
+}
