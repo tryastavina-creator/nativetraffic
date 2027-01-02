@@ -596,3 +596,13 @@
 - **Landers:** 45 de 45; nenhum em branco. femmeactuelle.fr (revista; anúncio de notícia judicial, excluído), portalg5.com.br (portal genérico; anúncio de neuropatia, mantido), expert-en-audition.be (522; aparelhos auditivos, mantido), thenervetimes.online (404), gesundheitsbrief.online (advertorial NervenGold).
 - **Filtro de nicho:** hearing excluiu thisiscm.com (notícia VN), pgsrc.com 5000802504 (visão, FI) e femmeactuelle.fr ×2 (caso Jubillar, «audience» judicial); neuropathy excluiu sobiologia.com.br ×2. Sem correção de filtro.
 - Canal do agente: ver resumo do canal.
+
+## Coleta (2027-01-02)
+- Base de comparação: 01/01. Date Range: **2026-12-03 a 2027-01-01** (C ≥ 2026-12-26; F ≥ 2026-12-19). Classes: parado = última vista ≤ 29/12; lançando = first_seen ≥ 26/12. Scripts _0102 gerados dos _0101 com notas_0102/mk.py. Snapshots master/players_2027-01-01 conferidos com cmp. Sessão existente restaurada; um Cloudflare inicial liberou sozinho. Analyze com o python3 do sistema.
+- 02/01: hearing 14 visões, 197 linhas (80 únicos; E|tinnitus 6; E|hearing 11); neuropathy 19 visões, 213 linhas (98 únicos). E|nerve 1; D|nerve 8.
+- **buyhears:** só na linha OUTLIER, 25756 / 3.856.321 (01/01: 38960 / 3.843.769). Fora do master e do top 3.
+- Tetos: tinnitus 360, hearing 2318, neuropathy 2231, nerve 915, numbness/tingling 1775. Iguais ao teto: audionovabrasil 5059054838 2318, naturegrove24 5277858275 360 (tinnitus), green-ri 5109869011 2231, naturacomfort 5230043727 1775, tadahitasurakeizoku 5606161096 915.
+- **Landers:** 36 de 36; nenhum em branco. O arquivo só registra o domínio.
+- **Filtro de nicho:** na primeira passagem, hearing excluiu audio-zen.pl 5817421558 «Jeśli ktoś ma szumy uszne, powinien to zrobić natychmiast» (PL, zumbido). Incluído o termo «szumy uszne|szumów usznych|szumy w uszach» em HEAR_KEEP_RE; snapshots de 01/01 restaurados e analyze repetido. Depois disso, hearing excluiu 0 e neuropathy excluiu sobiologia.com.br ×2.
+- Cartão 3888999214 (numbness A): geo «+1» sem nome numa visão; outras visões listam PK.
+- Canal do agente: ver resumo do canal.
