@@ -1,0 +1,88 @@
+{
+  "data_coleta": "2027-01-02",
+  "nicho": "neuropathy",
+  "tipo": "lote_player",
+  "lander_domain": "alrako.top",
+  "status": "lancando",
+  "tipo_player": "oferta_resposta_direta",
+  "tipo_nota": "",
+  "redes": [
+    "Outbrain"
+  ],
+  "n_anuncios": 4,
+  "n_headlines": 1,
+  "headlines": [
+    "Pokud trpíte neuropatií, zkuste to (je to skvělé!)."
+  ],
+  "max_gravity": 0,
+  "gravity_por_rede": {
+    "outbrain": {
+      "network": "Outbrain",
+      "gravity": 0,
+      "ad_id": "5815014320",
+      "last_seen": "2027-01-01"
+    }
+  },
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "movimentos": {
+    "lancando": [
+      "5815014320",
+      "5816982246",
+      "5817488255",
+      "5817753065"
+    ]
+  },
+  "dominios_ligados": [],
+  "funil": {
+    "status": "sem_leitura",
+    "resumo": "Domínio novo em neuropathy (02/01). Outbrain CZ, 4 anúncios a 0: «Pokud trpíte neuropatií, zkuste to (je to skvělé!)». Lançando. O arquivo landers.txt só registra o domínio; a oferta não foi descrita. Nada foi enviado."
+  },
+  "anuncios": [
+    {
+      "ad_id": "5815014320",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Pokud trpíte neuropatií, zkuste to (je to skvělé!).",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_dailyecho_co_uk_2027_01_01_320fd1f1.webp"
+    },
+    {
+      "ad_id": "5816982246",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Pokud trpíte neuropatií, zkuste to (je to skvělé!).",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_olympique-et-lyonnais_com_2027_01_01_c1d5cea9.webp"
+    },
+    {
+      "ad_id": "5817488255",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Pokud trpíte neuropatií, zkuste to (je to skvělé!).",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_boundingintocomics_com_2027_01_01_53c03e99.webp"
+    },
+    {
+      "ad_id": "5817753065",
+      "network": "Outbrain",
+      "gravity": 0,
+      "headline": "Pokud trpíte neuropatií, zkuste to (je to skvělé!).",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "movimento": "lancando",
+      "angle_id": "NEURO-OUTRO",
+      "thumbnail_url": "https://appresources.anstrex.com/thumbnails/outbrain_osthessen-news_de_2027_01_01_61a5a274.webp"
+    }
+  ],
+  "diff_desde_ontem": "Player novo na coleta de 2027-01-02."
+}
