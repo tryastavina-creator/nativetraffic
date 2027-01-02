@@ -23,8 +23,12 @@ Contas: id de conexão, ou `conexão::conta-anunciante` para contas dentro de um
 | Vendas e funil da loja | `GET /api/metrics` → `funnel`, `upsell`, `untracked` · MCP Shopify | funil completo depende da permissão de relatórios da Shopify |
 | Custos Wiio (cobertura, média aprendida) | `GET /api/supplier` | `model.coveredTo` = custos exatos até |
 | Esteira de produtos | `GET /api/esteira` | — |
+| Alertas da Sentinela | `GET /api/sentinela` | só propostas; adiar e configurar exigem login |
 
 ## Escrever (sempre dry run antes; só com aprovação)
+O servidor recusa (403) escrita em campanha pela chave do agente, a menos que o gestor ponha `NT_AGENT_WRITE=on` no Railway.
+Mesmo com ela, `traffic/exclude`, `traffic/link`, configurações, integrações, MCP e exclusões continuam só para quem faz login.
+
 | Função | Rota real | Dry run nativo? |
 |---|---|---|
 | Pausar/ativar campanha | `POST /api/campaigns/status {accountId, campaignId, active}` | **não** |

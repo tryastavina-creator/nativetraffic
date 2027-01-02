@@ -51,7 +51,7 @@ const IC = {
 };
 
 function Badge({ children, cls }: { children: React.ReactNode; cls: string }) {
-  return <span className={`rounded-md px-1.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide ${cls}`}>{children}</span>;
+  return <span className={`rounded-md px-1.5 py-0.5 text-[11px] font-semibold ${cls}`}>{children}</span>;
 }
 
 function Thumb({ p, size = "h-14 w-16" }: { p: Product; size?: string }) {
@@ -121,7 +121,7 @@ function Card({
       aria-label={`${p.name} — abrir`}
       tabIndex={0}
       className={`flex cursor-pointer gap-3 rounded-xl border bg-panel2/60 p-2.5 text-left transition hover:border-zinc-600 ${
-        over ? "border-accent/60 shadow-[0_-2px_0_0_rgba(61,220,132,0.6)]" : "border-line"
+        over ? "border-brand/60 shadow-[0_-2px_0_0_rgb(var(--brand)/0.6)]" : "border-line"
       } ${dragging ? "opacity-40" : ""}`}
     >
       <Thumb p={p} />
@@ -274,9 +274,9 @@ function Editor({
   return (
     <div className="fixed inset-0 z-50 flex justify-end" role="dialog" aria-modal="true" aria-label={isNew ? "Novo produto" : product.name}>
       <div className="absolute inset-0 bg-black/60 backdrop-blur-sm" onClick={onClose} />
-      <div className="relative flex h-full w-full max-w-md flex-col border-l border-line bg-[#0c0d10]">
+      <div className="relative flex h-full w-full max-w-md flex-col border-l border-line bg-panel">
         <div className="flex items-center justify-between border-b border-line px-5 py-4">
-          <h2 className="text-lg font-semibold">{isNew ? "Novo produto" : "Editar produto"}</h2>
+          <h2 className="text-lg font-medium">{isNew ? "Novo produto" : "Editar produto"}</h2>
           <button type="button" onClick={onClose} aria-label="Fechar" className="rounded-md p-1.5 text-faint hover:bg-panel hover:text-zinc-100">
             <Icon d={IC.close} size={18} />
           </button>
@@ -416,7 +416,7 @@ function References({ refs, setRefs }: { refs: PageRef[]; setRefs: (f: (r: PageR
               <li key={r.id} className="group flex items-start gap-3 py-3">
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-baseline gap-x-2">
-                    <a href={r.url} target="_blank" rel="noopener noreferrer" className="font-medium text-info hover:underline">
+                    <a href={r.url} target="_blank" rel="noopener noreferrer" className="font-medium text-brand hover:underline">
                       {r.title || hostOf(r.url)}
                     </a>
                     <span className="text-xs text-faint">{hostOf(r.url)} · {fmtDay(r.createdAt)}</span>
@@ -555,24 +555,23 @@ export default function EsteiraPage() {
   };
 
   return (
-    <div className="mx-auto max-w-[1400px]">
+    <div>
       <header className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="label">Ofertas e CRO</p>
-          <h1 className="mt-1 text-2xl font-semibold tracking-tight">Esteira de produtos</h1>
+          <h1 className="page-title">Esteira de produtos</h1>
           <p className="mt-1 text-sm text-muted">
             {products.length} {products.length === 1 ? "produto" : "produtos"} · minerado → escalando
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <div className="flex rounded-lg border border-line bg-panel p-1" role="group" aria-label="Visualização">
+          <div className="flex rounded-xl border border-line bg-panel p-1" role="group" aria-label="Visualização">
             {(["kanban", "grid"] as const).map((v) => (
               <button
                 key={v}
                 type="button"
                 onClick={() => changeView(v)}
                 aria-pressed={view === v}
-                className={`flex items-center gap-1.5 rounded-md px-3 py-1.5 text-sm transition ${view === v ? "bg-accent text-black" : "text-muted hover:text-zinc-100"}`}
+                className={`flex items-center gap-1.5 rounded-md px-3 py-1.5 text-sm transition ${view === v ? "bg-brand/15 text-brand" : "text-muted hover:text-zinc-100"}`}
               >
                 <Icon d={IC[v]} size={14} /> {v === "kanban" ? "Kanban" : "Grade"}
               </button>

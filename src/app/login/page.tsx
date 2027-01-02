@@ -38,11 +38,10 @@ function LoginForm() {
   }
 
   return (
-    <form onSubmit={submit} className="card card-pad w-full max-w-sm space-y-4">
+    <form onSubmit={submit} className="card w-full max-w-sm space-y-5 p-8">
       <div>
-        <div className="text-lg font-semibold tracking-tight">
-          native<span className="text-accent">traffic</span>
-        </div>
+        <img src="/icons/app-192.png" alt="" width={64} height={64} className="rounded-[14px]" />
+        <h1 className="page-title mt-5">Preven Hub</h1>
         <p className="mt-1 text-sm text-muted">Entre para ver o painel.</p>
       </div>
       <label className="block">
@@ -69,7 +68,7 @@ function LoginForm() {
 
 export default function LoginPage() {
   return (
-    <div className="fixed inset-0 z-40 flex items-center justify-center bg-bg px-4">
+    <div className="fixed inset-0 z-40 flex items-center justify-center px-4">
       <Suspense>
         <LoginForm />
       </Suspense>

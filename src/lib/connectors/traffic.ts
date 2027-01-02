@@ -3,6 +3,7 @@
  * normalized SpendRow[] so the dashboard does not care where data came from.
  */
 import { createHash } from "node:crypto";
+import { cached, hashKey } from "../cache";
 import { getToken, putToken } from "../store";
 import type { Credentials, DateRange, SpendRow, TestResult } from "../types";
 import { http, num } from "./http";
@@ -250,28 +251,187 @@ const outbrain: Connector = {
 };
 
 /* ---------------------------------- MediaGo --------------------------------- */
-// MediaGo does not publish a public API reference; the account manager provides
-// the token and base URL. Adjust the path below to match the docs you receive.
+// https://apidoc.mediago.io — the account manager issues the API token, for one account or for a client with several.
+// It is exchanged for a 1-hour access token, and each exchange kills the previous one: the access token is kept, shared
+// by every call and only renewed when it ends or is rejected.
+const MG = process.env.MEDIAGO_API_BASE || "https://api.mediago.io";
+type MgAccess = { token: string; expires: number };
+type MgAccount = { id: string; name: string };
+type MgDay = { id: string; name: string; date: string; spend: number; click: number; impression: number; conversion: number; status?: number };
+const mgMemory = new Map<string, MgAccess>();
+const mgLogin = new Map<string, Promise<MgAccess>>();
+const mgFail = (m: string) => Object.assign(new Error(m), { friendly: true });
+const mgApiToken = (c: Credentials) => (c.apiToken ?? "").trim().replace(/^Basic\s+/i, "");
+const mgKey = (c: Credentials) => `mediago:${createHash("sha1").update(mgApiToken(c)).digest("hex").slice(0, 16)}`;
+/** Client-level tokens are kept with this mark: they need the account id in every call. */
+const CLIENT = "client ";
+
+/** The API only cuts days in three time zones: the one of the store, or the closest offered. */
+const mgZone = () => {
+  const z = process.env.STORE_TIMEZONE || "America/New_York";
+  return z.startsWith("America/") ? "est" : /^Asia\/(Shanghai|Hong_Kong|Singapore|Taipei|Macau)$/.test(z) ? "utc8" : "utc0";
+};
+
+async function mgAuthenticate(c: Credentials): Promise<MgAccess> {
+  if (!mgApiToken(c)) throw mgFail("Cole o API token do MediaGo.");
+  for (const [path, mark] of [
+    ["/data/v1/authentication", ""],
+    ["/data/v1/client/authentication", CLIENT],
+  ]) {
+    let res: Response;
+    try {
+      res = await fetch(`${MG}${path}`, {
+        method: "POST",
+        headers: { Authorization: `Basic ${mgApiToken(c)}`, "Content-Type": "application/x-www-form-urlencoded;charset=utf-8" },
+        body: "grant_type=client_credentials",
+        cache: "no-store",
+        signal: AbortSignal.timeout(30_000),
+      });
+    } catch {
+      throw mgFail("O MediaGo não respondeu. Tente de novo em alguns minutos.");
+    }
+    const j = (await res.json().catch(() => ({}))) as { access_token?: string; expires_in?: number };
+    if (res.ok && j.access_token) return { token: mark + j.access_token, expires: Date.now() + ((j.expires_in ?? 3600) - 120) * 1000 };
+    if (res.status === 429) throw mgFail("Muitas consultas seguidas ao MediaGo. Espere um minuto e tente de novo.");
+  }
+  // An invalid token is answered with 502, so it can't be told apart from an outage.
+  throw mgFail("O MediaGo recusou o token. Confira com o seu gerente de conta se o API token está certo e ativo.");
+}
+
+async function mgAccess(c: Credentials, rejected?: string): Promise<string> {
+  const key = mgKey(c);
+  const hit = mgMemory.get(key) ?? (await getToken(key).catch(() => undefined));
+  if (hit && hit.expires > Date.now() && hit.token !== rejected) {
+    mgMemory.set(key, hit);
+    return hit.token;
+  }
+  let run = mgLogin.get(key);
+  if (!run) {
+    run = mgAuthenticate(c)
+      .then(async (entry) => {
+        mgMemory.set(key, entry);
+        await putToken(key, entry).catch(() => {});
+        return entry;
+      })
+      .finally(() => mgLogin.delete(key));
+    mgLogin.set(key, run);
+  }
+  return (await run).token;
+}
+
+/** GET on the API. A rejected access token (another tool may have renewed it) is replaced once. */
+async function mgGet<T>(c: Credentials, path: string, account?: string): Promise<T> {
+  let rejected: string | undefined;
+  for (;;) {
+    const access = await mgAccess(c, rejected);
+    let res: Response;
+    try {
+      res = await fetch(`${MG}${path}`, {
+        headers: {
+          Authorization: `Bearer ${access.replace(CLIENT, "")}`,
+          "Content-Type": "application/x-www-form-urlencoded;charset=utf-8",
+          ...(account ? { "Account-Id": account } : {}),
+        },
+        cache: "no-store",
+        signal: AbortSignal.timeout(60_000),
+      });
+    } catch {
+      throw mgFail("O MediaGo não respondeu. Tente de novo em alguns minutos.");
+    }
+    if ((res.status === 401 || res.status === 403) && !rejected) {
+      rejected = access;
+      continue;
+    }
+    if (res.status === 401 || res.status === 403) throw mgFail("O MediaGo recusou o acesso. Se outra ferramenta usa o mesmo token, uma derruba a outra: peça um token só para o CRM.");
+    if (res.status === 429) throw new Error("429 MediaGo"); // retried by the cache
+    if (res.status >= 500) throw mgFail("O MediaGo está fora do ar no momento.");
+    if (!res.ok) throw mgFail(`O MediaGo não aceitou a consulta (erro ${res.status}).`);
+    return (await res.json()) as T;
+  }
+}
+
+/** Accounts to read: the one typed in, or every account the token reaches. */
+async function mgAccounts(c: Credentials): Promise<{ accounts: MgAccount[]; client: boolean }> {
+  const client = (await mgAccess(c)).startsWith(CLIENT);
+  type Raw = { account_id: string | number; account_name?: string };
+  const raw = client
+    ? ((await mgGet<{ data?: { accounts?: Raw[] } }>(c, "/data/v1/client/accounts")).data?.accounts ?? [])
+    : await mgGet<Raw[]>(c, "/manage/v1/account");
+  const all = (Array.isArray(raw) ? raw : []).map((a) => ({ id: String(a.account_id), name: a.account_name || String(a.account_id) }));
+  const want = (c.accountId ?? "").trim();
+  if (!want) {
+    if (client && !all.length) throw mgFail("Esse token não tem nenhuma conta liberada.");
+    return { accounts: all, client };
+  }
+  const one = all.find((a) => a.id === want);
+  if (!one) throw mgFail(`A conta ${want} não aparece nesse token.${all.length ? ` Disponíveis: ${all.map((a) => `${a.name} (${a.id})`).join(", ")}` : ""}`);
+  return { accounts: [one], client };
+}
+
+async function mgDaysLive(c: Credentials, range: DateRange): Promise<MgDay[]> {
+  const { accounts, client } = await mgAccounts(c);
+  const out: MgDay[] = [];
+  // An account token already means one account: only client tokens (or a chosen account) name it.
+  for (const account of client || c.accountId ? accounts.map((a) => a.id) : [undefined]) {
+    let got = 0;
+    for (let page = 1; page <= 200; page++) {
+      const qs = new URLSearchParams({ start_date: range.from, end_date: range.to, timezone: mgZone(), sort_field: "id", sort_val: "asc", page_size: "500", current_page: String(page) });
+      const r = await mgGet<{ total?: number; results?: Record<string, unknown>[] }>(c, `/data/v1/report/day/list?${qs}`, account);
+      if (!Array.isArray(r.results)) throw mgFail("O MediaGo respondeu num formato inesperado.");
+      for (const x of r.results)
+        out.push({ id: String(x.id ?? ""), name: String(x.name ?? x.id ?? ""), date: String(x.date ?? "").slice(0, 10), spend: num(x.spend), click: num(x.click), impression: num(x.impression), conversion: num(x.conversion), status: x.status === undefined ? undefined : num(x.status) });
+      got += r.results.length;
+      if (!r.results.length || got >= num(r.total)) break;
+    }
+  }
+  return out;
+}
+/** The dashboard asks for totals, campaigns and days of the same period: one report serves all three. */
+const mgDays = async (c: Credentials, range: DateRange) => (await cached(hashKey("mediago", mgKey(c), c.accountId ?? "", mgZone(), range), () => mgDaysLive(c, range))).value;
+
+/** Landing pages of the campaigns, used only to link them to RedTrack. */
+async function mgUrls(c: Credentials, ids: string[]) {
+  const { accounts, client } = await mgAccounts(c);
+  const rows: { campaign: string; url: string }[] = [];
+  const walk = (v: unknown, campaign: string): void => {
+    if (Array.isArray(v)) return v.forEach((x) => walk(x, campaign));
+    if (!v || typeof v !== "object") return;
+    const o = v as Record<string, unknown>;
+    const id = o.campaign_id !== undefined ? String(o.campaign_id) : campaign;
+    if (id) for (const k of ["landing_page", "utm_tracking"]) if (typeof o[k] === "string") rows.push({ campaign: id, url: o[k] as string });
+    Object.values(o).forEach((x) => walk(x, id));
+  };
+  for (const account of client || c.accountId ? accounts.map((a) => a.id) : [undefined])
+    for (let i = 0; i < ids.length; i += 50) walk(await mgGet<unknown>(c, `/manage/v1/campaign/detail?${new URLSearchParams({ campaign_ids: ids.slice(i, i + 50).join(",") })}`, account).catch(() => []), "");
+  return groupUrls(rows);
+}
+
 const mediago: Connector = {
   async test(c) {
-    await mediago.fetchSpend(c, { from: today(), to: today() });
-    return { ok: true, message: "Token válido" };
+    const { accounts } = await mgAccounts(c);
+    await mgDaysLive(c, { from: today(), to: today() });
+    return { ok: true, message: accounts.length > 1 ? `Conectado a ${accounts.length} contas: ${accounts.map((a) => a.name).join(", ")}` : `Conectado (${accounts.map((a) => `${a.name} · ${a.id}`).join() || "MediaGo"})` };
   },
   async fetchSpend(c, range) {
-    const base = c.baseUrl || "https://api.mediago.io";
-    const qs = new URLSearchParams({ start_date: range.from, end_date: range.to, dimension: "day" });
-    if (c.accountId) qs.set("account_id", c.accountId);
-    const r = await http<{ data?: { list?: { date: string; cost: number; clicks: number; impressions: number }[] } }>(
-      `${base}/report/v1/account?${qs}`,
-      { headers: { Authorization: `Bearer ${c.apiToken}` } },
-    );
-    return (r.data?.list ?? []).map((x) => ({
-      date: x.date.slice(0, 10),
-      platform: "mediago",
-      spend: num(x.cost),
-      clicks: num(x.clicks),
-      impressions: num(x.impressions),
-    }));
+    const by = new Map<string, SpendRow>();
+    for (const d of await mgDays(c, range)) {
+      const r = by.get(d.date) ?? { date: d.date, platform: "mediago", spend: 0, clicks: 0, impressions: 0 };
+      by.set(d.date, { ...r, spend: r.spend + d.spend, clicks: (r.clicks ?? 0) + d.click, impressions: (r.impressions ?? 0) + d.impression });
+    }
+    return [...by.values()].sort((a, b) => a.date.localeCompare(b.date));
+  },
+  async campaigns(c, range) {
+    const by = new Map<string, SourceCampaign>();
+    for (const d of await mgDays(c, range)) {
+      const r = by.get(d.id) ?? { id: d.id, name: d.name, spend: 0, clicks: 0, conversions: 0, status: d.status === undefined ? undefined : d.status === 1 ? "RUNNING" : "PAUSED" };
+      by.set(d.id, { ...r, spend: r.spend + d.spend, clicks: r.clicks + d.click, conversions: r.conversions + d.conversion });
+    }
+    const ids = [...by.keys()].sort();
+    const urls = ids.length ? (await cached(hashKey("mediago-urls", mgKey(c), c.accountId ?? "", ids), () => mgUrls(c, ids), { ttl: 60 * 60_000 }).catch(() => ({ value: new Map<string, Set<string>>() }))).value : new Map<string, Set<string>>();
+    return [...by.values()].map((r) => ({ ...r, urls: [...(urls.get(r.id) ?? [])] }));
+  },
+  async campaignDaily(c, range) {
+    return (await mgDays(c, range)).map((d) => ({ id: d.id, date: d.date, spend: d.spend, clicks: d.click }));
   },
 };
 

@@ -38,6 +38,14 @@ Para adicionar uma fonte nova: inclua o provedor em `registry.ts` e um conector 
   RedTrack (ou use RedTrack para tudo em Configurações).
 - **Lucro** = receita − ads − COGS (custo da variante na Shopify, ou % padrão) − taxa do processador − reembolsos.
 
+## Clientes e Sentinela
+
+- **Clientes** guarda uma cópia dos pedidos da Shopify (tabela `crm_orders`), atualizada a cada 20 minutos. Do cliente fica só o
+  id da Shopify: nome, e-mail, telefone e endereço não são lidos. Exige o escopo `read_customers`; pedidos com mais de 60 dias
+  exigem `read_all_orders`. A chave do agente não acessa essa tela.
+- **Sentinela** aplica as regras de `src/lib/sentinelRules.ts` a cada 20 minutos e só propõe: não altera campanhas.
+  `STORE_TIMEZONE` define quando o dia da loja fecha (padrão `America/New_York`).
+
 ## Shopify: API vs. MCP
 
 São duas coisas diferentes:
@@ -69,7 +77,8 @@ O painel exige login quando roda em produção. Configure no servidor:
 - `APP_PASSWORD=senha` — uma senha compartilhada.
 
 Para adicionar ou remover alguém, edite a variável e reinicie. Webhooks (`/api/webhooks/*`) ficam
-públicos de propósito e são protegidos pela assinatura HMAC.
+públicos de propósito e são protegidos pela assinatura HMAC: sem o **Webhook secret** cadastrado em Integrações,
+todos são recusados. Após 10 senhas erradas em 15 minutos, o IP espera o fim desse prazo para tentar de novo.
 
 ## Deploy no Railway
 

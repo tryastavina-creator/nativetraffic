@@ -1,6 +1,7 @@
 "use client";
+import { PlatformLogo } from "@/components/PlatformLogo";
 import { useEffect, useMemo, useState } from "react";
-import { PLATFORM_COLOR, int, money } from "@/components/format";
+import { int, money } from "@/components/format";
 import { CampaignHistory } from "@/components/campaignParts";
 import { CampaignStudio, type StudioMode } from "@/components/CampaignStudio";
 import type { CampaignLogEntry } from "@/lib/store";
@@ -16,11 +17,12 @@ const PRESETS = [
   ["custom", "Personalizado"],
 ] as const;
 
-type ColId = "accounts" | "budget" | "spend" | "revenue" | "sales" | "cpa" | "profit" | "roas" | "ic";
+type ColId = "accounts" | "budget" | "spend" | "clicks" | "revenue" | "sales" | "cpa" | "profit" | "roas" | "ic";
 const COLS: { id: ColId; group: string; label: string; w: string }[] = [
   { id: "accounts", group: "", label: "Contas", w: "w-16" },
   { id: "budget", group: "Investimento", label: "Orçamento/dia", w: "w-32" },
   { id: "spend", group: "Investimento", label: "Gasto", w: "w-24" },
+  { id: "clicks", group: "Investimento", label: "Cliques", w: "w-20" },
   { id: "revenue", group: "Resultado", label: "Receita", w: "w-24" },
   { id: "sales", group: "Conversões", label: "Vendas", w: "w-20" },
   { id: "cpa", group: "Eficiência", label: "CPA", w: "w-24" },
@@ -118,7 +120,8 @@ export default function Trafego() {
           const next = new Set<string>();
           for (const p of (j as TrafficTree).platforms) {
             next.add(`p:${p.platform}`);
-            if (p.accounts.length <= 2) p.accounts.forEach((a) => next.add(`a:${a.id}`));
+            // A source's only account is open by default (see AccountRows): its key here would close it.
+            if (p.accounts.length === 2) p.accounts.forEach((a) => next.add(`a:${a.id}`));
           }
           return next;
         });
@@ -140,7 +143,11 @@ export default function Trafego() {
       return n;
     });
   const rangeQuery = new URLSearchParams(preset === "custom" ? { preset, from, to } : { preset }).toString();
-  const cols = COLS.filter((c) => !hidden.includes(c.id) && (c.id !== "ic" || data?.icConfigured));
+  // RedTrack knows neither accounts nor budgets: without a connected source, those columns would be empty.
+  const onlyRedtrack = !!data?.platforms.length && data.platforms.every((p) => p.accounts.every((a) => a.campaigns.every((c) => c.viaRedtrack)));
+  const cols = COLS.filter(
+    (c) => !hidden.includes(c.id) && (c.id !== "ic" || data?.icConfigured) && !(onlyRedtrack && (c.id === "accounts" || c.id === "budget")),
+  );
   const cur = data?.currency ?? "USD";
   const days = data?.days ?? 1;
   const t = data?.totals;
@@ -188,11 +195,11 @@ export default function Trafego() {
   }
 
   return (
-    <div className="mx-auto max-w-[1500px]">
+    <div>
       <header className="flex flex-col gap-4 xl:flex-row xl:items-end xl:justify-between">
         <div>
           <div className="flex flex-wrap items-center gap-3">
-            <h1 className="text-2xl font-semibold tracking-tight">Tráfego</h1>
+            <h1 className="page-title">Tráfego</h1>
             <button className="btn-primary py-1.5 text-xs" onClick={() => setStudio({ mode: "create" })}>
               + Criar campanha
             </button>
@@ -200,10 +207,10 @@ export default function Trafego() {
               Histórico
             </button>
           </div>
-          <p className="mt-1 text-sm text-muted">Gasto das APIs das fontes, vendas e receita da Shopify, custos reais (Wiio, taxas, reembolsos).</p>
+          <p className="mt-1 text-sm text-muted">Gasto das fontes ou do RedTrack, vendas e receita da Shopify, custos reais (Wiio, taxas, reembolsos).</p>
         </div>
         <div className="flex flex-col gap-2 xl:items-end">
-          <div className="flex flex-wrap gap-1 rounded-lg border border-line bg-panel p-1">
+          <div className="flex flex-wrap gap-1 rounded-xl border border-line bg-panel p-1">
             {PRESETS.map(([id, label]) => (
               <button
                 key={id}
@@ -236,10 +243,10 @@ export default function Trafego() {
       <div className={`transition-opacity ${loading ? "opacity-50" : ""}`}>
         <div className="mt-5 grid grid-cols-2 gap-3 md:grid-cols-5">
           <Kpi label="Investimento" value={t ? money(t.spend, cur) : "—"} />
-          <Kpi label="Receita" value={t ? money(t.revenue, cur) : "—"} tone="good" />
-          <Kpi label="Lucro real" value={t ? money(t.profit, cur) : "—"} tone={t && t.profit < 0 ? "bad" : "good"} />
+          <Kpi label="Receita" value={t ? money(t.revenue, cur) : "—"} />
+          <Kpi label="Lucro real" value={t ? money(t.profit, cur) : "—"} tone={!t ? undefined : t.profit < 0 ? "bad" : "good"} />
           <Kpi label="ROAS" value={t && t.spend ? `${t.roas.toFixed(2)}x` : "—"} />
-          <Kpi label="CPA real" value={t && t.sales ? money(t.cpa, cur, 2) : "—"} hint={t ? `${int(t.sales)} vendas` : ""} />
+          <Kpi label="CPA real" value={t && t.sales && t.spend ? money(t.cpa, cur, 2) : "—"} hint={!t ? "" : data?.untraced ? `${int(t.sales - data.untraced.sales)} de ${int(t.sales)} vendas com campanha` : `${int(t.sales)} vendas`} />
         </div>
 
         <div className="relative mt-5 flex items-center justify-end gap-2">
@@ -269,7 +276,7 @@ export default function Trafego() {
         <div className="card mt-2 overflow-x-auto">
           <table className="w-full text-sm" style={{ minWidth: 340 + cols.length * 92 }}>
             <thead>
-              <tr className="text-[10px] uppercase tracking-wider text-faint">
+              <tr className="text-xs text-faint">
                 <th className="px-4 pt-3 text-left font-medium">Fonte</th>
                 {cols.map((c) => (
                   <th key={c.id} className="whitespace-nowrap px-2.5 pt-3 text-right font-medium">
@@ -304,6 +311,15 @@ export default function Trafego() {
                   onLink={link}
                 />
               ))}
+              {data?.untraced && (
+                <tr className="border-b border-line/40">
+                  <td className="py-2.5 pl-10 pr-3">
+                    <div className="text-[13px] font-medium text-zinc-100">Vendas sem campanha identificada</div>
+                    <div className="text-[11px] text-faint">Entram no total, mas não no lucro de nenhuma campanha</div>
+                  </td>
+                  <Cells x={data.untraced} cols={cols} cur={cur} days={days} small noAds />
+                </tr>
+              )}
               {data && !data.platforms.length && (
                 <tr>
                   <td colSpan={cols.length + 1} className="py-10 text-center text-muted">
@@ -312,7 +328,7 @@ export default function Trafego() {
                 </tr>
               )}
               {t && (
-                <tr className="border-t border-line bg-white/[0.02] font-medium">
+                <tr className="border-t border-line bg-lift/[0.02] font-medium">
                   <td className="px-4 py-3">
                     TOTAL <span className="ml-1 text-[11px] font-normal text-faint">{t.campaigns} campanhas</span>
                   </td>
@@ -323,7 +339,7 @@ export default function Trafego() {
           </table>
         </div>
         <p className="mt-2 text-[11px] text-faint">
-          Lucro real = receita − custo do produto e frete (Wiio) − taxas − reembolsos − gasto. Só campanhas das APIs das fontes.
+          Lucro real = receita − custo do produto e frete (Wiio) − taxas − reembolsos − gasto. Fonte sem conexão direta aparece com os números do RedTrack.
           {data?.icConfigured ? " Checkouts = InitiateCheckout do RedTrack." : ""}
           {data?.supplier?.lastUploadAt ? (
             <a href="/settings" className="ml-1 hover:text-zinc-200">
@@ -408,7 +424,7 @@ function Kpi({ label, value, tone, hint }: { label: string; value: string; tone?
   return (
     <div className="card card-pad">
       <div className="label">{label}</div>
-      <div className={`mt-1 text-2xl font-semibold tabular-nums ${c}`}>{value}</div>
+      <div className={`mt-1 text-2xl font-medium tabular-nums ${c}`}>{value}</div>
       {hint && <div className="mt-0.5 text-[11px] text-faint">{hint}</div>}
     </div>
   );
@@ -416,7 +432,7 @@ function Kpi({ label, value, tone, hint }: { label: string; value: string; tone?
 
 function RoasPill({ v, spend }: { v: number; spend: number }) {
   if (!spend) return <span className="text-faint">—</span>;
-  const cls = v >= 2 ? "bg-accent/90 text-black" : v >= 1.4 ? "bg-accent/25 text-accent" : v >= 1 ? "bg-warn/25 text-warn" : "bg-bad/25 text-bad";
+  const cls = v >= 2 ? "bg-accent/90 text-onbrand" : v >= 1.4 ? "bg-accent/25 text-accent" : v >= 1 ? "bg-warn/25 text-warn" : "bg-bad/25 text-bad";
   return <span className={`inline-block min-w-[48px] rounded-full px-2 py-0.5 text-center text-xs font-semibold tabular-nums ${cls}`}>{v.toFixed(2)}</span>;
 }
 
@@ -487,7 +503,7 @@ function Budget({
     );
   const edit = onEdit && (
     <button
-      className="ml-1 rounded border border-line px-1 text-[10px] text-muted hover:border-info hover:text-info"
+      className="ml-1 rounded border border-line px-1 text-[10px] text-muted hover:border-brand hover:text-brand"
       title="Editar orçamento diário"
       onClick={() => {
         setVal(String(budget || ""));
@@ -508,12 +524,12 @@ function Budget({
   const pct = Math.min(100, (spend / (budget * days)) * 100);
   return (
     <div className="ml-auto w-24 text-right">
-      <div className="tabular-nums text-info">
+      <div className="tabular-nums">
         {money(budget, cur)}
         {edit}
       </div>
-      <div className="mt-1 h-1 rounded-full bg-white/10">
-        <div className={`h-1 rounded-full ${pct >= 90 ? "bg-warn" : "bg-accent"}`} style={{ width: `${pct}%` }} />
+      <div className="mt-1 h-1 rounded-full bg-lift/10">
+        <div className={`h-1 rounded-full ${pct >= 90 ? "bg-warn" : "bg-brand"}`} style={{ width: `${pct}%` }} />
       </div>
       <div className="text-[10px] text-faint">
         {pct.toFixed(0)}% usado{caption ? ` · ${caption}` : ""}
@@ -531,6 +547,7 @@ function Cells({
   small,
   onBudget,
   budgetCaption,
+  noAds,
 }: {
   x: Perf;
   cols: { id: ColId }[];
@@ -540,6 +557,8 @@ function Cells({
   small?: boolean;
   onBudget?: (daily: number) => Promise<string | null>;
   budgetCaption?: string;
+  /** Sales that came from no campaign: nothing was spent or clicked for them, as far as we know. */
+  noAds?: boolean;
 }) {
   const cell = "px-2.5 py-2.5 text-right tabular-nums whitespace-nowrap" + (small ? " text-[13px]" : "");
   return (
@@ -561,26 +580,32 @@ function Cells({
           case "spend":
             return (
               <td key={c.id} className={cell}>
-                {money(x.spend, cur)}
+                {noAds ? "—" : money(x.spend, cur)}
+              </td>
+            );
+          case "clicks":
+            return (
+              <td key={c.id} className={cell}>
+                {noAds ? "—" : int(x.clicks)}
               </td>
             );
           case "revenue":
             return (
-              <td key={c.id} className={`${cell} text-accent`}>
+              <td key={c.id} className={cell}>
                 {money(x.revenue, cur)}
               </td>
             );
           case "sales":
             return (
-              <td key={c.id} className={`${cell} text-info`}>
+              <td key={c.id} className={cell}>
                 {int(x.sales)}
                 {x.upsells > 0 && <span className="text-[10px] text-faint"> +{int(x.upsells)}</span>}
               </td>
             );
           case "cpa":
             return (
-              <td key={c.id} className={`${cell} text-info`}>
-                {x.sales ? money(x.cpa, cur, 2) : "—"}
+              <td key={c.id} className={cell}>
+                {x.sales && x.spend ? money(x.cpa, cur, 2) : "—"}
               </td>
             );
           case "profit":
@@ -597,7 +622,7 @@ function Cells({
             );
           case "ic":
             return (
-              <td key={c.id} className={`${cell} text-info`}>
+              <td key={c.id} className={cell}>
                 {x.ic === null ? "—" : int(x.ic)}
               </td>
             );
@@ -637,20 +662,18 @@ function PlatformRows({
   const pk = `p:${p.platform}`;
   const isOpen = open.has(pk);
   const running = p.accounts.some((a) => a.campaigns.some((c) => c.active));
+  const noStatus = p.accounts.every((a) => a.campaigns.every((c) => c.viaRedtrack));
   return (
     <>
-      <tr className="cursor-pointer border-b border-line hover:bg-white/[0.02]" onClick={() => toggle(pk)}>
+      <tr className="cursor-pointer border-b border-line hover:bg-lift/[0.02]" onClick={() => toggle(pk)}>
         <td className="px-4 py-3">
           <div className="flex items-center gap-3">
             <span className="w-3 text-muted">{isOpen ? "▾" : "▸"}</span>
-            <span
-              className="flex h-7 w-7 items-center justify-center rounded-md text-[11px] font-bold text-black"
-              style={{ background: PLATFORM_COLOR[p.platform] ?? "#888" }}
-            >
-              {p.label.slice(0, 1)}
-            </span>
+            <PlatformLogo id={p.platform} size={30} fallback={p.label.slice(0, 1)} />
             <span className="font-semibold">{p.label}</span>
-            <span className={`h-1.5 w-1.5 rounded-full ${running ? "bg-accent" : "bg-zinc-600"}`} title={running ? "Com campanhas ativas" : "Nada ativo"} />
+            {!noStatus && (
+              <span className={`h-1.5 w-1.5 rounded-full ${running ? "bg-accent" : "bg-zinc-600"}`} title={running ? "Com campanhas ativas" : "Nada ativo"} />
+            )}
           </div>
         </td>
         <Cells x={p} cols={cols} cur={cur} days={days} count={p.accounts.length} />
@@ -718,7 +741,7 @@ function AccountRows({
   const name = shortAccount(a.label);
   return (
     <>
-      <tr className="cursor-pointer border-b border-line/40 hover:bg-white/[0.02]" onClick={() => toggle(ak)}>
+      <tr className="cursor-pointer border-b border-line/40 hover:bg-lift/[0.02]" onClick={() => toggle(ak)}>
         <td className="py-1.5 pl-10 pr-3" colSpan={single ? cols.length + 1 : 1}>
           <div className="flex min-w-0 items-center gap-1.5 text-[11px] text-faint">
             <span className="w-3">{isOpen ? "▾" : "▸"}</span>
@@ -800,7 +823,7 @@ function CampaignRow({
   };
   const tab = (k: "ads" | "sites", text: string) => (
     <button
-      className={`rounded-md border px-2 py-0.5 text-[11px] ${panel === k ? "border-accent/60 text-accent" : "border-line text-muted hover:text-zinc-100"}`}
+      className={`rounded-md border px-2 py-0.5 text-[11px] ${panel === k ? "border-brand/60 text-brand" : "border-line text-muted hover:text-zinc-100"}`}
       onClick={() => setPanel(panel === k ? null : k)}
     >
       {text} {panel === k ? "▴" : "▾"}
@@ -808,7 +831,7 @@ function CampaignRow({
   );
   return (
     <>
-    <tr className="group border-b border-line/40 bg-white/[0.015] hover:bg-white/[0.03]">
+    <tr className="group border-b border-line/40 bg-lift/[0.015] hover:bg-lift/[0.03]">
       <td className="py-2.5 pl-10 pr-3">
         <div className="flex items-center gap-3">
           {c.editable && c.active !== null ? (
@@ -825,7 +848,7 @@ function CampaignRow({
             <span className="w-9" />
           )}
           <div className="min-w-0">
-            <div className="max-w-[300px] truncate text-[13px] font-medium text-zinc-100 xl:max-w-[380px]" title={c.name}>
+            <div className="max-w-[300px] truncate text-[13px] font-medium text-zinc-100 2xl:max-w-[380px]" title={c.name}>
               {c.name}
             </div>
             <div className="flex items-center gap-2 text-[11px]">
@@ -845,7 +868,7 @@ function CampaignRow({
             )}
           </div>
           <div className="relative ml-auto shrink-0">
-        <button className="rounded px-2 py-1 text-muted opacity-60 hover:bg-white/5 hover:text-zinc-100 group-hover:opacity-100" onClick={() => setMenu((v) => !v)} aria-label="Ações">
+        <button className="rounded px-2 py-1 text-muted opacity-60 hover:bg-lift/5 hover:text-zinc-100 group-hover:opacity-100" onClick={() => setMenu((v) => !v)} aria-label="Ações">
           ⋯
         </button>
         {menu && (
@@ -885,7 +908,7 @@ function CampaignRow({
       />
     </tr>
     {panel && (
-      <tr className="border-b border-line/40 bg-black/20">
+      <tr className="border-b border-line/40 bg-sink/20">
         <td colSpan={cols.length + 1} className="px-4 py-3 pl-14">
           <InsightPanel c={c} kind={panel} rangeQuery={rangeQuery} cur={cur} />
         </td>
@@ -954,7 +977,7 @@ function InsightPanel({ c, kind, rangeQuery, cur }: { c: TreeCampaign; kind: "ad
       </div>
       <div className="max-h-[420px] overflow-auto rounded-lg border border-line">
         <table className="w-full text-xs">
-          <thead className="sticky top-0 bg-panel text-[10px] uppercase tracking-wider text-faint">
+          <thead className="sticky top-0 bg-panel text-xs text-faint">
             <tr>
               <th className="px-2 py-1.5 text-left font-normal">{kind === "ads" ? "Criativo" : c.platform === "revcontent" ? "Widget" : "Portal"}</th>
               <th className={th}>Gasto</th>
@@ -1003,7 +1026,7 @@ function InsightPanel({ c, kind, rangeQuery, cur }: { c: TreeCampaign; kind: "ad
                   <td className={td}>{money(r.cpc, cur, 3)}</td>
                   <td className={td}>{int(r.conversions)}</td>
                   <td className={`${td} ${bad ? "text-bad" : ""}`}>{r.conversions ? money(r.cpa, cur, 2) : bad ? "sem conv." : "—"}</td>
-                  <td className={`${td} text-info`}>{sales ? sales.toFixed(1) : "0"}</td>
+                  <td className={td}>{sales ? sales.toFixed(1) : "0"}</td>
                   <td className={td}>{r.spend ? `${roas.toFixed(2)}x` : "—"}</td>
                   <td className="px-2 py-1.5 text-right">
                     <button
@@ -1060,7 +1083,7 @@ function AdStatus({ ad }: { ad: Ad }) {
 
 function MenuItem({ onClick, children }: { onClick: () => void; children: React.ReactNode }) {
   return (
-    <button className="block w-full rounded-md px-2 py-1.5 text-left hover:bg-white/5" onClick={onClick}>
+    <button className="block w-full rounded-md px-2 py-1.5 text-left hover:bg-lift/5" onClick={onClick}>
       {children}
     </button>
   );

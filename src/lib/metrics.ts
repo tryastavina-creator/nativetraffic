@@ -3,11 +3,14 @@ import { promises as fs } from "node:fs";
 import { TRAFFIC_CONNECTORS, redtrack, shopify } from "./connectors";
 import { eachDay } from "./connectors/http";
 import { cached, friendlyError, hashKey } from "./cache";
+import { withClickOrigin } from "./clickOrigin";
 import { demoData } from "./demo";
 import type { Funnel } from "./connectors/shopify";
 import { PLATFORM_LABEL, platformFromOrder } from "./registry";
 import { readSpendBook, recordSpend, spendFromBook } from "./history";
 import { applyManualSpend, listManualSpend } from "./manualSpend";
+import { orderCosts, viaVoss } from "./orderCosts";
+import { whopFeeRates } from "./whopFees";
 import {
   getSettings,
   getSupplierCosts,
@@ -50,7 +53,7 @@ export type CampaignRow = {
   fees: number;
   /** Orders that took a post-purchase upsell (RedTrack counts each as an extra purchase). */
   upsells: number;
-  /** Revenue from products other than the front-end offer. */
+  /** Revenue from products other than each order's main one. */
   upsellRevenue: number;
 };
 
@@ -77,6 +80,10 @@ export type Metrics = {
     productCost: number;
     shipping: number;
     fees: number;
+    /** Orders whose fee is the real one (paid through Whop). */
+    realFeeOrders: number;
+    /** Orders that also pay Voss Checkout's fee. */
+    vossOrders: number;
     trackedSales: number;
     upsellRate: number;
     cogsEstimated: boolean;
@@ -198,7 +205,7 @@ export async function computeMetrics(range: DateRange): Promise<Metrics> {
     ordersSource = "shopify";
   } else if (shop) {
     try {
-      orders = await shopify.fetchOrders(shop.credentials, range);
+      orders = await shopify.fetchOrders(shop.credentials, range, settings.currency);
       ordersSource = "shopify";
       funnel = await shopify.fetchFunnel(shop.credentials, range).catch(() => null);
     } catch (e) {
@@ -288,6 +295,8 @@ export async function computeMetrics(range: DateRange): Promise<Metrics> {
     }
   }
 
+  orders = await withClickOrigin(orders);
+
   const demo = ordersSource === "demo" && spendSources.length === 0;
   if (demo) {
     const d = demoData(range);
@@ -295,9 +304,13 @@ export async function computeMetrics(range: DateRange): Promise<Metrics> {
     spend = d.spend;
   }
 
+  // A problem reading the saved Whop payments must not take the dashboard down: the set fee is used instead.
+  const realFees = demo ? undefined : await whopFeeRates().catch(() => undefined);
+
   return aggregate({
     range,
     orders,
+    realFees,
     spend,
     rtRows: demo ? [] : rtRows,
     hasRedtrack: !!rt,
@@ -324,6 +337,7 @@ export function aggregate(input: {
   rtRows?: SpendRow[];
   hasRedtrack?: boolean;
   supplierCosts?: Record<string, SupplierCost>;
+  realFees?: Map<string, number>;
   funnel?: Funnel | null;
   settings: Settings;
   warnings: string[];
@@ -334,32 +348,13 @@ export function aggregate(input: {
   const { range, orders, spend, settings } = input;
   const rtRows = input.rtRows ?? [];
 
-  const supplierCost = (product: string): number | undefined => {
-    const name = product.toLowerCase();
-    let best: [string, number] | undefined;
-    for (const [k, v] of Object.entries(settings.productCosts ?? {})) {
-      const key = k.toLowerCase().trim();
-      if (key && name.includes(key) && (!best || key.length > best[0].length)) best = [key, v];
-    }
-    return best?.[1];
-  };
-  const knownUnitCost = (l: Order["lines"][number]) => l.unitCost || supplierCost(l.product);
-  // Unknown product: the average unit cost learned from the Wiio uploads, else the default % of the price.
-  const model = settings.supplierModel;
-  const lineCost = (l: Order["lines"][number]) =>
-    l.quantity * (knownUnitCost(l) ?? (model?.avgProductPerUnit || (l.price * settings.defaultCogsPercent) / 100));
-  const exact = (o: Order) => input.supplierCosts?.[o.name ?? o.id];
-  const tableShipping = (o: Order) => {
-    const units = sum(o.lines.map((l) => l.quantity));
-    if (!units || !settings.shippingFirstItem) return 0;
-    return settings.shippingFirstItem + (units - 1) * (settings.shippingExtraItem || 0);
-  };
-  const shippingFor = (o: Order) => exact(o)?.shipping ?? tableShipping(o);
-  const productCostFor = (o: Order) => exact(o)?.product ?? sum(o.lines.map(lineCost));
-  const feeFor = (o: Order) => o.total * (settings.paymentFeePercent / 100) + settings.paymentFeeFixed;
-  const costFor = (o: Order) => productCostFor(o) + shippingFor(o);
+  const { exact, knownUnitCost, lineCost, shippingFor, feeFor, hasRealFee, costFor } = orderCosts(settings, input.supplierCosts, input.realFees);
   const platformOf = (o: Order) => (o.isSubscription ? "subscription" : platformFromOrder(o));
   const isTracked = (p: string) => !["untracked", "subscription", "other"].includes(p);
+
+  // Cost per sale counts every new sale, renewals aside: the source is often missing (cookies refused), and dividing
+  // all the spend by the few sales with a known source would inflate it.
+  const newSales = (os: Order[]) => os.filter((o) => platformOf(o) !== "subscription").length;
 
   const revenue = sum(orders.map((o) => o.total));
   const refunds = sum(orders.map((o) => o.refunded));
@@ -386,7 +381,6 @@ export function aggregate(input: {
     const rtIc = sum(rtRows.filter((r) => r.date === date).map((r) => r.ic ?? 0));
     const checkouts =
       input.funnel?.source === "analytics" ? (fd?.checkouts ?? 0) : rtIc || (input.funnel ? (fd?.checkouts ?? 0) + os.length : 0);
-    const tracked = os.filter((o) => isTracked(platformOf(o))).length;
     return {
       date,
       revenue: rev,
@@ -395,7 +389,7 @@ export function aggregate(input: {
       margin: div(profit, rev) * 100,
       checkouts,
       sales: os.length,
-      cpa: div(inv, tracked || os.length),
+      cpa: div(inv, newSales(os)),
       roas: div(rev, inv),
     };
   });
@@ -436,14 +430,16 @@ export function aggregate(input: {
     .filter((p) => p.orders > 0 || p.spend > 0)
     .sort((a, b) => b.spend - a.spend || b.revenue - a.revenue);
 
-  // Front-end offer = product most orders start with; everything else is upsell/bump.
+  // Front-end offer = product most orders start with. An order without it has its own first product as the main one:
+  // the store sells more than one offer, and only what comes on top of the main product is upsell/bump.
   const firstCount = new Map<string, number>();
   for (const o of orders) {
     const f = o.lines[0]?.product;
     if (f) firstCount.set(f, (firstCount.get(f) ?? 0) + 1);
   }
   const front = [...firstCount.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] ?? "";
-  const extraRevenue = (o: Order) => sum(o.lines.filter((l) => l.product !== front).map((l) => l.price * l.quantity));
+  const mainOf = (o: Order) => (o.lines.some((l) => l.product === front) ? front : o.lines[0]?.product);
+  const extraRevenue = (o: Order) => sum(o.lines.filter((l) => l.product !== mainOf(o)).map((l) => l.price * l.quantity));
 
   const campMap = new Map<string, Order[]>();
   for (const o of orders) {
@@ -500,7 +496,7 @@ export function aggregate(input: {
     .sort((a, b) => (a.date < b.date ? 1 : -1));
 
   // ---------- upsell funnel ----------
-  const extrasOf = (o: Order) => [...new Set(o.lines.map((l) => l.product))].filter((p) => p !== front);
+  const extrasOf = (o: Order) => [...new Set(o.lines.map((l) => l.product))].filter((p) => p !== mainOf(o));
   const upItems = new Map<string, { orders: number; revenue: number }>();
   for (const o of orders) {
     for (const p of extrasOf(o)) {
@@ -634,12 +630,14 @@ export function aggregate(input: {
       roas: div(revenue, investment),
       sales: orders.length,
       aov: div(revenue, orders.length),
-      cpa: div(investment, trackedSales || orders.length),
+      cpa: div(investment, newSales(orders)),
       refunds,
       refundRate: div(refunds, revenue) * 100,
       productCost,
       shipping,
       fees,
+      realFeeOrders: orders.filter(hasRealFee).length,
+      vossOrders: orders.filter(viaVoss).length,
       trackedSales,
       upsellRate: div(orders.filter((o) => o.hasUpsell).length, orders.length) * 100,
       cogsEstimated,

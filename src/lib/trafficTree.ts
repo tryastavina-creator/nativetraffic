@@ -9,8 +9,8 @@ import { computeTraffic, type ExcludedCampaign, type TrafficRow } from "./traffi
 import type { DateRange } from "./types";
 
 /**
- * Tráfego as a tree: traffic source → account → campaign, only campaigns of the sources' APIs.
- * Every number is real: spend from the source, sales/revenue from Shopify, costs from Wiio/settings.
+ * Tráfego as a tree: traffic source → account → campaign. A source without its own API connection shows its
+ * RedTrack campaigns. Spend from the source (or RedTrack), sales/revenue from Shopify, costs from Wiio/settings.
  */
 
 export type Perf = {
@@ -44,6 +44,8 @@ export type TreeCampaign = Perf & {
   needsLink: boolean;
   excludeKeys: string[];
   editable: boolean;
+  /** Numbers from RedTrack, because the source isn't connected: no status, budget or actions. */
+  viaRedtrack?: boolean;
 };
 export type TreeAccount = Perf & { id: string; label: string; platform: string; campaigns: TreeCampaign[] };
 export type TreePlatform = Perf & { platform: string; label: string; accounts: TreeAccount[] };
@@ -53,7 +55,10 @@ export type TrafficTree = {
   days: number;
   currency: string;
   platforms: TreePlatform[];
+  /** The campaigns plus `untraced`, so they match the Dashboard. CPA counts every new sale, renewals aside. */
   totals: Perf & { campaigns: number };
+  /** Store sales that belong to none of the campaigns listed. */
+  untraced?: Perf;
   linkTargets: { key: string; name: string; platform: string }[];
   excluded: ExcludedCampaign[];
   icConfigured: boolean;
@@ -201,9 +206,39 @@ async function buildTree(range: DateRange): Promise<TrafficTree> {
   const push = (accountId: string, c: TreeCampaign) => byAccount.set(accountId, [...(byAccount.get(accountId) ?? []), c]);
   const seen = new Set<string>();
 
-  // 1) Campaigns with data in the period (source API rows only — no RedTrack-only rows).
+  // 1) Campaigns with data in the period.
   for (const row of r.apiRows) {
-    if (row.attribution === "redtrack" || !row.sourceId) continue;
+    if (row.attribution === "redtrack") {
+      // Not counted = the source is connected and this money is already in one of its own campaigns.
+      if (!row.counted || !row.excludeKeys.length || (!row.spend && !row.sales)) continue;
+      const accountId = `rt:${row.platform}`;
+      push(accountId, {
+        key: row.key,
+        id: row.excludeKeys[0].slice(4),
+        name: row.campaign,
+        platform: row.platform,
+        accountId,
+        status: "",
+        active: null,
+        spend: row.spend,
+        clicks: row.clicks,
+        sales: row.sales,
+        upsells: row.upsells,
+        revenue: row.revenue,
+        profit: row.profit,
+        cpa: row.cpa,
+        roas: row.roas,
+        ic: row.ic,
+        budget: 0,
+        attribution: row.attribution,
+        needsLink: false,
+        excludeKeys: row.excludeKeys,
+        editable: false,
+        viaRedtrack: true,
+      });
+      continue;
+    }
+    if (!row.sourceId) continue;
     const k = `${row.platform}:${row.sourceId}`;
     seen.add(k);
     const o = owner.get(k);
@@ -279,7 +314,7 @@ async function buildTree(range: DateRange): Promise<TrafficTree> {
     const sharedCaps = new Map<string, number>();
     for (const c of campaigns) if (c.group?.shared && c.active !== false && c.group.dailyCap) sharedCaps.set(c.group.id, c.group.dailyCap);
     totals.budget += [...sharedCaps.values()].reduce((x, y) => x + y, 0);
-    const acc: TreeAccount = { id: accountId, label: label.get(accountId) ?? PLATFORM_LABEL[accountId] ?? accountId, platform, campaigns, ...totals };
+    const acc: TreeAccount = { id: accountId, label: accountId.startsWith("rt:") ? "Números do RedTrack" : label.get(accountId) ?? PLATFORM_LABEL[accountId] ?? accountId, platform, campaigns, ...totals };
     platforms.set(platform, [...(platforms.get(platform) ?? []), acc]);
   }
   const tree: TreePlatform[] = [...platforms.entries()]
@@ -289,12 +324,30 @@ async function buildTree(range: DateRange): Promise<TrafficTree> {
     })
     .sort((x, y) => y.spend - x.spend);
 
+  const listed = sum(tree);
+  let untraced: Perf | undefined;
+  if (r.store && r.store.sales > listed.sales) {
+    untraced = {
+      ...sum([]),
+      sales: r.store.sales - listed.sales,
+      upsells: Math.max(0, r.store.upsells - listed.upsells),
+      revenue: r.store.revenue - listed.revenue,
+      profit: r.store.profitBeforeAds - (listed.profit + listed.spend),
+    };
+  }
+  const all = untraced ? sum([listed, untraced]) : listed;
+
   return {
     range,
     days,
     currency: r.currency,
     platforms: tree,
-    totals: { ...sum(tree), campaigns: tree.reduce((a, p) => a + p.accounts.reduce((b, x) => b + x.campaigns.length, 0), 0) },
+    totals: {
+      ...all,
+      cpa: div(all.spend, all.sales - (r.store?.renewals ?? 0)),
+      campaigns: tree.reduce((a, p) => a + p.accounts.reduce((b, x) => b + x.campaigns.length, 0), 0),
+    },
+    untraced,
     linkTargets: r.linkTargets,
     excluded: r.excluded,
     icConfigured: r.icConfigured,

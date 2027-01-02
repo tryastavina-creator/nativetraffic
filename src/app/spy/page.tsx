@@ -1,5 +1,7 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
+import { MetaLibrary } from "./MetaLibrary";
+import { PlatformLogo, platformIdOf } from "@/components/PlatformLogo";
 import { useEffect, useMemo, useState } from "react";
 import type { SpyAd, SpyData, SpyNiche, SpyPlayer } from "@/lib/spy";
 
@@ -9,7 +11,7 @@ const MOVES: [string, string, string][] = [
   ["escalando", "Escalando", "bg-accent/20 text-accent"],
   ["volumando", "Volumando", "bg-info/20 text-info"],
   ["lancando", "Lançando", "bg-warn/20 text-warn"],
-  ["testando", "Testando", "bg-violet-500/20 text-violet-300"],
+  ["testando", "Testando", "bg-brand/20 text-brand"],
   ["parado", "Parado", "bg-zinc-700/60 text-zinc-400"],
 ];
 const moveOf = (m: string) => MOVES.find((x) => x[0] === m) ?? [m, m || "—", "bg-zinc-700/60 text-zinc-300"];
@@ -18,7 +20,44 @@ const num = (n: number) => n.toLocaleString("pt-BR");
 
 type Tab = "changes" | "ads" | "players" | "report" | "trends";
 
+const SOURCES = [
+  { id: "anstrex", label: "Native", from: "Anstrex" },
+  { id: "metalib", label: "Meta", from: "Biblioteca de Anúncios" },
+] as const;
+
 export default function Spy() {
+  const [source, setSource] = useState<"anstrex" | "metalib">("anstrex");
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get("source") === "meta") setSource("metalib");
+  }, []);
+  return (
+    <div>
+      <h1 className="page-title">Spy de concorrentes</h1>
+      <div className="mt-5 grid gap-3 sm:max-w-xl sm:grid-cols-2" role="group" aria-label="Fonte">
+        {SOURCES.map((s) => (
+          <button
+            key={s.id}
+            aria-pressed={source === s.id}
+            onClick={() => {
+              setSource(s.id);
+              window.history.replaceState(null, "", s.id === "metalib" ? "/spy?source=meta" : "/spy");
+            }}
+            className={`flex items-center gap-3 rounded-2xl border p-3 text-left transition ${source === s.id ? "border-brand/60 bg-brand/10" : "border-line bg-panel hover:border-zinc-600"}`}
+          >
+            <PlatformLogo id={s.id} size={40} />
+            <span>
+              <span className="block font-medium">{s.label}</span>
+              <span className="block text-xs text-muted">{s.from}</span>
+            </span>
+          </button>
+        ))}
+      </div>
+      <div className="mt-6">{source === "metalib" ? <MetaLibrary /> : <Native />}</div>
+    </div>
+  );
+}
+
+function Native() {
   const [data, setData] = useState<SpyData | null>(null);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(true);
@@ -51,12 +90,11 @@ export default function Spy() {
   const n = data?.niches.find((x) => x.nicho === nicho);
 
   return (
-    <div className="mx-auto max-w-[1500px]">
+    <div>
       <header className="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight">Spy de concorrentes</h1>
-          <p className="mt-1 text-sm text-muted">
-            O que os concorrentes estão rodando em native (Anstrex), coletado pelo bot e atualizado sozinho a cada coleta.
+          <p className="text-sm text-muted">
+            O que os concorrentes rodam em native. O robô coleta no Anstrex e envia para cá; o Anstrex não oferece conexão direta.
           </p>
           {n && (
             <p className="mt-1 text-[11px] text-faint">
@@ -67,7 +105,7 @@ export default function Spy() {
           {data?.lastPush && <LastPush at={data.lastPush.at} message={data.lastPush.message} />}
         </div>
         <div className="flex items-center gap-2">
-          <div className="flex gap-1 rounded-lg border border-line bg-panel p-1">
+          <div className="flex gap-1 rounded-xl border border-line bg-panel p-1">
             {(data?.niches ?? []).map((x) => (
               <button key={x.nicho} onClick={() => setNicho(x.nicho)} className={`chip ${nicho === x.nicho ? "chip-on" : ""}`}>
                 {NICHE_LABEL[x.nicho] ?? x.nicho} ({x.ads.length})
@@ -92,7 +130,7 @@ export default function Spy() {
                   <span className="label">{label}</span>
                   <span className={`rounded px-1.5 py-0.5 text-[10px] font-semibold ${cls}`}>players</span>
                 </div>
-                <div className="mt-1 text-2xl font-semibold">{(n.summary[k] ?? []).length}</div>
+                <div className="mt-1 text-2xl font-medium">{(n.summary[k] ?? []).length}</div>
                 <div className="mt-1 line-clamp-2 text-[11px] text-faint">{(n.summary[k] ?? []).slice(0, 4).join(" · ") || "—"}</div>
               </div>
             ))}
@@ -228,12 +266,15 @@ function AdCard({ ad }: { ad: SpyAd }) {
       <div className="relative aspect-[16/9] bg-panel2">
         {ad.thumbnail && <img src={ad.thumbnail} alt="" referrerPolicy="no-referrer" loading="lazy" className="h-full w-full object-cover" />}
         <div className="absolute left-2 top-2 flex gap-1">
-          <span className="rounded bg-black/80">
+          <span className="rounded on-dark bg-black/80">
             <Badge move={ad.movimento} />
           </span>
-          {ad.prioridade && <span className="rounded bg-black/70 px-1.5 py-0.5 text-[10px] text-zinc-200">{ad.prioridade.replace(/_/g, " ")}</span>}
+          {ad.prioridade && <span className="rounded on-dark bg-black/70 px-1.5 py-0.5 text-[10px] text-zinc-200">{ad.prioridade.replace(/_/g, " ")}</span>}
         </div>
-        <span className="absolute right-2 top-2 rounded bg-black/70 px-1.5 py-0.5 text-[10px] text-zinc-200">{ad.network}</span>
+        <span className="absolute right-2 top-2 flex items-center gap-1.5 rounded-md on-dark bg-black/70 p-1 pr-1.5 text-[10px] text-zinc-200">
+          {platformIdOf(ad.network) && <PlatformLogo id={platformIdOf(ad.network)!} size={16} />}
+          {ad.network}
+        </span>
       </div>
       <div className="flex flex-1 flex-col gap-2 p-3 text-xs">
         <div className="line-clamp-3 text-sm font-medium" title={ad.headline}>
@@ -261,7 +302,7 @@ function AdCard({ ad }: { ad: SpyAd }) {
           </div>
         </dl>
         {ad.porQue && (
-          <button className="text-left text-[11px] text-info hover:underline" onClick={() => setOpen((v) => !v)}>
+          <button className="text-left text-[11px] text-brand hover:underline" onClick={() => setOpen((v) => !v)}>
             {open ? "▾ Análise do bot" : "▸ Análise do bot"}
           </button>
         )}
@@ -270,7 +311,7 @@ function AdCard({ ad }: { ad: SpyAd }) {
           <a href={ad.anstrexUrl} target="_blank" rel="noreferrer" className="text-muted hover:text-zinc-100">
             Abrir no Anstrex ↗
           </a>
-          <button className="text-info hover:underline disabled:opacity-50" disabled={saving === "busy" || saving === "ok"} onClick={save}>
+          <button className="text-brand hover:underline disabled:opacity-50" disabled={saving === "busy" || saving === "ok"} onClick={save}>
             {saving === "busy" ? "Salvando…" : saving === "ok" ? "Na biblioteca ✓" : "Salvar na biblioteca"}
           </button>
         </div>
@@ -339,7 +380,7 @@ function PlayerRow({ p, open, onToggle }: { p: SpyPlayer; open: boolean; onToggl
       </tr>
       {open && (
         <tr>
-          <td colSpan={8} className="bg-black/20">
+          <td colSpan={8} className="bg-sink/20">
             <div className="grid gap-4 py-2 text-xs md:grid-cols-2">
               <div>
                 <div className="label">Headlines</div>
@@ -429,7 +470,7 @@ function Markdown({ text }: { text: string }) {
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
-      .replace(/`([^`]+)`/g, '<code class="rounded bg-black/30 px-1">$1</code>');
+      .replace(/`([^`]+)`/g, '<code class="rounded bg-sink/30 px-1">$1</code>');
   const out: string[] = [];
   const lines = text.split("\n");
   for (let i = 0; i < lines.length; i++) {
@@ -448,7 +489,7 @@ function Markdown({ text }: { text: string }) {
       );
     } else if (/^### /.test(l)) out.push(`<h4 class="mt-4 font-semibold">${inline(l.slice(4))}</h4>`);
     else if (/^## /.test(l)) out.push(`<h3 class="mt-6 text-base font-semibold">${inline(l.slice(3))}</h3>`);
-    else if (/^# /.test(l)) out.push(`<h2 class="text-lg font-semibold">${inline(l.slice(2))}</h2>`);
+    else if (/^# /.test(l)) out.push(`<h2 class="text-lg font-medium">${inline(l.slice(2))}</h2>`);
     else if (/^\s*[-*] /.test(l)) out.push(`<li class="ml-5 list-disc">${inline(l.replace(/^\s*[-*] /, ""))}</li>`);
     else if (l.trim()) out.push(`<p class="mt-2">${inline(l)}</p>`);
   }
@@ -484,7 +525,7 @@ function Changes({ niche }: { niche: SpyNiche }) {
         ).map(([l, v]) => (
           <div key={l} className="card card-pad">
             <div className="label">{l}</div>
-            <div className="mt-1 text-2xl font-semibold">{num(v)}</div>
+            <div className="mt-1 text-2xl font-medium">{num(v)}</div>
           </div>
         ))}
       </div>

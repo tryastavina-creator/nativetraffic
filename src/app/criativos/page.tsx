@@ -1,5 +1,6 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
+import { PlatformLogo } from "@/components/PlatformLogo";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { int, money, pct } from "@/components/format";
@@ -88,6 +89,11 @@ export default function Criativos() {
       .finally(() => setLoading(false));
   }, [preset, reload]);
 
+  // Arriving from the ad studio opens the library.
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get("tab") === "variants") setTab("variants");
+  }, []);
+
   const allVariants = data?.variants ?? [];
   const products = useMemo(
     () =>
@@ -113,10 +119,10 @@ export default function Criativos() {
   }
 
   return (
-    <div className="mx-auto max-w-[1500px]">
+    <div>
       <header className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight">Criativos</h1>
+          <h1 className="page-title">Criativos</h1>
           <p className="mt-1 text-sm text-muted">
             Resultado por imagem, por headline e pelo combo das duas, separado por produto. Adicione criativos do spy e gere variações.
           </p>
@@ -129,7 +135,7 @@ export default function Criativos() {
             </button>
           </div>
         </div>
-        <div className="flex flex-wrap gap-1 rounded-lg border border-line bg-panel p-1">
+        <div className="flex flex-wrap gap-1 rounded-xl border border-line bg-panel p-1">
           {PRESETS.map(([id, label]) => (
             <button key={id} onClick={() => setPreset(id)} className={`chip ${preset === id ? "chip-on" : ""}`}>
               {label}
@@ -151,7 +157,7 @@ export default function Criativos() {
       {!!data?.warnings.length && <p className="mt-3 text-xs text-faint">{data.warnings.join(" · ")}</p>}
 
       <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
-        <div className="flex gap-1 rounded-lg border border-line bg-panel p-1">
+        <div className="flex gap-1 rounded-xl border border-line bg-panel p-1">
           {(
             [
               ["images", `Imagens${data ? ` (${images.length})` : ""}`],
@@ -218,6 +224,7 @@ export default function Criativos() {
                 onProduct={(p) => setProduct(`img:${imageKey(r.thumbnail)}`, p)}
                 image={r.thumbnail}
                 title={r.title}
+                platform={r.platform}
                 meta={`${PLATFORM_LABEL[r.platform]} · ${r.campaignName}`}
                 perf={r}
                 canGenerate={!!data.hasImageAi}
@@ -328,6 +335,7 @@ function Card({
   image,
   title,
   meta,
+  platform,
   perf,
   canGenerate,
   onGenerate,
@@ -338,6 +346,7 @@ function Card({
   image: string;
   title: string;
   meta: string;
+  platform?: string;
   perf: Perf;
   canGenerate: boolean;
   onGenerate: () => void;
@@ -349,7 +358,7 @@ function Card({
     <div className="card overflow-hidden">
       <div className="relative aspect-[16/9] bg-panel2">
         {image && <img src={image} alt="" className="h-full w-full object-cover" loading="lazy" />}
-        {perf.estimated && <span className="absolute left-2 top-2 rounded bg-black/70 px-1.5 py-0.5 text-[10px] text-warn">estimado</span>}
+        {perf.estimated && <span className="absolute left-2 top-2 rounded on-dark bg-black/70 px-1.5 py-0.5 text-[10px] text-warn">estimado</span>}
         <div className="absolute right-2 top-2">
           <ProductSelect value={product} products={products} onChange={onProduct} overlay />
         </div>
@@ -359,8 +368,9 @@ function Card({
           <div className="line-clamp-2 text-sm font-medium" title={title}>
             {title || "(sem título)"}
           </div>
-          <div className="mt-0.5 truncate text-[11px] text-faint" title={meta}>
-            {meta}
+          <div className="mt-1 flex items-center gap-1.5 text-[11px] text-faint" title={meta}>
+            {platform && <PlatformLogo id={platform} size={16} />}
+            <span className="truncate">{meta}</span>
           </div>
         </div>
         <dl className="grid grid-cols-3 gap-2 text-xs">
@@ -383,7 +393,7 @@ function Stat({ label, value, tone }: { label: string; value: string; tone?: "go
   const c = tone === "good" ? "text-accent" : tone === "bad" ? "text-bad" : tone === "warn" ? "text-warn" : "";
   return (
     <div>
-      <dt className="text-[10px] uppercase tracking-wider text-faint">{label}</dt>
+      <dt className="text-xs text-faint">{label}</dt>
       <dd className={`truncate ${c}`}>{value}</dd>
     </div>
   );
@@ -557,6 +567,9 @@ const STATUS_LABEL = { new: "nova", published: "no ar (pausada)", archived: "arq
 const styleLabel = (id: string) => STYLES.find((s) => s.id === id)?.label ?? id;
 const modeLabel = (id: string) => VARY_MODES.find((s) => s.id === id)?.label ?? id;
 
+/** Added by hand or made in the ad studio: has no original ad, so it goes up through a campaign. */
+const loose = (v: CreativeVariant) => v.origin === "spy" || !v.source.campaignId;
+
 function Library({ variants, products, onChanged }: { variants: CreativeVariant[]; products: string[]; onChanged: () => void }) {
   const [filter, setFilter] = useState<"new" | "published" | "archived">("new");
   const [busy, setBusy] = useState<string | null>(null);
@@ -565,7 +578,7 @@ function Library({ variants, products, onChanged }: { variants: CreativeVariant[
   const groups = useMemo(() => {
     const g = new Map<string, CreativeVariant[]>();
     for (const v of variants.filter((x) => x.status === filter)) {
-      const k = v.origin === "spy" ? `spy:${v.assetId}` : `${v.source.platform}:${v.source.itemId}`;
+      const k = loose(v) ? `spy:${v.assetId}` : `${v.source.platform}:${v.source.itemId}`;
       g.set(k, [...(g.get(k) ?? []), v]);
     }
     return [...g.values()];
@@ -610,14 +623,15 @@ function Library({ variants, products, onChanged }: { variants: CreativeVariant[
 
       {groups.map((vs) => {
         const s = vs[0].source;
-        const spy = vs[0].origin === "spy";
+        const spy = loose(vs[0]);
         return (
           <div key={spy ? vs[0].assetId : `${s.platform}:${s.itemId}`} className="mt-6">
             <div className="mb-2 flex flex-wrap items-center gap-2 text-xs text-faint">
               {spy ? (
                 <span className="rounded bg-info/15 px-1.5 py-0.5 text-[10px] text-info">ADICIONADO · {s.campaignName}</span>
               ) : (
-                <span>
+                <span className="flex items-center gap-1.5">
+                  <PlatformLogo id={s.platform} size={18} />
                   {PLATFORM_LABEL[s.platform]} · {s.campaignName}
                 </span>
               )}
@@ -637,10 +651,10 @@ function Library({ variants, products, onChanged }: { variants: CreativeVariant[
               />
             </div>
             <div className="flex gap-3 overflow-x-auto pb-2">
-              <div className={`w-60 shrink-0 overflow-hidden rounded-xl border border-dashed border-accent/50 ${spy ? "hidden" : ""}`}>
+              <div className={`w-60 shrink-0 overflow-hidden rounded-xl border border-dashed border-brand/50 ${spy ? "hidden" : ""}`}>
                 <div className="relative">
                   <img src={s.imageUrl} alt="" className="aspect-[16/9] w-full object-cover" />
-                  <span className="absolute right-2 top-2 rounded bg-accent px-1.5 py-0.5 text-[10px] font-semibold text-black">ORIGINAL</span>
+                  <span className="absolute right-2 top-2 rounded bg-brand px-1.5 py-0.5 text-[10px] font-semibold text-onbrand">ORIGINAL</span>
                 </div>
                 <div className="p-3 text-xs">
                   <div className="line-clamp-2">{s.title}</div>
@@ -650,7 +664,7 @@ function Library({ variants, products, onChanged }: { variants: CreativeVariant[
                 <div key={v.id} className="w-64 shrink-0 overflow-hidden rounded-xl border border-line bg-panel">
                   <div className="relative">
                     <img src={`/api/assets/${v.assetId}`} alt="" className="aspect-[16/9] w-full object-cover" loading="lazy" />
-                    <span className="absolute left-2 top-2 rounded bg-black/70 px-1.5 py-0.5 text-[10px] text-accent">
+                    <span className="absolute left-2 top-2 rounded on-dark bg-black/70 px-1.5 py-0.5 text-[10px] text-accent">
                       {STATUS_LABEL[v.status]} · {spy ? `headline ${i + 1}` : `variação ${i + 1}`}
                     </span>
                   </div>
@@ -734,7 +748,7 @@ function ProductSelect({ value, products, onChange, overlay }: { value: string; 
   return (
     <select
       aria-label="Produto"
-      className={`rounded border px-1.5 py-0.5 text-[10px] font-semibold ${overlay ? "border-black/30 bg-black/70 text-white" : "border-line bg-panel"} ${value ? "" : "text-warn"}`}
+      className={`rounded border px-1.5 py-0.5 text-[10px] font-semibold ${overlay ? "border-black/30 on-dark bg-black/70 text-white" : "border-line bg-panel"} ${value ? "" : "text-warn"}`}
       value={value}
       onChange={(e) => {
         let p = e.target.value;
@@ -952,7 +966,7 @@ function AddCreative({
           <span className="mb-1.5 flex items-center justify-between text-xs text-zinc-300">
             Descrição (opcional)
             <button
-              className="text-[11px] text-info hover:underline disabled:opacity-50"
+              className="text-[11px] text-brand hover:underline disabled:opacity-50"
               disabled={!lines.length || genBusy}
               onClick={async () => {
                 setGenBusy(true);

@@ -1,4 +1,6 @@
 "use client";
+import { PlatformLogo } from "@/components/PlatformLogo";
+import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { CATEGORY_LABEL } from "@/lib/registry";
 import type { Category, Connection, ProviderDef } from "@/lib/types";
@@ -11,30 +13,15 @@ type Data = {
 };
 type Editing = { def: ProviderDef; conn?: Connection; newAccount?: boolean };
 
-const ORDER: Category[] = ["store", "tracker", "traffic", "payments", "fulfillment", "ai"];
+/** Connected on a page of their own. */
+const OWN_PAGE: Record<string, string> = { shopify: "/shopify", whop: "/whop", higgsfield: "/estudio", clarity: "/clarity", chargeflow: "/chargeflow", metalib: "/spy?source=meta", anstrex: "/spy", redtrack: "/redtrack", klaviyo: "/klaviyo", aftersell: "/aftersell" };
+const ORDER: Category[] = ["store", "tracker", "traffic", "payments", "retention", "fulfillment", "ai", "research"];
 
 export default function Integrations() {
+  const router = useRouter();
   const [data, setData] = useState<Data | null>(null);
   const [editing, setEditing] = useState<Editing | null>(null);
-  const [notice, setNotice] = useState<{ ok: boolean; text: string } | null>(null);
   const [picking, setPicking] = useState(false);
-
-  // Result of "Autorizar na Shopify" (the callback redirects back here).
-  useEffect(() => {
-    const q = new URLSearchParams(window.location.search);
-    const st = q.get("shopify");
-    if (!st) return;
-    const text =
-      st === "ok"
-        ? "Shopify autorizada e conectada."
-        : st === "missing"
-          ? "Salve primeiro o domínio, o Client ID e o Client secret da Shopify."
-          : st === "badshop"
-            ? "O domínio precisa terminar em .myshopify.com."
-            : `A Shopify recusou a autorização: ${q.get("detail") ?? "erro desconhecido"}`;
-    setNotice({ ok: st === "ok", text });
-    window.history.replaceState(null, "", "/integrations");
-  }, []);
 
   const load = () => fetch("/api/integrations").then((r) => r.json()).then(setData);
   useEffect(() => {
@@ -57,13 +44,13 @@ export default function Integrations() {
   const connectedCount = data?.connections.length ?? 0;
 
   return (
-    <div className="mx-auto max-w-[1200px]">
+    <div>
       <header>
-        <h1 className="text-2xl font-semibold tracking-tight">Integrações</h1>
+        <h1 className="page-title">Integrações</h1>
         <p className="mt-1 text-sm text-muted">
           Conecte loja, fontes de tráfego, tracker, processador de pedidos e servidores MCP. As credenciais são
           criptografadas no servidor e nunca voltam inteiras para o navegador.
-          <span className="ml-2 rounded bg-accent/10 px-1.5 py-0.5 text-xs text-accent">{connectedCount} conectadas</span>
+          <span className="pill pill-good ml-2">{connectedCount} conectadas</span>
         </p>
       </header>
 
@@ -71,15 +58,6 @@ export default function Integrations() {
         <div className="mt-5 rounded-xl border border-warn/30 bg-warn/5 px-4 py-3 text-sm text-warn">
           A mesma conta está conectada mais de uma vez: {duplicates.map((d) => d.label ?? d.provider).join(", ")}. O gasto é
           contado uma vez só, mas você pode abrir o card repetido e clicar em Desconectar.
-        </div>
-      )}
-      {notice && (
-        <div
-          className={`mt-5 rounded-xl border px-4 py-3 text-sm ${
-            notice.ok ? "border-accent/30 bg-accent/5 text-accent" : "border-bad/30 bg-bad/5 text-bad"
-          }`}
-        >
-          {notice.text}
         </div>
       )}
       {data?.storage.backend === "disk" && data.storage.production && (
@@ -105,8 +83,8 @@ export default function Integrations() {
         return (
           <section key={cat}>
             {cat === "traffic" ? (
-              <div className="mb-3 mt-8 flex items-center justify-between">
-                <h2 className="text-sm font-semibold text-zinc-300">{CATEGORY_LABEL[cat]}</h2>
+              <div className="mb-4 mt-10 flex flex-wrap items-center justify-between gap-3">
+                <h2 className="text-lg font-medium tracking-tight">{CATEGORY_LABEL[cat]}</h2>
                 <div className="flex items-center gap-2">
                   <RecoverButton onDone={load} />
                   <button className="btn-primary py-1.5 text-xs" onClick={() => setPicking(true)}>
@@ -119,7 +97,7 @@ export default function Integrations() {
             )}
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {list.flatMap((p) => [
-                <ProviderCard key={p.id} def={p} conn={byId.get(p.id)} onOpen={() => setEditing({ def: p, conn: byId.get(p.id) })} />,
+                <ProviderCard key={p.id} def={p} conn={byId.get(p.id)} onOpen={() => (OWN_PAGE[p.id] ? router.push(OWN_PAGE[p.id]) : setEditing({ def: p, conn: byId.get(p.id) }))} />,
                 // Extra accounts of the same source (e.g. a second Taboola account).
                 ...(data?.connections ?? [])
                   .filter((c) => c.provider === p.id && c.id !== p.id && !c.archivedAt)
@@ -166,7 +144,7 @@ export default function Integrations() {
       })}
 
       <section>
-        <div className="mb-3 mt-8 flex items-center justify-between">
+        <div className="mb-4 mt-10 flex flex-wrap items-center justify-between gap-3">
           <h2 className="text-sm font-semibold text-zinc-300">{CATEGORY_LABEL.mcp}</h2>
           {data && (
             <button className="btn-ghost" onClick={() => setEditing({ def: data.mcpTemplate })}>
@@ -300,14 +278,7 @@ function SourcePicker({
 }
 
 function Logo({ def }: { def: ProviderDef }) {
-  return (
-    <div
-      className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-[11px] font-bold"
-      style={{ background: `${def.color}22`, color: def.color }}
-    >
-      {def.initials}
-    </div>
-  );
+  return <PlatformLogo id={def.id} size={38} fallback={def.initials} color={def.color} />;
 }
 
 function StatusDot({ conn }: { conn?: Connection }) {
@@ -343,8 +314,9 @@ function ProviderCard({ def, conn, onOpen }: { def: ProviderDef; conn?: Connecti
         </div>
       </div>
       <div className="mt-4 flex items-center justify-between">
-        <StatusDot conn={conn} />
-        <span className="text-xs text-faint group-hover:text-zinc-300">{conn ? "Gerenciar" : "Conectar"} →</span>
+        {/* No key to fill in: the data arrives by another way (Anstrex, through the bot). */}
+        {def.id !== "anstrex" ? <StatusDot conn={conn} /> : <span className="text-xs text-muted">Pelo robô do Spy</span>}
+        <span className="text-xs text-faint group-hover:text-zinc-300">{def.id === "anstrex" ? "Abrir" : conn ? "Gerenciar" : "Conectar"} →</span>
       </div>
       {conn?.lastTestMessage && (
         <p className={`mt-2 truncate text-[11px] ${conn.lastTestOk ? "text-faint" : "text-bad/80"}`}>{conn.lastTestMessage}</p>
@@ -424,7 +396,6 @@ function ConnectDrawer({
 
   const origin = typeof window !== "undefined" ? window.location.origin : "";
   const webhookUrl = `${origin}/api/webhooks/wio`;
-  const shopifyCallback = `${origin}/api/shopify/callback`;
 
   return (
     <div className="fixed inset-0 z-50 flex justify-end bg-black/60 backdrop-blur-sm" onClick={onClose}>
@@ -441,7 +412,7 @@ function ConnectDrawer({
         </div>
         <p className="mt-4 text-sm text-muted">{def.description}</p>
         {def.docsUrl && (
-          <a href={def.docsUrl} target="_blank" rel="noreferrer" className="mt-1 inline-block text-xs text-info hover:underline">
+          <a href={def.docsUrl} target="_blank" rel="noreferrer" className="mt-1 inline-block text-xs text-brand hover:underline">
             Documentação da API ↗
           </a>
         )}
@@ -490,7 +461,7 @@ function ConnectDrawer({
           {def.id === "wio" && (
             <div className="rounded-lg border border-line bg-bg p-3 text-xs">
               <div className="text-zinc-300">URL de webhook (se a Wiio oferecer webhooks)</div>
-              <code className="mt-1 block break-all text-accent">{webhookUrl}</code>
+              <code className="mt-1 block break-all text-brand">{webhookUrl}</code>
               <div className="mt-1 text-faint">Envie eventos de pedido, reembolso e chargeback. Assinatura HMAC-SHA256 no header x-wio-signature.</div>
             </div>
           )}
@@ -545,27 +516,6 @@ function ConnectDrawer({
               </button>
             )}
           </div>
-
-          {def.id === "shopify" && (
-            <div className="space-y-3 rounded-lg border border-accent/30 bg-accent/5 p-4 text-xs">
-              <div className="text-sm font-medium text-zinc-100">Autorizar na Shopify</div>
-              {savedId && values.clientId ? (
-                <>
-                  <p className="text-muted">
-                    Antes de clicar, confira no Dev Dashboard → seu app → <b>Versions</b> se a versão ativa tem em{" "}
-                    <b>Allowed redirection URL(s)</b> exatamente:
-                  </p>
-                  <code className="block break-all rounded bg-bg px-2 py-1.5 text-accent">{shopifyCallback}</code>
-                  <a href="/api/shopify/install" className="btn-primary inline-flex">
-                    Autorizar na Shopify →
-                  </a>
-                  <p className="text-faint">Você vai para a tela da loja, aprova o app e volta para cá já conectado.</p>
-                </>
-              ) : (
-                <p className="text-muted">Preencha o domínio, o Client ID e o Client secret e clique em Conectar. O botão aparece logo aqui.</p>
-              )}
-            </div>
-          )}
         </form>
 
         {tools && (
@@ -574,7 +524,7 @@ function ConnectDrawer({
             <ul className="space-y-2">
               {tools.map((t) => (
                 <li key={t.name} className="rounded-lg border border-line bg-bg p-3">
-                  <code className="text-xs text-accent">{t.name}</code>
+                  <code className="text-xs text-brand">{t.name}</code>
                   {t.description && <p className="mt-1 line-clamp-3 text-xs text-muted">{t.description}</p>}
                 </li>
               ))}

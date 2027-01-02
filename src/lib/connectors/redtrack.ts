@@ -1,4 +1,4 @@
-import { platformFromUtm } from "../registry";
+import { PLATFORM_LABEL, platformFromUtm } from "../registry";
 import type { Credentials, DateRange, SpendRow, TestResult } from "../types";
 import { cached, hashKey } from "../cache";
 import { http, num } from "./http";
@@ -47,16 +47,23 @@ function detectIc(rows: Row[], purchaseKey: string | undefined, override?: strin
 
 export async function test(c: Credentials): Promise<TestResult> {
   const today = new Date().toISOString().slice(0, 10);
-  await reportLive(c, { from: today, to: today }, "date");
+  try {
+    await reportLive(c, { from: today, to: today }, "date");
+  } catch (e) {
+    const status = /^(\d{3})\b/.exec((e as Error).message)?.[1];
+    if (status === "401" || status === "403") throw new Error("O RedTrack recusou a chave. Confira a API key e se o plano inclui acesso à API.");
+    if (status === "429") throw new Error("Muitas consultas seguidas ao RedTrack. Espere um minuto e tente de novo.");
+    throw new Error("O RedTrack não respondeu. Tente de novo em alguns minutos.");
+  }
   return { ok: true, message: "API key válida" };
 }
 
 /** Cached: RedTrack rate-limits hard (429), and the dashboard asks for the same report often. */
-async function report(c: Credentials, range: DateRange, group: string): Promise<Row[]> {
-  return (await cached(hashKey("rt", c.apiKey, range, group), () => reportLive(c, range, group))).value;
+async function report(c: Credentials, range: DateRange, group: string, sourceIds?: string[]): Promise<Row[]> {
+  return (await cached(hashKey("rt", c.apiKey, range, group, sourceIds ?? []), () => reportLive(c, range, group, sourceIds))).value;
 }
 
-async function reportLive(c: Credentials, range: DateRange, group: string): Promise<Row[]> {
+async function reportLive(c: Credentials, range: DateRange, group: string, sourceIds?: string[]): Promise<Row[]> {
   const qs = new URLSearchParams({
     api_key: c.apiKey,
     date_from: range.from,
@@ -64,6 +71,7 @@ async function reportLive(c: Credentials, range: DateRange, group: string): Prom
     group,
     per: "1000",
   });
+  if (sourceIds?.length) qs.set("source_id", sourceIds.join(","));
   const res = await http<Row[] | { items?: Row[]; data?: Row[] }>(`${BASE}/report?${qs}`);
   return Array.isArray(res) ? res : (res.items ?? res.data ?? []);
 }
@@ -139,6 +147,18 @@ export async function fetchCampaigns(c: Credentials, range: DateRange, icField?:
   }));
 }
 
+/** Campaign and traffic source of one click; null when RedTrack no longer has it. Nothing else of the visit is kept. */
+export async function fetchClick(c: Credentials, id: string): Promise<{ campaign: string; source: string } | null> {
+  try {
+    const r = await http<{ campaign?: string; source?: string }>(`${BASE}/tracks/${encodeURIComponent(id)}`, { headers: { "X-Auth-Token": c.apiKey }, signal: AbortSignal.timeout(8000) });
+    const click = { campaign: String(r.campaign ?? "").trim(), source: String(r.source ?? "").trim() };
+    return click.campaign || click.source ? click : null;
+  } catch (e) {
+    if (/^404\b/.test((e as Error).message)) return null;
+    throw e;
+  }
+}
+
 export type RtCampaignInfo = { id: string; title: string; status: string; url: string };
 
 /** Finds the click URL in a RedTrack campaign object (field names vary): any http(s) string carrying the campaign id. */
@@ -180,5 +200,68 @@ export async function listCampaigns(c: Credentials): Promise<RtCampaignInfo[]> {
         };
       });
     }, { ttl: 10 * 60_000 })
+  ).value;
+}
+
+/** Ways to break down the report in the RedTrack page. */
+export const RT_GROUPS = ["campaign", "source", "landing", "offer", "country", "device", "date"] as const;
+export type RtGroup = (typeof RT_GROUPS)[number];
+export type RtRow = { id: string; name: string; clicks: number; lpViews: number; lpClicks: number; ic: number | null; conversions: number; revenue: number; cost: number };
+
+/** The same purchase, revenue and cost fields the rest of the CRM uses. */
+export async function fetchBreakdown(c: Credentials, range: DateRange, group: RtGroup, icField?: string, sourceIds?: string[]): Promise<RtRow[]> {
+  const rows = await report(c, range, group, sourceIds);
+  const k = { cost: chooseKey(rows, COST), revenue: chooseKey(rows, REVENUE), conversions: chooseKey(rows, CONVERSIONS) };
+  const ic = detectIc(rows, k.conversions, icField).key;
+  const get = (r: Row, key?: string) => (key ? num(r[key]) : 0);
+  return rows.map((r, i) => {
+    const title = r[`${group}_title`] ?? r[group] ?? r[`${group}_id`];
+    return {
+      id: `${r[`${group}_id`] ?? title ?? ""}#${i}`,
+      name: title ? String(title) : "Não informado",
+      clicks: num(r.clicks),
+      lpViews: num(r.lp_views),
+      lpClicks: num(r.lp_clicks),
+      ic: ic ? num(r[ic]) : null,
+      conversions: get(r, k.conversions),
+      revenue: get(r, k.revenue),
+      cost: get(r, k.cost),
+    };
+  });
+}
+
+export type RtSource = { key: string; name: string; ids: string[] };
+/** Traffic sources with data in the last 90 days, so one that is paused now can still be picked. Accounts of the same platform become one. */
+export async function fetchSources(c: Credentials, today: string): Promise<RtSource[]> {
+  const from = new Date(Date.parse(`${today}T00:00:00Z`) - 89 * 86_400_000).toISOString().slice(0, 10);
+  const out = new Map<string, RtSource>();
+  for (const r of await report(c, { from, to: today }, "source")) {
+    const id = String(r.source_id ?? "");
+    if (!id) continue;
+    const title = String(r.source_title ?? r.source ?? id);
+    const platform = platformFromUtm(title);
+    const known = platform !== "other" && platform !== "untracked";
+    const key = known ? platform : id;
+    const s = out.get(key) ?? { key, name: known ? (PLATFORM_LABEL[platform] ?? title) : title, ids: [] };
+    if (!s.ids.includes(id)) s.ids.push(id);
+    out.set(key, s);
+  }
+  return [...out.values()].sort((a, b) => a.name.localeCompare(b.name));
+}
+
+export type RtProblem = { critical: boolean; what: string; description: string; since?: string };
+/** Open problems of RedTrack's Health Center: broken integrations, failing postbacks, domains. */
+export async function fetchProblems(c: Credentials): Promise<RtProblem[]> {
+  return (
+    await cached(
+      hashKey("rt-health", c.apiKey),
+      async () => {
+        const r = await http<{ items?: { severity?: string; description?: string; object_id?: string; first_seen_at?: string; details?: { title?: string } }[] }>(
+          `${BASE}/health-center/findings?${new URLSearchParams({ api_key: c.apiKey, status: "open", per_page: "50" })}`,
+        );
+        return (r.items ?? []).map((x) => ({ critical: x.severity === "critical", what: x.details?.title ?? x.object_id ?? "", description: x.description ?? "", since: x.first_seen_at }));
+      },
+      { ttl: 30 * 60_000 },
+    )
   ).value;
 }

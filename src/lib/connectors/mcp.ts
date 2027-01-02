@@ -16,7 +16,7 @@ async function post(c: Credentials, body: unknown, sessionId?: string) {
   };
   if (c.authHeader) headers.Authorization = c.authHeader;
   if (sessionId) headers["Mcp-Session-Id"] = sessionId;
-  const res = await fetch(c.url, { method: "POST", headers, body: JSON.stringify(body), cache: "no-store" });
+  const res = await fetch(c.url, { method: "POST", headers, body: JSON.stringify(body), cache: "no-store", signal: AbortSignal.timeout(60_000) });
   const text = await res.text();
   if (!res.ok) throw new Error(`${res.status} ${res.statusText}: ${text.slice(0, 300)}`);
   return { res, text };
@@ -66,8 +66,16 @@ async function call(c: Credentials, method: string, params: unknown) {
   return r?.result;
 }
 
+export type McpTool = {
+  name: string;
+  title?: string;
+  description?: string;
+  annotations?: { title?: string; readOnlyHint?: boolean };
+  inputSchema?: { properties?: Record<string, unknown>; required?: string[] };
+};
+
 export async function listTools(c: Credentials) {
-  const r = (await call(c, "tools/list", {})) as { tools?: { name: string; description?: string }[] };
+  const r = (await call(c, "tools/list", {})) as { tools?: McpTool[] };
   return r?.tools ?? [];
 }
 

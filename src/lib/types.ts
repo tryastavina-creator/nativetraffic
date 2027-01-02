@@ -1,6 +1,6 @@
 export type DateRange = { from: string; to: string }; // YYYY-MM-DD, inclusive
 
-export type Category = "store" | "traffic" | "tracker" | "payments" | "fulfillment" | "ai" | "mcp";
+export type Category = "store" | "traffic" | "tracker" | "payments" | "fulfillment" | "ai" | "retention" | "research" | "mcp";
 
 export type FieldDef = {
   key: string;
@@ -55,6 +55,38 @@ export type SpendRow = {
   archived?: boolean;
 };
 
+/** Order kept in the CRM. The customer is only Shopify's id: no name, e-mail, phone or address is read or stored. */
+export type CrmOrder = Order & {
+  updatedAt: string;
+  cancelled: boolean;
+  customerId?: string;
+  /** Orders this customer has in Shopify, including any older than what the app can read. */
+  customerOrders?: number;
+  /** Who processed the payment, e.g. ["Whop"]. */
+  gateways?: string[];
+};
+
+/** A Whop payment as the CRM keeps it: no name, e-mail, phone or address. Amounts in `currency`. */
+export type WhopPayment = {
+  id: string;
+  createdAt: string;
+  paidAt?: string;
+  status: string;
+  substatus: string;
+  currency: string;
+  total: number;
+  /** The same sale in the buyer's currency and in dollars, to find its Shopify order. */
+  otherTotals: number[];
+  /** Missing when Whop didn't say what was left after its fees. */
+  fee?: number;
+  refunded: number;
+  method?: string;
+  product?: string;
+  country?: string;
+  declineCode?: string;
+  renewal?: boolean;
+};
+
 export type OrderLine = { product: string; quantity: number; price: number; unitCost: number };
 
 export type Order = {
@@ -63,13 +95,20 @@ export type Order = {
   name?: string;
   date: string;
   createdAt: string;
+  /** Amounts in the CRM's currency. */
   total: number;
   refunded: number;
+  /** What the store charged, when it sold in another currency. */
+  original?: { total: number; currency: string };
+  /** App that created the order, e.g. "Voss Checkout". */
+  app?: string;
   country?: string;
   utmSource?: string;
   utmCampaign?: string;
   /** Last-visit referrer, e.g. "https://nowhealthy.site/". */
   referrer?: string;
+  /** RedTrack's id of the ad click, when the order carries it. */
+  clickId?: string;
   isSubscription?: boolean;
   /** Bought a post-purchase / order-bump upsell (tag set by Zipify OCU, AfterSell…). */
   hasUpsell?: boolean;

@@ -417,7 +417,7 @@ export function CampaignStudio({
       <div className="h-full w-full max-w-5xl overflow-y-auto border-l border-line bg-bg p-6" onClick={(e) => e.stopPropagation()}>
         <div className="flex items-start justify-between gap-4">
           <div className="min-w-0">
-            <h2 className="truncate text-lg font-semibold">{title}</h2>
+            <h2 className="truncate text-lg font-medium">{title}</h2>
             <p className="text-xs text-muted">Escolha no resumo se a campanha sobe pausada (padrão) ou já ativada.</p>
           </div>
           <button onClick={onClose} className="text-muted hover:text-zinc-100" aria-label="Fechar">
@@ -529,7 +529,7 @@ export function CampaignStudio({
                           </option>
                         ))}
                       </select>
-                      <button className="text-xs text-info hover:underline" onClick={saveTemplate}>
+                      <button className="text-xs text-brand hover:underline" onClick={saveTemplate}>
                         Salvar como modelo
                       </button>
                     </div>
@@ -558,7 +558,7 @@ export function CampaignStudio({
                     <span className="mt-1 flex justify-between text-[11px] text-faint">
                       <span>Padrão: [PRODUTO] [DEVICE] [LANCE] [PAÍS] [DATA]</span>
                       {nameEdited && mode !== "edit" && (
-                        <button className="text-info hover:underline" onClick={() => setNameEdited(false)}>
+                        <button className="text-brand hover:underline" onClick={() => setNameEdited(false)}>
                           usar nome do padrão
                         </button>
                       )}
@@ -726,7 +726,7 @@ export function CampaignStudio({
                     onChange={(e) => setUrl(e.target.value)}
                   />
                   {mode !== "create" && detail?.url && url !== detail.url && (
-                    <button className="mt-1 text-[11px] text-info hover:underline" onClick={() => setUrl(detail.url)}>
+                    <button className="mt-1 text-[11px] text-brand hover:underline" onClick={() => setUrl(detail.url)}>
                       usar o link atual dos anúncios
                     </button>
                   )}
@@ -739,7 +739,7 @@ export function CampaignStudio({
                       items.length > 0 && (
                         <div className="flex flex-wrap items-center gap-2 text-[11px]">
                           <button
-                            className="text-info hover:underline disabled:opacity-50"
+                            className="text-brand hover:underline disabled:opacity-50"
                             disabled={descBusy}
                             onClick={async () => {
                               const need = items.filter((i) => !locked(i) && !i.newDesc.trim()).map((i) => ({ headline: i.newTitle, imageUrl: i.thumbnail }));
@@ -774,7 +774,7 @@ export function CampaignStudio({
                     {items.length === 0 && <p className="text-sm text-muted">A campanha não tem anúncios.</p>}
                     <div className="space-y-2">
                       {items.some(locked) && items.some((i) => !locked(i)) && (
-                        <div className="text-[10px] uppercase tracking-wider text-faint">Rodando ou pausados · dá para editar</div>
+                        <div className="text-xs text-faint">Rodando ou pausados · dá para editar</div>
                       )}
                       {items.map((i, idx) => {
                         if (locked(i)) return null;
@@ -830,7 +830,7 @@ export function CampaignStudio({
                     </div>
                     {items.some(locked) && (
                       <div className="mt-4">
-                        <div className="text-[10px] uppercase tracking-wider text-faint">
+                        <div className="text-xs text-faint">
                           Em revisão ou reprovados · a Taboola não deixa editar estes ({items.filter(locked).length})
                         </div>
                         <div className="mt-2 space-y-1.5">

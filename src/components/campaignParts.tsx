@@ -359,7 +359,7 @@ function BlocklistField({
           Blocklist {platform === "taboola" ? "(sites)" : "(ids de widget)"} · {total} bloqueio(s) além do modelo
         </span>
         {parse(text).length > 0 && (
-          <button className="text-[11px] text-info hover:underline" onClick={saveList}>
+          <button className="text-[11px] text-brand hover:underline" onClick={saveList}>
             Salvar como lista
           </button>
         )}
@@ -513,10 +513,10 @@ export function CreativePicker({
             <button
               key={g.key}
               onClick={() => add({ kind: "ad", imageUrl: g.image, headline: g.title, label: perfLine(g) })}
-              className={`relative overflow-hidden rounded-lg border text-left ${count(g.image) ? "border-accent" : "border-line"}`}
+              className={`relative overflow-hidden rounded-lg border text-left ${count(g.image) ? "border-brand" : "border-line"}`}
             >
               <img src={g.image} alt="" className="aspect-[16/9] w-full object-cover" loading="lazy" />
-              {count(g.image) > 0 && <span className="absolute right-1 top-1 rounded bg-accent px-1.5 text-[10px] font-semibold text-black">{count(g.image)}×</span>}
+              {count(g.image) > 0 && <span className="absolute right-1 top-1 rounded bg-brand px-1.5 text-[10px] font-semibold text-onbrand">{count(g.image)}×</span>}
               <div className="p-2 text-[11px]">
                 <div className="text-faint">{perfLine(g)}</div>
                 <div className="text-faint">{g.ads} anúncio(s)</div>
@@ -529,7 +529,7 @@ export function CreativePicker({
               key={g.key}
               disabled={!picks.length}
               onClick={() => target && update(target, { headline: g.title.slice(0, max) })}
-              className="rounded-lg border border-line p-2 text-left text-[11px] hover:border-accent disabled:opacity-50 sm:col-span-3"
+              className="rounded-lg border border-line p-2 text-left text-[11px] hover:border-brand disabled:opacity-50 sm:col-span-3"
             >
               <div className="text-zinc-200">{g.title}</div>
               <div className="text-faint">{perfLine(g)}</div>
@@ -541,7 +541,7 @@ export function CreativePicker({
               key={h.id}
               disabled={!picks.length}
               onClick={() => target && update(target, { headline: h.text.slice(0, max), ...(h.description ? { description: h.description } : {}) })}
-              className="rounded-lg border border-line p-2 text-left text-[11px] hover:border-accent disabled:opacity-50 sm:col-span-3"
+              className="rounded-lg border border-line p-2 text-left text-[11px] hover:border-brand disabled:opacity-50 sm:col-span-3"
             >
               <div className="text-zinc-200">{h.text}</div>
               <div className="text-faint">salva · {h.product}</div>
@@ -552,7 +552,7 @@ export function CreativePicker({
             <button
               key={a.key}
               onClick={() => add({ kind: "ad", imageUrl: a.thumbnail, headline: a.title, label: `${PLATFORM_LABEL[a.platform] ?? a.platform} · ${perfLine(a)}` })}
-              className={`overflow-hidden rounded-lg border text-left ${count(a.thumbnail) ? "border-accent" : "border-line"}`}
+              className={`overflow-hidden rounded-lg border text-left ${count(a.thumbnail) ? "border-brand" : "border-line"}`}
             >
               <img src={a.thumbnail} alt="" className="aspect-[16/9] w-full object-cover" loading="lazy" />
               <div className="p-2 text-[11px]">
@@ -575,7 +575,7 @@ export function CreativePicker({
                   label: `${v.origin === "spy" ? "adicionado" : "variação"}${v.product ? ` · ${v.product}` : ""} · ${v.source.campaignName}`,
                 })
               }
-              className={`overflow-hidden rounded-lg border text-left ${count(`/api/assets/${v.assetId}`) ? "border-accent" : "border-line"}`}
+              className={`overflow-hidden rounded-lg border text-left ${count(`/api/assets/${v.assetId}`) ? "border-brand" : "border-line"}`}
             >
               <img src={`/api/assets/${v.assetId}`} alt="" className="aspect-[16/9] w-full object-cover" loading="lazy" />
               <div className="p-2 text-[11px]">
@@ -597,10 +597,10 @@ export function CreativePicker({
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="label">Criativos escolhidos ({picks.length})</div>
             <div className="flex flex-wrap items-center gap-2 text-[11px]">
-              <button className="text-info hover:underline disabled:opacity-50" disabled={genBusy} onClick={() => fillDescriptions(false)}>
+              <button className="text-brand hover:underline disabled:opacity-50" disabled={genBusy} onClick={() => fillDescriptions(false)}>
                 {genBusy ? "Gerando…" : "Gerar descrições que faltam"}
               </button>
-              <button className="text-info hover:underline disabled:opacity-50" disabled={genBusy} onClick={() => fillDescriptions(true)}>
+              <button className="text-brand hover:underline disabled:opacity-50" disabled={genBusy} onClick={() => fillDescriptions(true)}>
                 Refazer todas
               </button>
               {platform === "taboola" && (
@@ -621,12 +621,12 @@ export function CreativePicker({
             </div>
           </div>
           {picks.map((p) => (
-            <div key={p.key} className={`rounded-lg border p-2 ${target === p.key ? "border-accent/60" : "border-line"}`} onClick={() => setTarget(p.key)}>
+            <div key={p.key} className={`rounded-lg border p-2 ${target === p.key ? "border-brand/60" : "border-line"}`} onClick={() => setTarget(p.key)}>
               <div className="flex items-start gap-2">
                 <img src={p.imageUrl} alt="" className="h-14 w-24 shrink-0 rounded object-cover" />
                 <div className="min-w-0 flex-1 space-y-1.5">
                   <div className="flex items-center gap-2">
-                    <span className={`text-[10px] ${target === p.key ? "text-accent" : "text-faint"}`}>●</span>
+                    <span className={`text-[10px] ${target === p.key ? "text-brand" : "text-faint"}`}>●</span>
                     <input
                       aria-label="Headline"
                       className="input py-1.5 text-xs"
@@ -650,7 +650,7 @@ export function CreativePicker({
                     <div className="flex w-12 shrink-0 flex-col items-end gap-1">
                       <span className="text-[10px] text-faint">{(p.description ?? "").length}/250</span>
                       <button
-                        className="text-[11px] text-info hover:underline disabled:opacity-50"
+                        className="text-[11px] text-brand hover:underline disabled:opacity-50"
                         disabled={oneBusy === p.key}
                         title="Gerar outra descrição para este criativo"
                         onClick={() => redoOne(p)}
@@ -749,7 +749,7 @@ export function CampaignHistory({
                 </tr>
                 {open === l.id && (
                   <tr>
-                    <td colSpan={7} className="bg-black/20">
+                    <td colSpan={7} className="bg-sink/20">
                       <ul className="space-y-1 text-xs">
                         {l.steps.map((x, i) => (
                           <li key={i} className={/Falhou|Erro|Não consegui|não enviados/.test(x) ? "text-bad" : "text-muted"}>

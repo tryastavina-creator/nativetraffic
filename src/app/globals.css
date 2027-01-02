@@ -2,27 +2,170 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  color-scheme: dark;
+/* Dark is the default. .on-dark keeps the dark set on labels that sit over a picture. */
+:root,
+.on-dark {
+  --bg: 4 9 10;
+  --panel: 10 18 20;
+  --panel2: 17 30 33;
+  --line: 25 41 44;
+  --line2: 41 64 68;
+  --muted: 158 178 176;
+  --faint: 120 142 140;
+  --z100: 241 246 245;
+  --z200: 224 232 230;
+  --z300: 204 215 213;
+  --z400: 155 172 170;
+  --z500: 107 126 124;
+  --z600: 76 95 94;
+  --z700: 55 73 73;
+  --lift: 255 255 255;
+  --sink: 0 0 0;
+  --brand: 143 211 195;
+  --onbrand: 12 26 23;
+  --accent: 74 222 128;
+  --warn: 245 181 68;
+  --bad: 248 113 113;
+  --info: 126 166 255;
+  --shadow: 0.8;
+  --card: linear-gradient(180deg, #0d181a, #0a1214);
+  --card-edge: inset 0 1px 0 rgb(255 255 255 / 0.03);
+  --ink-fade: #fff 35%, #8ba8a4;
+  --glow: 28 112 100;
+  --btn: #3df29a;
+  --btn-hover: #7bf7ba;
+  --btn-ink: #04150d;
+  --tip: #112023;
+  /* Series checked for colour-blind viewers on the card of each theme. */
+  --c-revenue: #3987e5;
+  --c-investment: #d95926;
+  --c-profit: #3df29a;
 }
+
+[data-theme="light"] {
+  --bg: 246 248 245;
+  --panel: 255 255 255;
+  --panel2: 238 242 238;
+  --line: 221 228 223;
+  --line2: 181 194 187;
+  --muted: 85 98 92;
+  --faint: 97 109 103;
+  --z100: 23 32 29;
+  --z200: 38 48 44;
+  --z300: 61 71 67;
+  --z400: 85 98 92;
+  --z500: 132 144 138;
+  --z600: 166 177 171;
+  --z700: 201 209 204;
+  --lift: 36 92 83;
+  --sink: 196 209 202;
+  --brand: 36 92 83;
+  --onbrand: 255 255 255;
+  --accent: 19 100 49;
+  --warn: 143 84 0;
+  --bad: 185 36 43;
+  --info: 36 86 184;
+  --shadow: 0.18;
+  --card: linear-gradient(180deg, #fff, #fff);
+  --card-edge: 0 1px 2px rgb(23 32 29 / 0.05);
+  --ink-fade: #17201d 35%, #3f5a52;
+  --glow: 36 92 83;
+  --btn: #245c53;
+  --btn-hover: #1b4840;
+  --btn-ink: #fff;
+  --tip: #fff;
+  --c-revenue: #2a78d6;
+  --c-investment: #d95926;
+  --c-profit: #178a62;
+}
+
+:root {
+  color-scheme: dark;
+  scrollbar-color: rgb(var(--line2)) transparent;
+}
+:root[data-theme="light"] { color-scheme: light; }
 
 body {
   @apply bg-bg text-zinc-100 antialiased;
-  font-feature-settings: "tnum" 1, "cv11" 1;
+}
+
+/* Soft green light behind the top left corner, fixed while the page scrolls. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(620px 420px at 60px -60px, rgb(var(--glow) / 0.2), transparent 70%),
+    radial-gradient(900px 380px at 45% -220px, rgb(var(--glow) / 0.1), transparent 70%);
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid rgb(var(--brand));
+    outline-offset: 2px;
+  }
+}
+
+::selection {
+  background: rgb(var(--brand) / 0.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 @layer components {
-  .card { @apply rounded-xl border border-line bg-panel; }
+  .page-title {
+    @apply bg-clip-text pb-1 text-[28px] font-medium leading-tight tracking-[-0.02em] text-transparent md:text-[32px];
+    background-image: linear-gradient(95deg, var(--ink-fade));
+  }
+  .card {
+    @apply rounded-2xl border border-line;
+    background: var(--card);
+    box-shadow: var(--card-edge);
+  }
   .card-pad { @apply p-5; }
-  .label { @apply text-[11px] font-medium uppercase tracking-wider text-faint; }
-  .h-section { @apply mb-3 mt-8 text-sm font-semibold text-zinc-300; }
-  .chip { @apply rounded-md px-2.5 py-1 text-xs text-muted transition hover:text-zinc-100; }
-  .chip-on { @apply bg-accent/15 text-accent; }
-  .input { @apply w-full rounded-lg border border-line bg-bg px-3 py-2 text-sm outline-none placeholder:text-faint focus:border-accent/60; }
-  .btn { @apply inline-flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium transition disabled:opacity-50; }
-  .btn-primary { @apply btn bg-accent text-black hover:bg-accent/90; }
-  .btn-ghost { @apply btn border border-line text-zinc-300 hover:bg-panel2; }
-  .tbl th { @apply px-3 py-2 text-left text-[11px] font-medium uppercase tracking-wider text-faint; }
-  .tbl td { @apply border-t border-line px-3 py-2.5 text-sm; }
+  .label { @apply text-xs font-medium text-faint; }
+  .h-section { @apply mb-4 mt-10 text-lg font-medium tracking-tight text-zinc-100; }
+  .chip { @apply rounded-lg border border-transparent px-3 py-1.5 text-xs text-muted transition-colors hover:text-zinc-100; }
+  .chip-on { @apply border-brand/20 bg-brand/15 text-brand hover:text-brand; }
+  .input { @apply w-full rounded-lg border border-line bg-bg px-3 py-2 text-sm outline-none transition-colors placeholder:text-faint hover:border-line2 focus:border-brand/60; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary {
+    @apply btn;
+    background: var(--btn);
+    color: var(--btn-ink);
+  }
+  .btn-primary:hover:not(:disabled) { background: var(--btn-hover); }
+  .btn-ghost { @apply btn border border-line bg-lift/[0.03] text-zinc-300 hover:border-line2 hover:bg-panel2 hover:text-zinc-100; }
+  .pill { @apply inline-flex items-center gap-1 whitespace-nowrap rounded-full border px-2 py-0.5 text-xs font-medium; }
+  .pill-good { @apply border-accent/20 bg-accent/10 text-accent; }
+  .pill-bad { @apply border-bad/20 bg-bad/10 text-bad; }
+  .pill-flat { @apply border-line bg-panel2 text-muted; }
+  table { font-variant-numeric: tabular-nums; }
+  .tbl thead { @apply bg-lift/[0.03]; }
+  .tbl th { @apply whitespace-nowrap px-4 py-3 text-xs font-normal text-muted; }
+  .tbl th:not([class*="text-right"]) { @apply text-left; }
+  .tbl td { @apply border-t border-line px-4 py-3 text-sm; }
+  .tbl tbody tr { @apply transition-colors hover:bg-lift/[0.03]; }
 }
+
+/* Orders travelling from the store to the CRM (Shopify page). */
+@keyframes travel {
+  from { left: 0; opacity: 0; }
+  15%, 85% { opacity: 1; }
+  to { left: calc(100% - 8px); opacity: 0; }
+}
+.travel { animation: travel 1.8s linear infinite; }
+
+/* White logo tiles need an edge on a white card. */
+[data-theme="light"] .logo-tile { box-shadow: 0 0 0 1px rgb(var(--line)); }
+
+.theme-switching *, .theme-switching *::before, .theme-switching *::after { transition: none !important; }

@@ -1,20 +1,20 @@
 "use client";
+import { PlatformLogo } from "@/components/PlatformLogo";
+import { ArrowDownRight, ArrowUpRight, CircleDollarSign, Megaphone, Minus, RefreshCw, Wallet, type LucideIcon } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import {
   Area,
   CartesianGrid,
-  ComposedChart,
+  AreaChart,
+  LineChart,
   Line,
-  Cell,
-  Pie,
-  PieChart,
   ResponsiveContainer,
   Tooltip,
   XAxis,
   YAxis,
 } from "recharts";
-import { PLATFORM_COLOR, compact, int, money, pct } from "@/components/format";
+import { compact, int, money, pct } from "@/components/format";
 import type { Metrics } from "@/lib/metrics";
 
 type Payload = Metrics & { previous: Metrics | null };
@@ -133,10 +133,18 @@ export default function Dashboard() {
   const ch = (a?: number, b?: number) => (a === undefined || b === undefined ? undefined : { cur: a, prev: b });
 
   return (
-    <div className="mx-auto max-w-[1400px]">
+    <div>
       <header className="flex flex-col gap-4 xl:flex-row xl:items-end xl:justify-between">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight">Dashboard</h1>
+          <div className="mb-2 flex items-center gap-2 text-sm text-muted">
+            <span className={`h-2 w-2 rounded-full ring-4 ${loading ? "bg-warn ring-warn/15" : error ? "bg-bad ring-bad/15" : "bg-zinc-100 ring-lift/10"}`} />
+            {loading
+              ? "Atualizando…"
+              : updatedAt
+                ? `Atualizado às ${updatedAt.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" })}`
+                : "Sem dados"}
+          </div>
+          <h1 className="page-title">Resultado da operação</h1>
           <p className="mt-1 text-sm text-muted">
             {m ? `${fmtDate(m.range.from)} → ${fmtDate(m.range.to)}` : "Carregando…"}
             {m?.previous && (
@@ -174,8 +182,8 @@ export default function Dashboard() {
           </p>
         </div>
 
-        <div className="flex flex-col gap-2 xl:items-end">
-          <div className="flex flex-wrap gap-1 rounded-lg border border-line bg-panel p-1">
+        <div className="flex shrink-0 flex-col gap-2 xl:items-end">
+          <div className="flex flex-wrap gap-1 rounded-xl border border-line bg-panel p-1">
             {PRESETS.map(([id, label]) => (
               <button key={id} onClick={() => setPreset(id)} className={`chip ${preset === id ? "chip-on" : ""}`}>
                 {label}
@@ -209,14 +217,9 @@ export default function Dashboard() {
                 Aplicar
               </button>
             )}
-            <button
-              className="btn-ghost flex items-center gap-1.5 py-1.5"
-              disabled={loading}
-              title={updatedAt ? `Atualizado às ${updatedAt.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" })}` : ""}
-              onClick={() => setRefresh(Date.now())}
-            >
-              <span className={loading ? "inline-block animate-spin" : "inline-block"}>↻</span>
-              {loading ? "Atualizando…" : "Atualizar"}
+            <button className="btn-ghost py-1.5" disabled={loading} onClick={() => setRefresh(Date.now())}>
+              <RefreshCw size={15} className={loading ? "animate-spin" : ""} aria-hidden />
+              Atualizar
             </button>
           </div>
         </div>
@@ -230,7 +233,7 @@ export default function Dashboard() {
         </Banner>
       )}
       {m && !m.dataSources.demo && !ordersOk && (
-        <Banner tone="warn" action={{ href: "/integrations", label: "Conectar Shopify →" }}>
+        <Banner tone="warn" action={{ href: "/shopify", label: "Conectar Shopify →" }}>
           O custo de tráfego já está chegando. Falta conectar a Shopify para ver receita, ROAS, CPA e lucro.
         </Banner>
       )}
@@ -243,42 +246,57 @@ export default function Dashboard() {
       {!!m?.warnings.length && <p className="mt-3 text-xs text-faint">{m.warnings.join(" · ")}</p>}
 
       <div className={`transition-opacity ${loading ? "opacity-50" : ""}`}>
-        <h2 className="h-section">Resultado operacional</h2>
-        <div className="grid grid-cols-2 gap-3 lg:grid-cols-5">
-          <Kpi label="Investimento" value={k && spendOk ? money(k.investment, cur) : "—"} hint={spendOk ? "Gasto total em ads" : noSpend} change={spendOk ? ch(k?.investment, p?.investment) : undefined} invert />
-          <Kpi label="Receita" value={k && ordersOk ? money(k.revenue, cur) : "—"} hint={ordersOk ? "Receita bruta Shopify" : noOrders} tone="good" change={ordersOk ? ch(k?.revenue, p?.revenue) : undefined} />
-          <Kpi
+        <div className="mt-8 grid gap-4 lg:grid-cols-3">
+          <Hero
+            icon={Wallet}
+            color={C.profit}
             label={spendOk ? "Lucro líquido" : "Lucro antes dos ads"}
             value={k && ordersOk ? money(k.netProfit, cur) : "—"}
-            hint={spendOk ? "Receita − ads − produto − frete − taxas − reembolsos" : "Receita − produto − frete − taxas − reembolsos"}
-            tone={k && k.netProfit < 0 ? "bad" : "good"}
+            bad={!!k && k.netProfit < 0}
+            hint={!ordersOk ? noOrders : spendOk ? "Já sem ads, produto, frete, taxas e reembolsos" : "Já sem produto, frete, taxas e reembolsos"}
             change={ordersOk ? ch(k?.netProfit, p?.netProfit) : undefined}
+            data={ordersOk ? m?.daily : undefined}
+            series="profit"
+            cur={cur}
           />
-          <Kpi label="Margem" value={k && full ? pct(k.margin) : "—"} hint={spendOk ? "Lucro ÷ receita" : noSpend} tone={k && k.margin < 0 ? "bad" : "good"} change={full ? ch(k?.margin, p?.margin) : undefined} points />
-          <Kpi label="ROAS" value={k && full ? `${k.roas.toFixed(2)}x` : "—"} hint={spendOk ? "Receita ÷ investimento" : noSpend} change={full ? ch(k?.roas, p?.roas) : undefined} />
+          <Hero
+            icon={CircleDollarSign}
+            color={C.revenue}
+            label="Receita"
+            value={k && ordersOk ? money(k.revenue, cur) : "—"}
+            hint={!ordersOk ? noOrders : k ? `${int(k.sales)} vendas na Shopify` : ""}
+            change={ordersOk ? ch(k?.revenue, p?.revenue) : undefined}
+            data={ordersOk ? m?.daily : undefined}
+            series="revenue"
+            cur={cur}
+          />
+          <Hero
+            icon={Megaphone}
+            color={C.investment}
+            label="Investimento"
+            value={k && spendOk ? money(k.investment, cur) : "—"}
+            hint={spendOk ? "Gasto total em anúncios" : noSpend}
+            change={spendOk ? ch(k?.investment, p?.investment) : undefined}
+            invert
+            data={spendOk ? m?.daily : undefined}
+            series="investment"
+            cur={cur}
+          />
         </div>
 
-        <div className="mt-3 grid grid-cols-2 gap-3 lg:grid-cols-5">
-          <Kpi small label="Vendas" value={k && ordersOk ? int(k.sales) : "—"} hint={k ? `${int(k.trackedSales)} com UTM de tráfego` : ""} change={ordersOk ? ch(k?.sales, p?.sales) : undefined} />
-          <Kpi small label="Ticket médio" value={k && ordersOk ? money(k.aov, cur, 2) : "—"} hint="Valor por pedido" change={ordersOk ? ch(k?.aov, p?.aov) : undefined} />
-          <Kpi small label="CPA real" value={k && full ? money(k.cpa, cur, 2) : "—"} hint={spendOk ? "Investimento ÷ vendas rastreadas" : noSpend} tone="warn" change={full ? ch(k?.cpa, p?.cpa) : undefined} invert />
-          <Kpi small label="Upsell" value={k && ordersOk && m ? pct(m.upsell.anyRate) : "—"} hint="Pedidos com algum produto extra" tone="good" change={ordersOk && m?.previous ? ch(m.upsell.anyRate, m.previous.upsell.anyRate) : undefined} points />
-          <Kpi
-            small
-            label="Reembolsos"
-            value={k ? pct(k.refundRate, 2) : "—"}
-            hint={k ? money(k.refunds, cur) : ""}
-            tone={k && k.refundRate > 5 ? "bad" : undefined}
-            change={ch(k?.refundRate, p?.refundRate)}
-            invert
-            points
-          />
+        <div className="card mt-4 grid grid-cols-2 gap-px overflow-hidden bg-line md:grid-cols-3 xl:grid-cols-6">
+          <Kpi label="ROAS" value={k && full ? `${k.roas.toFixed(2)}x` : "—"} hint={spendOk ? "Receita ÷ investimento" : noSpend} change={full ? ch(k?.roas, p?.roas) : undefined} />
+          <Kpi label="Margem" value={k && full ? pct(k.margin) : "—"} hint={spendOk ? "Lucro ÷ receita" : noSpend} bad={!!k && k.margin < 0} change={full ? ch(k?.margin, p?.margin) : undefined} points />
+          <Kpi label="CPA real" value={k && full ? money(k.cpa, cur, 2) : "—"} hint={!spendOk ? noSpend : k ? `${int(k.trackedSales)} de ${int(k.sales)} vendas com origem` : ""} change={full ? ch(k?.cpa, p?.cpa) : undefined} invert />
+          <Kpi label="Ticket médio" value={k && ordersOk ? money(k.aov, cur, 2) : "—"} hint="Valor por pedido" change={ordersOk ? ch(k?.aov, p?.aov) : undefined} />
+          <Kpi label="Upsell" value={k && ordersOk && m ? pct(m.upsell.anyRate) : "—"} hint="Pedidos com produto extra" change={ordersOk && m?.previous ? ch(m.upsell.anyRate, m.previous.upsell.anyRate) : undefined} points />
+          <Kpi label="Reembolsos" value={k ? pct(k.refundRate, 2) : "—"} hint={k ? money(k.refunds, cur) : ""} bad={!!k && k.refundRate > 5} change={ch(k?.refundRate, p?.refundRate)} invert points />
         </div>
 
         {k && ordersOk && k.checkoutSource && (
-          <div className="mt-3 grid gap-3 lg:grid-cols-[1fr_1fr_2fr]">
+          <div className="mt-4 grid gap-4 lg:grid-cols-[1fr_1fr_2fr]">
             <Kpi
-              small
+              card
               label="Checkouts iniciados"
               value={int(k.checkouts)}
               hint={
@@ -291,11 +309,10 @@ export default function Dashboard() {
               change={ch(k.checkouts, p?.checkouts)}
             />
             <Kpi
-              small
+              card
               label="Conversão do checkout"
               value={pct(k.checkoutConv)}
               hint="Compras ÷ checkouts iniciados"
-              tone={k.checkoutConv < 20 ? "warn" : "good"}
               change={ch(k.checkoutConv, p?.checkoutConv)}
               points
             />
@@ -313,15 +330,11 @@ export default function Dashboard() {
           </div>
         )}
 
-        {m && ordersOk && m.untracked.length > 0 && <UntrackedSales m={m} cur={cur} />}
-
-        {m && ordersOk && m.upsell.front && <UpsellFunnel m={m} cur={cur} />}
-
-        <h2 className="h-section">Histórico P&amp;L</h2>
-        {m && <PnlChart daily={m.daily} cur={cur} />}
+        <h2 className="h-section">Evolução diária</h2>
+        {m && <PnlChart daily={m.daily} cur={cur} hasSpend={spendOk} hasOrders={ordersOk} />}
 
         <h2 className="h-section">Canais e plataformas</h2>
-        <div className="grid gap-3 xl:grid-cols-[1fr_340px]">
+        <div className="grid gap-3 xl:grid-cols-[minmax(0,1fr)_270px]">
           <div className="card overflow-x-auto">
             <table className="tbl w-full min-w-[760px]">
               <thead>
@@ -342,18 +355,18 @@ export default function Dashboard() {
                   <tr key={pl.platform}>
                     <td>
                       <span className="flex items-center gap-2">
-                        <span className="h-2 w-2 rounded-full" style={{ background: PLATFORM_COLOR[pl.platform] ?? "#888" }} />
+                        <PlatformLogo id={pl.platform} />
                         {pl.label}
                       </span>
                     </td>
                     <td className="text-right">{int(pl.orders)}</td>
-                    <td className="text-right text-bad">{pl.spend ? money(pl.spend, cur) : "—"}</td>
-                    <td className="text-right text-accent">{money(pl.revenue, cur)}</td>
+                    <td className="text-right">{pl.spend ? money(pl.spend, cur) : "—"}</td>
+                    <td className="text-right">{money(pl.revenue, cur)}</td>
                     <td className={`text-right ${ordersOk && pl.spend && pl.roas < 1 ? "text-bad" : ""}`}>{pl.spend && ordersOk ? `${pl.roas.toFixed(2)}x` : "—"}</td>
-                    <td className="text-right text-warn">{pl.spend && pl.orders ? money(pl.cpa, cur, 2) : "—"}</td>
+                    <td className="text-right">{pl.spend && pl.orders ? money(pl.cpa, cur, 2) : "—"}</td>
                     <td className="text-right">{pl.orders ? money(pl.aov, cur) : "—"}</td>
                     <td className="text-right text-muted">{pct(pl.refundRate)}</td>
-                    <td className={`text-right font-medium ${pl.profit < 0 ? "text-bad" : "text-accent"}`}>{full ? money(pl.profit, cur) : "—"}</td>
+                    <td className={`text-right font-medium ${!full ? "text-muted" : pl.profit < 0 ? "text-bad" : "text-accent"}`}>{full ? money(pl.profit, cur) : "—"}</td>
                   </tr>,
                   // Spend per account (shown when the source has more than one, or a disconnected one).
                   ...((pl.accounts?.length ?? 0) > 1 || pl.accounts?.some((a) => a.archived)
@@ -375,42 +388,28 @@ export default function Dashboard() {
           </div>
 
           <div className="card card-pad">
-            <div className="label mb-2">{spendOk ? "Distribuição do investimento" : "Distribuição da receita"}</div>
-            <div className="relative h-44">
-              <ResponsiveContainer>
-                <PieChart>
-                  <Pie
-                    data={m?.platforms.filter((pl) => (spendOk ? pl.spend : pl.revenue) > 0) ?? []}
-                    dataKey={spendOk ? "spend" : "revenue"}
-                    nameKey="label"
-                    innerRadius={56}
-                    outerRadius={76}
-                    paddingAngle={2}
-                    stroke="none"
-                  >
-                    {m?.platforms
-                      .filter((pl) => (spendOk ? pl.spend : pl.revenue) > 0)
-                      .map((pl) => <Cell key={pl.platform} fill={PLATFORM_COLOR[pl.platform] ?? "#888"} />)}
-                  </Pie>
-                </PieChart>
-              </ResponsiveContainer>
-              <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center">
-                <div className="text-lg font-semibold">{k ? money(spendOk ? k.investment : k.revenue, cur) : "—"}</div>
-                <div className="label">total</div>
-              </div>
-            </div>
-            <ul className="mt-3 space-y-2 text-sm">
+            <div className="label">{spendOk ? "Divisão do investimento" : "Divisão da receita"}</div>
+            <div className="mt-1 text-2xl font-medium tracking-tight">{k ? money(spendOk ? k.investment : k.revenue, cur) : "—"}</div>
+            <ul className="mt-5 space-y-4 text-sm">
               {m?.platforms
                 .filter((pl) => (spendOk ? pl.spend : pl.revenue) > 0)
-                .map((pl) => (
-                  <li key={pl.platform} className="flex items-center gap-2">
-                    <span className="h-2 w-2 rounded-full" style={{ background: PLATFORM_COLOR[pl.platform] ?? "#888" }} />
-                    <span className="text-zinc-300">{pl.label}</span>
-                    <span className="ml-auto text-muted">
-                      {pct(spendOk ? (pl.spend / (k?.investment || 1)) * 100 : (pl.revenue / (k?.revenue || 1)) * 100)}
-                    </span>
-                  </li>
-                ))}
+                .map((pl) => {
+                  const share = spendOk ? (pl.spend / (k?.investment || 1)) * 100 : (pl.revenue / (k?.revenue || 1)) * 100;
+                  return (
+                    <li key={pl.platform}>
+                      <div className="flex items-center justify-between">
+                        <span className="flex items-center gap-2 text-zinc-200">
+                          <PlatformLogo id={pl.platform} />
+                          {pl.label}
+                        </span>
+                        <span className="text-muted">{pct(share)}</span>
+                      </div>
+                      <div className="mt-2 h-1.5 rounded-full bg-brand/10">
+                        <div className="h-1.5 rounded-full bg-[var(--c-revenue)]" style={{ width: `${Math.min(100, share)}%` }} />
+                      </div>
+                    </li>
+                  );
+                })}
             </ul>
           </div>
         </div>
@@ -437,12 +436,12 @@ export default function Dashboard() {
                   </td>
                   <td>
                     <span className="flex items-center gap-2 text-muted">
-                      <span className="h-2 w-2 rounded-full" style={{ background: PLATFORM_COLOR[c.platform] ?? "#888" }} />
+                      <PlatformLogo id={c.platform} />
                       {c.label}
                     </span>
                   </td>
                   <td className="text-right">{int(c.orders)}</td>
-                  <td className="text-right text-accent">{money(c.revenue, cur)}</td>
+                  <td className="text-right">{money(c.revenue, cur)}</td>
                   <td className="text-right">{money(c.aov, cur)}</td>
                   <td className="text-right">{pct(c.upsellRate, 0)}</td>
                   <td className="text-right text-muted">{fmtDate(c.lastOrder)}</td>
@@ -451,6 +450,10 @@ export default function Dashboard() {
             </tbody>
           </table>
         </div>
+
+        {m && ordersOk && m.upsell.front && <UpsellFunnel m={m} cur={cur} />}
+
+        {m && ordersOk && m.untracked.length > 0 && <UntrackedSales m={m} cur={cur} />}
 
         <h2 className="h-section">Custos e produtos</h2>
         <div className="grid gap-3 lg:grid-cols-[360px_1fr]">
@@ -473,7 +476,11 @@ export default function Dashboard() {
               }
             />
             <CostRow label="Frete do fornecedor" value={k?.shipping} cur={cur} sub={k && k.shipping ? "Tabela da Wiio em Configurações" : "Configure a tabela de frete em Configurações"} />
-            <CostRow label="Taxas de pagamento" value={k?.fees} cur={cur} sub="Configurável em Configurações" />
+            <CostRow label="Taxas de pagamento" value={k?.fees} cur={cur} sub={
+                (k?.realFeeOrders
+                  ? `Taxa real da Whop em ${int(k.realFeeOrders)} de ${int(k.sales)} pedidos`
+                  : "Estimada pela taxa em Configurações") + (k?.vossOrders ? `, mais a taxa da Voss em ${int(k.vossOrders)}` : "")
+              } />
             <CostRow label="Reembolsos" value={k?.refunds} cur={cur} sub={k ? pct(k.refundRate, 2) + " da receita" : ""} />
           </div>
           <div className="card overflow-x-auto">
@@ -494,7 +501,7 @@ export default function Dashboard() {
                     <td>{pr.product}</td>
                     <td className="text-right">{int(pr.orders)}</td>
                     <td className="text-right">{int(pr.units)}</td>
-                    <td className="text-right text-accent">{money(pr.revenue, cur)}</td>
+                    <td className="text-right">{money(pr.revenue, cur)}</td>
                     <td className="text-right">{money(pr.aov, cur)}</td>
                     <td className="text-right text-muted">{money(pr.cost, cur)}</td>
                   </tr>
@@ -511,23 +518,40 @@ export default function Dashboard() {
 /* ------------------------------- P&L chart ------------------------------- */
 
 type Daily = Metrics["daily"][number];
-const SERIES: { key: keyof Daily; label: string; color: string; axis: "money" | "other"; kind: "money" | "count" | "x" | "pct"; area?: boolean }[] = [
-  { key: "revenue", label: "Receita", color: "#3ddc84", axis: "money", kind: "money", area: true },
-  { key: "investment", label: "Investimento", color: "#e5484d", axis: "money", kind: "money", area: true },
-  { key: "profit", label: "Lucro", color: "#5b8def", axis: "money", kind: "money", area: true },
-  { key: "cpa", label: "CPA", color: "#f5b544", axis: "money", kind: "money" },
-  { key: "sales", label: "Vendas", color: "#e4e4e7", axis: "other", kind: "count" },
-  { key: "roas", label: "ROAS", color: "#a78bfa", axis: "other", kind: "x" },
-  { key: "margin", label: "Margem", color: "#38bdf8", axis: "other", kind: "pct" },
-];
-const DEFAULT_SERIES = ["revenue", "investment", "profit"];
+/** Validated on the card surface for colour-blind viewers. */
+const C = { revenue: "var(--c-revenue)", investment: "var(--c-investment)", profit: "var(--c-profit)" };
+const MONEY = [
+  { key: "revenue", label: "Receita", color: C.revenue },
+  { key: "investment", label: "Investimento", color: C.investment },
+  { key: "profit", label: "Lucro", color: C.profit },
+] as const;
+/** Other scales: each gets its own small chart, never a second axis. */
+const OTHER = [
+  { key: "sales", label: "Vendas", fmt: (v: number, _c: string) => int(v) },
+  { key: "cpa", label: "CPA", fmt: (v: number, c: string) => money(v, c, 2) },
+  { key: "roas", label: "ROAS", fmt: (v: number, _c: string) => `${v.toFixed(2)}x` },
+  { key: "margin", label: "Margem", fmt: (v: number, _c: string) => pct(v) },
+] as const;
 
-function PnlChart({ daily, cur }: { daily: Daily[]; cur: string }) {
-  const [on, setOn] = useState<string[]>(DEFAULT_SERIES);
+const dayLabel = (d: string) => `${d.slice(8, 10)}/${d.slice(5, 7)}`;
+const TIP = {
+  contentStyle: { background: "var(--tip)", border: "1px solid rgb(var(--line2))", borderRadius: 12, fontSize: 12, boxShadow: "0 12px 32px rgb(0 0 0 / calc(var(--shadow) * 0.6))" },
+  itemStyle: { color: "rgb(var(--z200))" },
+  labelStyle: { color: "rgb(var(--muted))", marginBottom: 4 },
+  cursor: { stroke: "rgb(var(--z500))", strokeWidth: 1 },
+};
+const AXIS = { stroke: "rgb(var(--faint))", fontSize: 11, tickLine: false, axisLine: false } as const;
+
+function PnlChart({ daily, cur, hasSpend, hasOrders }: { daily: Daily[]; cur: string; hasSpend: boolean; hasOrders: boolean }) {
+  // A series whose source is not connected would draw a false zero.
+  const lines = MONEY.filter((s) => (s.key === "investment" ? hasSpend : hasOrders));
+  const other = OTHER.filter((s) => hasOrders && (s.key === "sales" || hasSpend));
+  const [on, setOn] = useState<string[]>(MONEY.map((s) => s.key));
   useEffect(() => {
     try {
       const saved = JSON.parse(localStorage.getItem("nt_pnl_series") ?? "null");
-      if (Array.isArray(saved) && saved.length) setOn(saved);
+      const known = Array.isArray(saved) ? saved.filter((x) => MONEY.some((s) => s.key === x)) : [];
+      if (known.length) setOn(known);
     } catch {}
   }, []);
   const toggle = (k: string) => {
@@ -538,64 +562,70 @@ function PnlChart({ daily, cur }: { daily: Daily[]; cur: string }) {
       localStorage.setItem("nt_pnl_series", JSON.stringify(next));
     } catch {}
   };
-  const active = SERIES.filter((s) => on.includes(s.key));
-  const hasOther = active.some((s) => s.axis === "other");
-  const hasMoney = active.some((s) => s.axis === "money");
-  const fmt = (kind: string, v: number) =>
-    kind === "money" ? money(v, cur) : kind === "x" ? `${v.toFixed(2)}x` : kind === "pct" ? pct(v) : int(v);
 
   return (
-    <div className="card card-pad">
-      <div className="mb-4 flex flex-wrap gap-1.5">
-        {SERIES.map((s) => {
-          const sel = on.includes(s.key);
-          return (
-            <button
-              key={s.key}
-              onClick={() => toggle(s.key)}
-              className={`flex items-center gap-1.5 rounded-md border px-2.5 py-1 text-xs transition ${sel ? "border-line bg-panel2 text-zinc-100" : "border-transparent text-faint hover:text-muted"}`}
-            >
-              <span className="h-2 w-2 rounded-full" style={{ background: sel ? s.color : "#3f444b" }} />
-              {s.label}
-            </button>
-          );
-        })}
-      </div>
-      <div className="h-72">
-        <ResponsiveContainer>
-          <ComposedChart data={daily} margin={{ left: 0, right: hasOther ? 0 : 8, top: 4 }}>
-            <defs>
-              {SERIES.filter((s) => s.area).map((s) => (
-                <linearGradient key={s.key} id={`g-${s.key}`} x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stopColor={s.color} stopOpacity={0.2} />
-                  <stop offset="100%" stopColor={s.color} stopOpacity={0} />
-                </linearGradient>
+    <>
+      <div className="card card-pad">
+        <div className="mb-5 flex flex-wrap gap-1.5">
+          {lines.map((s) => {
+            const sel = on.includes(s.key);
+            return (
+              <button
+                key={s.key}
+                aria-pressed={sel}
+                onClick={() => toggle(s.key)}
+                className={`flex items-center gap-2 rounded-lg border px-3 py-1.5 text-xs transition-colors ${sel ? "border-line bg-panel2 text-zinc-100" : "border-transparent text-faint hover:text-muted"}`}
+              >
+                <span className="h-2 w-2 rounded-full" style={{ background: sel ? s.color : "rgb(var(--z600))" }} />
+                {s.label}
+              </button>
+            );
+          })}
+        </div>
+        <div className="h-72">
+          <ResponsiveContainer>
+            <AreaChart data={daily} margin={{ left: 0, right: 8, top: 6 }}>
+              <CartesianGrid stroke="rgb(var(--line))" vertical={false} />
+              <XAxis dataKey="date" tickFormatter={dayLabel} minTickGap={24} {...AXIS} />
+              <YAxis tickFormatter={(v: number) => compact(v)} width={44} {...AXIS} />
+              <Tooltip {...TIP} labelFormatter={dayLabel} formatter={(v: number, name: string) => [money(v, cur), name]} />
+              {lines.filter((s) => on.includes(s.key)).map((s) => (
+                <Area
+                  key={s.key}
+                  isAnimationActive={false}
+                  type="linear"
+                  dataKey={s.key}
+                  name={s.label}
+                  stroke={s.color}
+                  fill={s.color}
+                  fillOpacity={0.08}
+                  strokeWidth={2}
+                  strokeLinejoin="round"
+                  activeDot={{ r: 4, stroke: "rgb(var(--panel))", strokeWidth: 2 }}
+                />
               ))}
-            </defs>
-            <CartesianGrid stroke="#1f2328" vertical={false} />
-            <XAxis dataKey="date" tickFormatter={(d: string) => d.slice(8, 10) + "/" + d.slice(5, 7)} stroke="#5c636d" fontSize={11} tickLine={false} axisLine={false} />
-            <YAxis yAxisId="money" hide={!hasMoney} stroke="#5c636d" fontSize={11} tickFormatter={(v: number) => compact(v)} tickLine={false} axisLine={false} width={44} />
-            <YAxis yAxisId="other" orientation="right" hide={!hasOther} stroke="#5c636d" fontSize={11} tickFormatter={(v: number) => compact(v)} tickLine={false} axisLine={false} width={40} />
-            <Tooltip
-              contentStyle={{ background: "#16191d", border: "1px solid #1f2328", borderRadius: 8, fontSize: 12 }}
-              labelFormatter={(d: string) => `${d.slice(8, 10)}/${d.slice(5, 7)}`}
-              formatter={(v: number, _n: string, item: { dataKey?: string | number }) => {
-                const s = SERIES.find((x) => x.key === item.dataKey);
-                return [fmt(s?.kind ?? "money", v), s?.label ?? ""];
-              }}
-            />
-            {active.map((s) =>
-              s.area ? (
-                <Area key={s.key} yAxisId={s.axis} type="monotone" dataKey={s.key} name={s.label} stroke={s.color} fill={`url(#g-${s.key})`} strokeWidth={2} />
-              ) : (
-                <Line key={s.key} yAxisId={s.axis} type="monotone" dataKey={s.key} name={s.label} stroke={s.color} strokeWidth={2} dot={false} />
-              ),
-            )}
-          </ComposedChart>
-        </ResponsiveContainer>
+            </AreaChart>
+          </ResponsiveContainer>
+        </div>
       </div>
-      {hasOther && <p className="mt-2 text-[11px] text-faint">Valores em dinheiro no eixo da esquerda; vendas, ROAS e margem no da direita.</p>}
-    </div>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        {other.map((s) => (
+          <div key={s.key} className="card p-4">
+            <div className="label">{s.label} por dia</div>
+            <div className="mt-2 h-24">
+              <ResponsiveContainer>
+                <LineChart data={daily} margin={{ left: 0, right: 6, top: 6, bottom: 0 }} syncId="day">
+                  <XAxis dataKey="date" tickFormatter={dayLabel} interval="preserveStartEnd" minTickGap={60} {...AXIS} />
+                  <YAxis tickFormatter={(v: number) => compact(v)} width={34} tickCount={3} {...AXIS} />
+                  <Tooltip {...TIP} labelFormatter={dayLabel} formatter={(v: number) => [s.fmt(v, cur), s.label]} />
+                  <Line isAnimationActive={false} type="linear" dataKey={s.key} stroke="rgb(var(--muted))" strokeWidth={2} dot={false} activeDot={{ r: 4, stroke: "rgb(var(--panel))", strokeWidth: 2 }} />
+                </LineChart>
+              </ResponsiveContainer>
+            </div>
+          </div>
+        ))}
+      </div>
+    </>
   );
 }
 
@@ -617,7 +647,7 @@ function FunnelCard({ f }: { f: NonNullable<Metrics["funnel"]> }) {
         {steps.map((s, i) => (
           <div key={s.label}>
             <div className="text-[11px] text-faint">{s.label}</div>
-            <div className="text-lg font-semibold">{int(s.v)}</div>
+            <div className="text-lg font-medium">{int(s.v)}</div>
             {i > 0 && (
               <div className={`text-[11px] ${i === 3 && s.base && s.v / s.base < 0.2 ? "text-warn" : "text-muted"}`}>
                 {s.base ? pct((s.v / s.base) * 100) : "—"} {s.of}
@@ -633,11 +663,12 @@ function FunnelCard({ f }: { f: NonNullable<Metrics["funnel"]> }) {
 /* ---------------------------- sales without UTM --------------------------- */
 
 function UntrackedSales({ m, cur }: { m: Payload; cur: string }) {
+  const [all, setAll] = useState(false);
   return (
     <>
       <h2 className="h-section flex items-center gap-2">
         Vendas sem UTM
-        <span className="rounded bg-warn/10 px-1.5 py-0.5 text-[11px] font-normal text-warn">{m.untracked.length}</span>
+        <span className="pill border-warn/20 bg-warn/10 text-warn">{m.untracked.length}</span>
       </h2>
       <div className="card overflow-x-auto">
         <table className="tbl w-full min-w-[480px]">
@@ -650,7 +681,7 @@ function UntrackedSales({ m, cur }: { m: Payload; cur: string }) {
             </tr>
           </thead>
           <tbody>
-            {m.untracked.slice(0, 30).map((o) => (
+            {m.untracked.slice(0, all ? 30 : 5).map((o) => (
               <tr key={o.name}>
                 <td className="font-medium">{o.name}</td>
                 <td className="text-muted">{fmtDate(o.date)}</td>
@@ -662,6 +693,11 @@ function UntrackedSales({ m, cur }: { m: Payload; cur: string }) {
             ))}
           </tbody>
         </table>
+        {!all && m.untracked.length > 5 && (
+          <button className="w-full border-t border-line py-3 text-sm text-brand transition-colors hover:bg-lift/[0.02]" onClick={() => setAll(true)}>
+            Ver {m.untracked.length > 30 ? "as 30 mais recentes" : `todas as ${m.untracked.length}`}
+          </button>
+        )}
       </div>
     </>
   );
@@ -708,16 +744,16 @@ function UpsellFunnel({ m, cur }: { m: Payload; cur: string }) {
                   <div key={it.product}>
                     <div className="flex flex-wrap items-baseline justify-between gap-2 text-sm">
                       <span>
-                        <span className="mr-2 rounded bg-accent/10 px-1.5 py-0.5 text-[11px] text-accent">UP{i + 1}</span>
+                        <span className="mr-2 rounded-md bg-brand/10 px-1.5 py-0.5 text-[11px] text-brand">UP{i + 1}</span>
                         {it.product}
                       </span>
                       <span className="flex items-baseline gap-3">
-                        <span className="text-lg font-semibold">{pct(it.rate)}</span>
+                        <span className="text-lg font-medium">{pct(it.rate)}</span>
                         {prev && <Delta change={{ cur: it.rate, prev: before?.rate ?? 0 }} points />}
                       </span>
                     </div>
-                    <div className="mt-1.5 h-2 rounded-full bg-panel2">
-                      <div className="h-2 rounded-full bg-accent" style={{ width: `${Math.min(100, it.rate)}%` }} />
+                    <div className="mt-2 h-1.5 rounded-full bg-brand/10">
+                      <div className="h-1.5 rounded-full bg-[var(--c-revenue)]" style={{ width: `${Math.min(100, it.rate)}%` }} />
                     </div>
                     <div className="mt-1 text-xs text-faint">
                       {int(it.orders)} de {int(u.frontOrders)} pedidos · {money(it.revenue, cur)} · {pct(it.share)} da receita
@@ -759,11 +795,87 @@ function Delta({ change, invert, points }: { change: Change; invert?: boolean; p
     text = `${d > 0 ? "+" : ""}${d.toFixed(1)}%`;
   }
   const good = invert ? dir < 0 : dir > 0;
-  const cls = dir === 0 ? "text-muted" : good ? "text-accent" : "text-bad";
+  const cls = dir === 0 ? "pill-flat" : good ? "pill-good" : "pill-bad";
+  const Icon = dir > 0 ? ArrowUpRight : dir < 0 ? ArrowDownRight : Minus;
   return (
-    <span className={`text-xs font-medium ${cls}`}>
-      {dir > 0 ? "▲" : dir < 0 ? "▼" : "•"} {text}
+    <span className={`pill ${cls}`} title="Contra o período de comparação">
+      <Icon size={13} aria-hidden />
+      {text}
     </span>
+  );
+}
+
+/** The three numbers the day is judged by, each with its daily line. */
+function Hero({
+  icon: Icon,
+  color,
+  label,
+  value,
+  hint,
+  bad,
+  change,
+  invert,
+  data,
+  series,
+  cur,
+}: {
+  icon: LucideIcon;
+  color: string;
+  label: string;
+  value: string;
+  hint: string;
+  bad?: boolean;
+  change?: Change;
+  invert?: boolean;
+  data?: Daily[];
+  series: "revenue" | "investment" | "profit";
+  cur: string;
+}) {
+  return (
+    <section
+      className="card relative overflow-hidden"
+      style={{ backgroundImage: `radial-gradient(280px 200px at 0% 42%, color-mix(in srgb, ${color} 12%, transparent), transparent 70%), var(--card)` }}
+    >
+      <span className="absolute left-0 top-[92px] h-9 w-[3px] rounded-r-full" style={{ background: color }} aria-hidden />
+      <div className="px-6 pt-6">
+        <div className="flex items-center gap-3">
+          <span className="flex h-11 w-11 items-center justify-center rounded-xl border" style={{ color, borderColor: `color-mix(in srgb, ${color} 25%, transparent)`, background: `color-mix(in srgb, ${color} 10%, transparent)` }}>
+            <Icon size={20} strokeWidth={1.7} aria-hidden />
+          </span>
+          <h2 className="text-base font-medium">{label}</h2>
+          {change && value !== "—" && (
+            <span className="ml-auto">
+              <Delta change={change} invert={invert} />
+            </span>
+          )}
+        </div>
+        <div
+          className={`mt-5 text-[36px] font-medium leading-none tracking-[-0.03em] ${bad ? "text-bad" : "bg-clip-text text-transparent"}`}
+          style={bad ? undefined : { backgroundImage: "linear-gradient(95deg, var(--ink-fade))" }}
+        >
+          {value}
+        </div>
+        <p className="mt-2.5 text-[13px] text-muted">{hint}</p>
+      </div>
+      <div className="mt-3 h-24">
+        {data && data.length > 1 && (
+          <ResponsiveContainer>
+            <AreaChart data={data} margin={{ left: 0, right: 0, top: 8, bottom: 0 }}>
+              <defs>
+                <linearGradient id={`hero-${series}`} x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stopColor={color} stopOpacity={0.28} />
+                  <stop offset="100%" stopColor={color} stopOpacity={0} />
+                </linearGradient>
+              </defs>
+              <XAxis dataKey="date" hide />
+              <YAxis hide domain={["dataMin", "dataMax"]} />
+              <Tooltip {...TIP} labelFormatter={dayLabel} formatter={(v: number) => [money(v, cur), label]} />
+              <Area isAnimationActive={false} type="linear" dataKey={series} baseValue="dataMin" stroke={color} strokeWidth={2} strokeLinejoin="round" fill={`url(#hero-${series})`} activeDot={{ r: 4, stroke: "rgb(var(--panel))", strokeWidth: 2 }} />
+            </AreaChart>
+          </ResponsiveContainer>
+        )}
+      </div>
+    </section>
   );
 }
 
@@ -771,8 +883,8 @@ function Kpi({
   label,
   value,
   hint,
-  tone,
-  small,
+  bad,
+  card,
   change,
   invert,
   points,
@@ -780,23 +892,21 @@ function Kpi({
   label: string;
   value: string;
   hint?: string;
-  tone?: "good" | "bad" | "warn";
-  small?: boolean;
+  bad?: boolean;
+  /** Stands alone (otherwise it is a cell of the strip). */
+  card?: boolean;
   change?: Change;
   invert?: boolean;
   points?: boolean;
 }) {
-  const color = tone === "good" ? "text-accent" : tone === "bad" ? "text-bad" : tone === "warn" ? "text-warn" : "text-zinc-100";
   return (
-    <div className="card card-pad">
+    <div className={card ? "card card-pad" : "bg-panel p-5"}>
       <div className="label">{label}</div>
-      <div className={`mt-2 font-semibold tracking-tight ${small ? "text-xl" : "text-2xl"} ${color}`}>{value}</div>
-      {change && value !== "—" && (
-        <div className="mt-1">
-          <Delta change={change} invert={invert} points={points} /> <span className="text-[11px] text-faint">vs comparação</span>
-        </div>
-      )}
-      {hint && <div className="mt-1 text-xs text-faint">{hint}</div>}
+      <div className="mt-2 flex flex-col items-start gap-1.5">
+        <span className={`text-[22px] font-medium leading-tight tracking-tight ${bad ? "text-bad" : ""}`}>{value}</span>
+        {change && value !== "—" && <Delta change={change} invert={invert} points={points} />}
+      </div>
+      {hint && <div className="mt-1.5 text-xs text-faint">{hint}</div>}
     </div>
   );
 }
@@ -806,7 +916,7 @@ function Stat({ label, value, change }: { label: string; value: string; change?:
     <div>
       <div className="label">{label}</div>
       <div className="mt-1 flex items-baseline gap-2">
-        <span className="text-xl font-semibold text-accent">{value}</span>
+        <span className="text-xl font-medium">{value}</span>
         {change && <Delta change={change} points />}
       </div>
     </div>
@@ -837,18 +947,9 @@ function CostRow({ label, value, cur, sub }: { label: string; value?: number; cu
   );
 }
 
-function Legend({ color, label }: { color: string; label: string }) {
-  return (
-    <span className="flex items-center gap-1.5">
-      <span className="h-2 w-2 rounded-full" style={{ background: color }} />
-      {label}
-    </span>
-  );
-}
-
 function Source({ name }: { name: string }) {
   return (
-    <span className={`ml-1 rounded px-1.5 py-0.5 text-[11px] ${name === "demo" ? "bg-warn/10 text-warn" : "bg-accent/10 text-accent"}`}>
+    <span className={`ml-1 rounded px-1.5 py-0.5 text-[11px] ${name === "demo" ? "bg-warn/10 text-warn" : "bg-panel2 text-muted"}`}>
       {name}
     </span>
   );

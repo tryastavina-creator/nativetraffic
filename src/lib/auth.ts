@@ -71,18 +71,45 @@ export async function readSession(token?: string): Promise<string | null> {
   return Number(exp) > Date.now() ? user : null;
 }
 
-/**
- * Agent access: with NT_AGENT_TOKEN set in the server, a request carrying "Authorization: Bearer <token>"
- * (only /api/ routes) is allowed — lets the assistant read the CRM data and add creatives without a browser login.
- */
-export function agentAllowed(path: string, authorization: string | null): boolean {
-  if (!path.startsWith("/api/") || !authorization) return false;
-  const m = /^Bearer\s+(.+)$/i.exec(authorization.trim());
-  if (!m) return false;
-  const token = process.env.NT_AGENT_TOKEN;
-  if (token && token.length >= 24 && safeEqual(m[1], token)) return true;
-  return agentKeyOk(m[1]);
+/** Writes the agent can always do: fill the creative library. None of them touches a campaign. */
+const AGENT_CREATIVE_POSTS = [
+  "/api/creatives/library",
+  "/api/creatives/describe",
+  "/api/creatives/variants",
+  "/api/creatives/winners",
+];
+/** Writes that reach the ad accounts: only with NT_AGENT_WRITE=on in the server. */
+const AGENT_CAMPAIGN_POSTS = [
+  "/api/campaigns/status",
+  "/api/campaigns/insights",
+  "/api/campaigns/run",
+  "/api/creatives/publish",
+];
+
+/** Anything not listed here (integrations, settings, MCP, deletes, new routes…) stays closed to the agent. */
+function agentCan(method: string, path: string): boolean {
+  // The Shopify install and the MCP sign-in use GET but change the connection; the customer base is only for people who log in.
+  if (method === "GET" || method === "HEAD") return !path.startsWith("/api/shopify/") && !path.startsWith("/api/mcp/") && !path.startsWith("/api/customers");
+  if (method !== "POST") return false;
+  if (AGENT_CREATIVE_POSTS.includes(path)) return true;
+  return process.env.NT_AGENT_WRITE === "on" && AGENT_CAMPAIGN_POSTS.includes(path);
 }
+
+/**
+ * Agent access: a request to /api/ carrying "Authorization: Bearer <NT_AGENT_TOKEN>" enters without a browser login,
+ * limited to what agentCan() allows. "none" = no valid key; "blocked" = valid key, action not allowed.
+ */
+export function agentAccess(method: string, path: string, authorization: string | null): "ok" | "blocked" | "none" {
+  if (!path.startsWith("/api/") || !authorization) return "none";
+  const m = /^Bearer\s+(.+)$/i.exec(authorization.trim());
+  if (!m) return "none";
+  const token = process.env.NT_AGENT_TOKEN;
+  const valid = (token && token.length >= 24 && safeEqual(m[1], token)) || agentKeyOk(m[1]);
+  if (!valid) return "none";
+  return agentCan(method, path) ? "ok" : "blocked";
+}
+
+export const AGENT_BLOCKED = "Ação não liberada para o agente.";
 
 /**
  * The assistant's access key, authorized by the manager on 19/11/2026: only its SHA-256 lives here (the key itself is
@@ -103,8 +130,11 @@ function agentKeyOk(key: string): boolean {
  */
 export async function guardRoute(req: Request): Promise<Response | null> {
   if (!authRequired()) return null;
-  if (agentAllowed(new URL(req.url).pathname, req.headers.get("authorization"))) return null;
   const raw = new RegExp(`(?:^|;\\s*)${COOKIE}=([^;]+)`).exec(req.headers.get("cookie") ?? "")?.[1];
   const user = await readSession(raw ? decodeURIComponent(raw) : undefined);
-  return user ? null : Response.json({ error: "não autenticado" }, { status: 401 });
+  if (user) return null;
+  const agent = agentAccess(req.method, new URL(req.url).pathname, req.headers.get("authorization"));
+  if (agent === "ok") return null;
+  if (agent === "blocked") return Response.json({ error: AGENT_BLOCKED }, { status: 403 });
+  return Response.json({ error: "não autenticado" }, { status: 401 });
 }

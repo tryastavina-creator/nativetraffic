@@ -9,11 +9,13 @@ export async function POST(req: Request) {
   const raw = await req.text();
   const conn = await getConnection("wio");
   const secret = conn?.credentials.webhookSecret;
-  if (secret) {
-    const sig = req.headers.get("x-wio-signature") ?? req.headers.get("x-signature");
-    if (!wio.verifySignature(secret, raw, sig)) {
-      return NextResponse.json({ error: "assinatura inválida" }, { status: 401 });
-    }
+  // This route is public, so the signature is the only check: without a secret, nothing is accepted.
+  if (!secret) {
+    return NextResponse.json({ error: "Webhook desativado: cadastre o Webhook secret da Wiio em Integrações." }, { status: 503 });
+  }
+  const sig = req.headers.get("x-wio-signature") ?? req.headers.get("x-signature");
+  if (!wio.verifySignature(secret, raw, sig)) {
+    return NextResponse.json({ error: "assinatura inválida" }, { status: 401 });
   }
   let payload: unknown;
   try {

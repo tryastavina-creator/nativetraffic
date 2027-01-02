@@ -3,6 +3,7 @@
  * Temporary page to reconcile Shopify against RedTrack while the tracking is
  * being validated. Remove it (and its sidebar link) once the numbers match.
  */
+import { PlatformLogo } from "@/components/PlatformLogo";
 import { useEffect, useState } from "react";
 import { int, money } from "@/components/format";
 import type { Metrics, ReconRow } from "@/lib/metrics";
@@ -70,17 +71,17 @@ export default function Conferencia() {
   const map = m?.redtrackMapping ?? {};
 
   return (
-    <div className="mx-auto max-w-[1100px]">
+    <div>
       <header className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight">Conferência</h1>
+          <h1 className="page-title">Conferência</h1>
           <p className="mt-1 max-w-xl text-sm text-muted">
             Área temporária para bater as vendas da Shopify com as conversões do RedTrack. Quando tudo bater, essa página sai
             do menu.
           </p>
         </div>
         <div className="flex flex-col gap-2 lg:items-end">
-          <div className="flex flex-wrap gap-1 rounded-lg border border-line bg-panel p-1">
+          <div className="flex flex-wrap gap-1 rounded-xl border border-line bg-panel p-1">
             {PRESETS.map(([id, label]) => (
               <button key={id} onClick={() => setPreset(id)} className={`chip ${preset === id ? "chip-on" : ""}`}>
                 {label}
@@ -139,7 +140,12 @@ export default function Conferencia() {
                 <tbody>
                   {recon.map((r) => (
                     <tr key={r.platform}>
-                      <td>{r.label}</td>
+                      <td>
+                        <span className="flex items-center gap-2">
+                          <PlatformLogo id={r.platform} />
+                          {r.label}
+                        </span>
+                      </td>
                       <td className="text-right">{int(r.shopifyOrders)}</td>
                       <td className="text-right text-muted">{int(r.shopifyUpsells)}</td>
                       <td className="text-right">{int(r.rtConversions)}</td>
@@ -210,7 +216,7 @@ function Tile({ label, value, tone }: { label: string; value: string; tone?: "go
   return (
     <div className="card card-pad">
       <div className="label">{label}</div>
-      <div className={`mt-2 text-2xl font-semibold ${c}`}>{value}</div>
+      <div className={`mt-2 text-2xl font-medium ${c}`}>{value}</div>
     </div>
   );
 }

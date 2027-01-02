@@ -4,9 +4,11 @@ export const CATEGORY_LABEL: Record<Category, string> = {
   store: "Loja",
   traffic: "Fontes de tráfego",
   tracker: "Tracker / Atribuição",
-  payments: "Processador de pedidos",
+  payments: "Pagamentos",
   fulfillment: "Fulfillment / Estoque",
   ai: "Inteligência artificial",
+  retention: "Pós-venda",
+  research: "Concorrentes",
   mcp: "Servidores MCP",
 };
 
@@ -42,6 +44,16 @@ export const PROVIDERS: ProviderDef[] = [
         help: "Só para apps antigos criados no admin antes de 2026.",
       },
     ],
+  },
+  {
+    id: "whop",
+    name: "Whop",
+    category: "payments",
+    description: "Pagamentos, taxas reais, reembolsos, disputas e recusas. Só leitura.",
+    docsUrl: "https://docs.whop.com/api-reference/payments/list-payments",
+    color: "#fa4616",
+    initials: "W",
+    fields: [{ key: "apiKey", label: "Chave da API", type: "password", help: "Whop → Dashboard → Developer → Account API Keys. Permissão: payment:basic:read." }],
   },
   {
     id: "redtrack",
@@ -97,14 +109,14 @@ export const PROVIDERS: ProviderDef[] = [
     id: "mediago",
     name: "MediaGo",
     category: "traffic",
-    description: "Gasto diário via Reporting API (token gerado pelo gerente de conta).",
+    description: "Gasto por dia e por campanha. O token vem do gerente de conta.",
+    docsUrl: "https://apidoc.mediago.io",
     color: "#4f6bed",
     initials: "M",
     status: "beta",
     fields: [
-      { key: "apiToken", label: "API token", type: "password" },
-      { key: "accountId", label: "Account ID", optional: true },
-      { key: "baseUrl", label: "Base URL", type: "url", placeholder: "https://api.mediago.io", optional: true },
+      { key: "apiToken", label: "API token", type: "password", help: "Peça ao seu gerente de conta do MediaGo um API token só para o CRM" },
+      { key: "accountId", label: "Account ID", optional: true, help: "Vazio: lê todas as contas do token" },
     ],
   },
   {
@@ -182,7 +194,7 @@ export const PROVIDERS: ProviderDef[] = [
       { key: "baseUrl", label: "Base URL da API", type: "url", placeholder: "https://…", optional: true, help: "Só se a Wiio liberar acesso à API." },
       { key: "apiKey", label: "API key", type: "password", optional: true },
       { key: "ordersPath", label: "Endpoint de pedidos", placeholder: "/v1/orders", optional: true },
-      { key: "webhookSecret", label: "Webhook secret", type: "password", optional: true },
+      { key: "webhookSecret", label: "Webhook secret", type: "password", optional: true, help: "Obrigatório para receber webhooks: sem ele, todos são recusados." },
     ],
   },
   {
@@ -218,6 +230,87 @@ PROVIDERS.push({
     },
   ],
 });
+
+PROVIDERS.push({
+  id: "higgsfield",
+  name: "Higgsfield",
+  category: "ai",
+  description: "Cria os anúncios de Native e Meta no Estúdio de anúncios.",
+  docsUrl: "https://docs.higgsfield.ai",
+  color: "#d1fe17",
+  initials: "H",
+  fields: [
+    { key: "keyId", label: "Key ID", type: "password", help: "console.higgsfield.ai → API keys." },
+    { key: "keySecret", label: "Key secret", type: "password" },
+  ],
+});
+
+PROVIDERS.push(
+  {
+    id: "clarity",
+    name: "Microsoft Clarity",
+    category: "tracker",
+    description: "Como as pessoas navegam nas suas páginas: rolagem, tempo e cliques que não funcionam.",
+    docsUrl: "https://learn.microsoft.com/en-us/clarity/clarity-data-export-api",
+    color: "#2563eb",
+    initials: "C",
+    fields: [{ key: "apiToken", label: "Token da API", type: "password" }],
+  },
+  {
+    id: "chargeflow",
+    name: "Chargeflow",
+    category: "payments",
+    description: "Disputas, prazos e alertas antes de virarem chargeback. Só leitura.",
+    docsUrl: "https://docs.chargeflow.io",
+    color: "#000000",
+    initials: "CF",
+    fields: [{ key: "accessKey", label: "Access Key", type: "password" }],
+  },
+  {
+    id: "anstrex",
+    name: "Anstrex",
+    category: "research",
+    description: "Anúncios native dos concorrentes, coletados pelo robô do Spy.",
+    docsUrl: "https://www.anstrex.com",
+    color: "#ff4060",
+    initials: "A",
+    fields: [],
+  },
+  {
+    id: "metalib",
+    name: "Biblioteca de Anúncios da Meta",
+    category: "research",
+    description: "Anúncios dos concorrentes no Facebook e Instagram que rodaram na União Europeia ou no Reino Unido.",
+    docsUrl: "https://www.facebook.com/ads/library/api",
+    color: "#0866ff",
+    initials: "M",
+    fields: [{ key: "accessToken", label: "Token de acesso", type: "password" }],
+  },
+);
+
+PROVIDERS.push(
+  {
+    id: "klaviyo",
+    name: "Klaviyo",
+    category: "retention",
+    description: "Quanto os fluxos e as campanhas de e-mail e SMS vendem. Só leitura.",
+    docsUrl: "https://developers.klaviyo.com",
+    color: "#232426",
+    initials: "K",
+    fields: [{ key: "apiKey", label: "Private API Key", type: "password" }],
+  },
+  {
+    id: "aftersell",
+    name: "AfterSell",
+    category: "retention",
+    description: "Ofertas depois da compra: pedidos com aceite, valor somado e funis.",
+    docsUrl: "https://docs.aftersell.com/aftersell/mcp-connect-self",
+    color: "#ab0066",
+    initials: "AS",
+    // Signs in at AfterSell itself (lib/mcpOAuth.ts): no key to type.
+    fields: [],
+  },
+);
 
 /** Template used when the user adds any remote MCP server (Shopify, RedTrack, etc.). */
 export const MCP_TEMPLATE: ProviderDef = {
@@ -292,6 +385,8 @@ export function platformFromUtm(source?: string): string {
   if (s.includes("facebook") || s.includes("meta") || s === "fb" || s === "ig") return "meta";
   // Whole-word source code inside a campaign name ("018 - TB | OmniPro | ADV").
   for (const t of s.split(/[^a-z0-9]+/)) if (SOURCE_CODES[t]) return SOURCE_CODES[t];
+  // "MG" only right after the code ("024 - MG | OmniPro"): elsewhere it can be milligrams.
+  if (/^\s*#?\d{2,5}\s*[-–|_]\s*mg\b/.test(s)) return "mediago";
   return "other";
 }
 

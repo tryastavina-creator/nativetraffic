@@ -97,8 +97,8 @@ export default function SettingsPage() {
   );
 
   return (
-    <div className="mx-auto max-w-xl">
-      <h1 className="text-2xl font-semibold tracking-tight">Configurações</h1>
+    <div className="max-w-xl">
+      <h1 className="page-title">Configurações</h1>
       <p className="mt-1 text-sm text-muted">Premissas usadas no cálculo do lucro.</p>
 
       <h2 className="h-section">Gasto manual de tráfego</h2>
@@ -244,7 +244,7 @@ export default function SettingsPage() {
               </div>
             ))}
           </div>
-          <button type="button" className="mt-2 text-xs text-info hover:underline" onClick={() => setCosts([...costs, { product: "", cost: "" }])}>
+          <button type="button" className="mt-2 text-xs text-brand hover:underline" onClick={() => setCosts([...costs, { product: "", cost: "" }])}>
             + Adicionar produto
           </button>
           <span className="mt-1 block text-[11px] text-faint">
@@ -259,8 +259,9 @@ export default function SettingsPage() {
 
       <h2 className="h-section">Pagamento e tráfego</h2>
       <div className="card card-pad space-y-5">
-        {numField("paymentFeePercent", "Taxa do gateway (%)", "Shopify Payments no plano Basic: 2,9%.")}
+        {numField("paymentFeePercent", "Taxa do gateway (%)", "Shopify Payments no plano Basic: 2,9%. Pedidos pagos pela Whop usam a taxa real dela.")}
         {numField("paymentFeeFixed", "Taxa fixa por pedido", "Shopify Payments: $0,30.")}
+        {numField("vossFeePercent", "Taxa da Voss (%)", "Somada à taxa do pagamento, só nos pedidos criados pela Voss Checkout.")}
         {numField("defaultCogsPercent", "Custo padrão (% do preço)", "Usado só para produtos sem custo cadastrado.")}
         <label className="block">
           <span className="mb-1.5 block text-xs text-zinc-300">Fonte do custo de tráfego</span>

@@ -1,4 +1,5 @@
 "use client";
+import { PlatformLogo } from "@/components/PlatformLogo";
 import { useEffect, useState } from "react";
 
 type Entry = { id: string; from: string; to: string; platform: string; amount: number; mode: "add" | "replace"; note?: string };
@@ -119,7 +120,10 @@ export default function ManualSpendCard() {
             {entries.map((e) => (
               <tr key={e.id}>
                 <td>
-                  {label(e.platform)}
+                  <span className="flex items-center gap-2">
+                    <PlatformLogo id={e.platform} />
+                    {label(e.platform)}
+                  </span>
                   {e.note && <div className="text-[11px] text-faint">{e.note}</div>}
                 </td>
                 <td className="text-muted">{e.from === e.to ? br(e.from) : `${br(e.from)} → ${br(e.to)}`}</td>

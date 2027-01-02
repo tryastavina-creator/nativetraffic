@@ -77,6 +77,8 @@ export type TrafficReport = {
   >;
   /** Campaigns the user ignores (other products): left out of every number, listed so they can be restored. */
   excluded: ExcludedCampaign[];
+  /** The whole store in the period, with or without a campaign; null in demo mode. Profit is before ads. */
+  store: { sales: number; renewals: number; upsells: number; revenue: number; profitBeforeAds: number } | null;
   linkTargets: { key: string; name: string; platform: string }[];
   unlinked: number;
   hasRedtrack: boolean;
@@ -106,6 +108,7 @@ const norm = (s: string) => s.toLowerCase().replace(/\s+/g, " ").trim();
  * Campaigns are named "012 | Taboola | OmniPro | ADV": the leading code identifies
  * the same campaign in the source, in RedTrack and in the utm_campaign, even when
  * the rest of the name differs. Names without a code match on the full name.
+ * The same code on two sources is two campaigns ("029 - FB | FisioMD" and "029 - TB | CeraVolt").
  */
 export function campaignKey(name: string): string {
   const m = name.match(/^\s*#?(\d{2,5})\s*[|\-–_]/);
@@ -174,8 +177,44 @@ type Bucket = {
   linkedBy?: "manual" | "link" | "padrao" | "nome";
   /** How each source campaign got linked (key "platform:id"). */
   srcLinkedBy: Map<string, "manual" | "link" | "padrao" | "nome">;
+  /** RedTrack campaigns in `rt` (added up when several share code and source). */
+  rtIds: string[];
   rt?: RtCampaign;
   shop?: CampaignRow;
+};
+
+const isSource = (p: string) => p !== "other" && p !== "untracked";
+
+const addRt = (a: RtCampaign | undefined, b: RtCampaign): RtCampaign =>
+  a
+    ? {
+        ...a,
+        spend: a.spend + b.spend,
+        clicks: a.clicks + b.clicks,
+        conversions: a.conversions + b.conversions,
+        revenue: a.revenue + b.revenue,
+        ic: a.ic === null && b.ic === null ? null : (a.ic ?? 0) + (b.ic ?? 0),
+      }
+    : b;
+
+const addShop = (a: CampaignRow | undefined, b: CampaignRow): CampaignRow => {
+  if (!a) return b;
+  const orders = a.orders + b.orders;
+  const upsells = a.upsells + b.upsells;
+  const revenue = a.revenue + b.revenue;
+  return {
+    ...a,
+    orders,
+    upsells,
+    revenue,
+    aov: div(revenue, orders),
+    upsellRate: div(upsells, orders) * 100,
+    lastOrder: a.lastOrder > b.lastOrder ? a.lastOrder : b.lastOrder,
+    refunds: a.refunds + b.refunds,
+    supplierCost: a.supplierCost + b.supplierCost,
+    fees: a.fees + b.fees,
+    upsellRevenue: a.upsellRevenue + b.upsellRevenue,
+  };
 };
 
 /** RedTrack / utm_campaign key: the naming convention (PRODUTO FONTE PAÍS) when it parses, else code/name. */
@@ -185,14 +224,14 @@ function rtKey(name: string): string {
 }
 
 /** Finds the RedTrack campaign whose id appears in one of the ad landing URLs (RedTrack tracking links). */
-function rtFromUrls(urls: string[] | undefined, rtById: Map<string, string>): string | undefined {
+function rtFromUrls(urls: string[] | undefined, rtById: Map<string, Bucket>): Bucket | undefined {
   if (!urls?.length) return undefined;
   for (const url of urls) {
     let u = url.toLowerCase();
     try {
       u = decodeURIComponent(u);
     } catch {}
-    for (const [id, key] of rtById) if (id.length >= 6 && u.includes(id)) return key;
+    for (const [id, b] of rtById) if (id.length >= 6 && u.includes(id)) return b;
   }
   return undefined;
 }
@@ -205,13 +244,24 @@ export async function computeTraffic(range: DateRange): Promise<TrafficReport> {
   // Platforms whose spend comes from their own API.
   const directPlatforms = new Set(srcs.map((s) => s.platform));
   const buckets = new Map<string, Bucket>();
+  /** Buckets per code/name: more than one when two sources use the same code. */
+  const byBase = new Map<string, Bucket[]>();
   const bucket = (key: string, name: string, platform: string) => {
     let b = buckets.get(key);
     if (!b) {
-      b = { key, name, platform, srcs: [], srcLinkedBy: new Map() };
+      b = { key, name, platform, srcs: [], srcLinkedBy: new Map(), rtIds: [] };
       buckets.set(key, b);
+      const base = key.replace(/@[a-z]+$/, "");
+      byBase.set(base, [...(byBase.get(base) ?? []), b]);
     }
     return b;
+  };
+  /** The campaign with this code/name on this source. An unknown source only matches when there is no doubt. */
+  const find = (base: string, platform: string, name: string): Bucket | undefined => {
+    const list = byBase.get(base) ?? [];
+    const same = list.filter((b) => norm(b.name) === norm(name));
+    if (!isSource(platform)) return same.length === 1 ? same[0] : list.length === 1 ? list[0] : undefined;
+    return list.find((b) => b.platform === platform) ?? list.find((b) => !isSource(b.platform)) ?? (same.length === 1 ? same[0] : undefined);
   };
 
   // 0) Ignored campaigns: kept out of every bucket.
@@ -228,22 +278,32 @@ export async function computeTraffic(range: DateRange): Promise<TrafficReport> {
   };
 
   // 1) RedTrack campaigns (team naming, carry clicks / IC / purchases).
-  const rtById = new Map<string, string>();
+  const rtById = new Map<string, Bucket>();
+  const rtPlatform = (r: RtCampaign) => {
+    const fromSource = platformFromUtm(r.source);
+    return isSource(fromSource) ? fromSource : platformFromUtm(r.name);
+  };
+  const sourcesOf = new Map<string, Set<string>>();
+  for (const r of rts ?? []) sourcesOf.set(rtKey(r.name), (sourcesOf.get(rtKey(r.name)) ?? new Set()).add(rtPlatform(r)));
   for (const r of rts ?? []) {
     if (r.id && exKeys.has(`rtc:${r.id}`.toLowerCase()) && skip(`rtc:${r.id}`, r.spend, r.clicks)) continue;
-    const fromSource = platformFromUtm(r.source);
-    const p = !["other", "untracked"].includes(fromSource) ? fromSource : platformFromUtm(r.name);
-    const key = rtKey(r.name);
-    const b = bucket(key, r.name, p);
-    b.rt = r;
-    if (b.platform === "other" || b.platform === "untracked") b.platform = p;
-    if (r.id) rtById.set(r.id.toLowerCase(), key);
+    const p = rtPlatform(r);
+    const base = rtKey(r.name);
+    const b = bucket(sourcesOf.get(base)!.size > 1 ? `${base}@${p}` : base, r.name, p);
+    b.rt = addRt(b.rt, r);
+    if (r.id) {
+      b.rtIds.push(r.id);
+      rtById.set(r.id.toLowerCase(), b);
+    }
   }
   // 2) Shopify sales by utm_campaign.
   for (const c of m.campaigns) {
     if (c.campaign === "(sem campanha)") continue;
-    const b = bucket(rtKey(c.campaign), c.campaign, c.platform);
-    b.shop = c;
+    const base = rtKey(c.campaign);
+    const b = find(base, c.platform, c.campaign) ?? bucket(byBase.has(base) ? `${base}@${c.platform}` : base, c.campaign, c.platform);
+    b.shop = addShop(b.shop, c);
+    // The campaign report may not say the source; the order's click does.
+    if (!isSource(b.platform)) b.platform = c.platform;
     b.name = c.campaign;
   }
   // 3) Source campaigns: manual link > RedTrack id in the ad URL > same code/name > own row.
@@ -258,10 +318,10 @@ export async function computeTraffic(range: DateRange): Promise<TrafficReport> {
     const ps = parseSourceName(s.name);
     const byNaming = ps ? namingKey(ps.product, s.platform, ps.country) : undefined;
     if (byNaming && !buckets.has(byNaming)) bucket(byNaming, buildRtName(ps!.product, s.platform, ps!.country), s.platform);
-    const byName = buckets.has(campaignKey(s.name)) ? campaignKey(s.name) : undefined;
-    const target = manual ?? byUrl ?? byNaming ?? byName;
-    if (target) {
-      const b = buckets.get(target) ?? bucket(target, s.name, s.platform);
+    // A link saved when the code had one campaign ("code:029") still finds the one of this source, and vice versa.
+    const byHand = manual && (find(manual.replace(/@[a-z]+$/, ""), manual.match(/@([a-z]+)$/)?.[1] ?? s.platform, s.name) ?? buckets.get(manual) ?? bucket(manual, s.name, s.platform));
+    const b = byHand || byUrl || (byNaming && buckets.get(byNaming)) || find(campaignKey(s.name), s.platform, s.name);
+    if (b) {
       b.srcs.push(s);
       const how = manual ? "manual" : byUrl ? "link" : byNaming ? "padrao" : "nome";
       b.srcLinkedBy.set(sk, how);
@@ -333,7 +393,7 @@ export async function computeTraffic(range: DateRange): Promise<TrafficReport> {
       // and no source campaign is waiting for that link.
       linkSource: sourceOnly ? `${b.srcs[0].platform}:${b.srcs[0].id}` : undefined,
       needsLink: sourceOnly || (direct && !b.srcs.length && (spend > 0 || sales > 0)),
-      excludeKeys: [...b.srcs.map((x) => `src:${x.platform}:${x.id}`), ...(b.rt?.id ? [`rtc:${b.rt.id}`] : [])],
+      excludeKeys: [...b.srcs.map((x) => `src:${x.platform}:${x.id}`), ...b.rtIds.map((id) => `rtc:${id}`)],
     });
   }
   rows.sort((a, b) => b.spend - a.spend || b.revenue - a.revenue);
@@ -466,7 +526,7 @@ export async function computeTraffic(range: DateRange): Promise<TrafficReport> {
         rt: b.rt,
         attribution: "redtrack",
         sourceKeys: [],
-        excludeKeys: b.rt?.id ? [`rtc:${b.rt.id}`] : [],
+        excludeKeys: b.rtIds.map((id) => `rtc:${id}`),
       }),
     );
   }
@@ -510,6 +570,15 @@ export async function computeTraffic(range: DateRange): Promise<TrafficReport> {
       aov: div(t.revenue, t.sales),
     },
     excluded: [...excluded.values()].sort((a, b) => b.spend - a.spend),
+    store: m.dataSources.demo
+      ? null
+      : {
+          sales: m.kpis.sales,
+          renewals: m.platforms.find((p) => p.platform === "subscription")?.orders ?? 0,
+          upsells: Math.round((m.kpis.upsellRate * m.kpis.sales) / 100),
+          revenue: m.kpis.revenue,
+          profitBeforeAds: m.kpis.netProfit + m.kpis.investment,
+        },
     linkTargets,
     unlinked: rows.filter((r) => r.needsLink).length,
     hasRedtrack: rts !== null,

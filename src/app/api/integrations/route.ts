@@ -36,6 +36,8 @@ async function upsert(req: Request) {
   };
   const def = getProvider(body.provider);
   if (!def) return NextResponse.json({ error: "Provedor desconhecido" }, { status: 400 });
+  // Connected by signing in or by the bot: a form post would erase the saved sign-in.
+  if (!def.fields.length) return NextResponse.json({ error: "Esta conexão não usa chave." }, { status: 400 });
 
   const id =
     body.id ??
